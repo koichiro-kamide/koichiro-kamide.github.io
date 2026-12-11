@@ -1,0 +1,41 @@
+# 論文カード（_includes/publication-card.html）に表示する業績データ
+#
+# id       : 英数字の識別子（ページ内で重複しないように）
+# selected : true にすると Selected Publications に表示
+# type     : journal / international / domestic / preprint（バッジの色が決まる）
+# badge    : バッジに表示する略称（例: "KBS 2026"）
+# image    : 図のパス（例: /images/publications/kbs2026.webp）。クリックで拡大表示
+#            空欄のあいだは点線の枠を表示
+# image_fit: 省略時は図全体を 4:3 の枠に収める。cover にすると枠いっぱいに表示（はみ出た部分は切れる）
+# image_alt: 図の説明（読み上げ用）
+# awards   : 受賞があれば列挙（金色のバッジになる）
+# links    : 先頭のリンクが論文タイトルのリンク先になる
+# bibtex   : 書くと BibTeX ボタンが表示される
+
+- id: kbs2026
+  selected: true
+  type: journal
+  badge: "KBS 2026"
+  title: "Few-shot human action anomaly detection via a unified contrastive learning framework"
+  authors: "Koichiro Kamide, Shunsuke Sakai, Shun Maeda, Chunzhi Gu, Chao Zhang"
+  venue: "Knowledge-Based Systems"
+  details: "Vol. 334, 115133"
+  year: 2026
+  image: /images/publications/kbs2026.webp
+  image_alt: "Overview of the framework: action encoder, contrastive learning, generative data augmentation, and few-shot human action anomaly detection"
+  summary: "A unified contrastive learning framework for detecting anomalous human actions with limited training samples."
+  awards: []
+  links:
+    - label: Paper
+      url: https://www.sciencedirect.com/science/article/pii/S0950705125021689
+    - label: Code
+      url: https://github.com/koichiro-kamide/Few-shotHAAD
+  bibtex: |
+    @article{kamide2026fewshot,
+      title   = {Few-shot human action anomaly detection via a unified contrastive learning framework},
+      author  = {Kamide, Koichiro and Sakai, Shunsuke and Maeda, Shun and Gu, Chunzhi and Zhang, Chao},
+      journal = {Knowledge-Based Systems},
+      volume  = {334},
+      pages   = {115133},
+      year    = {2026}
+    }

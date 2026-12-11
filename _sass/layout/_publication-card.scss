@@ -5,13 +5,15 @@
 
 $pub-image-width: 220px;
 
-/* Accent color for buttons and title hover (readable on both themes) */
+/* Card colors: accent for buttons and highlights, frame for figures (readable on both themes) */
 :root {
   --pub-accent: #2563a6;
+  --pub-frame: #d5d9dc;
 }
 
 html[data-theme="dark"] {
   --pub-accent: #7cc4e4;
+  --pub-frame: #6f7377;
 }
 
 .pub-list {
@@ -51,7 +53,7 @@ html[data-theme="dark"] {
       box-sizing: border-box;
       width: 100%;
       aspect-ratio: 4 / 3;
-      border: 1px solid var(--global-border-color);
+      border: 1px solid var(--pub-frame);
       border-radius: 6px;
     }
 
@@ -59,15 +61,43 @@ html[data-theme="dark"] {
       height: auto;
       object-fit: contain;
       background-color: #fff;
+      transition: transform 0.2s ease-out, border-color 0.2s ease-out, box-shadow 0.2s ease-out;
 
       &.pub-card__img--cover {
         object-fit: cover;
       }
     }
 
+    /* Figure link: gray frame normally; slight zoom and accent frame on hover */
     .pub-card__image-link {
       display: block;
+      border-radius: 6px;
       cursor: zoom-in;
+
+      /* The theme's a:focus ring (orange) stays after a mouse click, so show a ring only for keyboard focus */
+      &:focus {
+        outline: none;
+      }
+
+      &:focus-visible img {
+        border-color: var(--pub-accent);
+        box-shadow: 0 0 0 2px var(--pub-accent);
+      }
+
+      @media (hover: hover) {
+        &:hover img {
+          transform: scale(1.05);
+          border-color: var(--pub-accent);
+          box-shadow: 0 0 0 1px var(--pub-accent), 0 8px 20px rgba(0, 0, 0, 0.18);
+        }
+      }
+
+      /* With the OS "reduce motion" setting (e.g. Windows animation effects off), zoom without animating */
+      @media (prefers-reduced-motion: reduce) {
+        img {
+          transition: none;
+        }
+      }
     }
 
     .pub-card__placeholder {

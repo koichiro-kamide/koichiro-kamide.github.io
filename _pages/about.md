@@ -402,7 +402,7 @@ Yu Ding, <u>Koichiro Kamide</u>, Jun Yu, Chao Zhang,
       try {
         window.localStorage.setItem("about-language", language);
       } catch (error) {
-        // The language switch still works when browser storage is unavailable.
+        /* The language switch still works when browser storage is unavailable. */
       }
     }
 

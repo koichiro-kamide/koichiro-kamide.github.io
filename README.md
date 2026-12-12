@@ -11,6 +11,7 @@
 | `_pages/about.md` | トップページ（自己紹介・業績、日本語／中文／English 切替） |
 | `_pages/preview-publications.html` | 論文カードの試作ページ（`/preview/publications/`、検索エンジン対象外） |
 | `_data/publications.yml` | 論文カードに表示する業績データ |
+| `_data/coauthors.yml` | 共著者のリンク先（論文カードの著者名をクリックすると開くページ） |
 | `_includes/publication-card.html` | 論文カードの HTML |
 | `_sass/layout/_publication-card.scss` | 論文カードのスタイル |
 | `_config.yml` | サイト全体の設定（名前、説明文、サイドバーのリンクなど） |

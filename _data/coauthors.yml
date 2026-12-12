@@ -1,0 +1,49 @@
+# 共著者のリンク先一覧
+# 論文カード（_includes/publication-card.html）の著者名を、ここに書いたページへのリンクにします。
+# リンクは新しいタブで開きます。
+#
+# 書き方: 「著者名: URL」を1行に1人ずつ
+#   - 英語名は _data/publications.yml の authors と同じ表記にします
+#   - 日本語名はスペースなしで書きます（論文側の表記はスペースあり・なしのどちらでも一致します）
+#   - ここに載っていない著者は、リンクなしで表示されます
+
+# 個人のホームページがある共著者
+Chao Zhang: https://www.labzhang.com/
+Shunsuke Sakai: https://shunsuke.ai/
+Shun Maeda: https://sites.google.com/view/shunmaeda
+Chunzhi Gu: https://sites.google.com/view/gczjp/
+Yijin Wei: https://mangx.github.io/cv/
+Katsuya Hotta: https://sites.google.com/view/katsuyahottanote
+Yawen Zou: https://zou-yawen.github.io/
+Jun Yu: https://www.eng.niigata-u.ac.jp/~yujun/
+Yu Ding: https://yu-ding-2026.github.io/
+Jianjian Qin: https://sjxy.nbt.edu.cn/info/1111/4307.htm
+
+# 個人ページがない研究室メンバー（研究室のメンバーページにリンク）
+Kousuke Yamamoto: https://www.labzhang.com/member/
+Shohei Fuwa: https://www.labzhang.com/member/
+Akari Inaba: https://www.labzhang.com/member/
+Sosuke Suzuki: https://www.labzhang.com/member/
+Rikuto Otake: https://www.labzhang.com/member/
+
+# 日本語名（国内会議の論文用）
+張潮: https://www.labzhang.com/
+坂井俊介: https://shunsuke.ai/
+前田駿: https://sites.google.com/view/shunmaeda
+顧淳祉: https://sites.google.com/view/gczjp/
+韋一金: https://mangx.github.io/cv/
+堀田克哉: https://sites.google.com/view/katsuyahottanote
+鄒亜文: https://zou-yawen.github.io/
+余俊: https://www.eng.niigata-u.ac.jp/~yujun/
+大竹陸友: https://www.labzhang.com/member/
+
+# リンク先が未確認の共著者（URL が分かったら、行頭の「# 」を消して URL を書き足します）
+# Zi Wang:
+# Koji Shimizu:
+# Junya Yamauchi:
+# Ran Dong:
+# Haoran Xie:
+# Hangli Ge:
+# Shogo Tokai:
+# 東海彰吾:
+# Shangce Gao:

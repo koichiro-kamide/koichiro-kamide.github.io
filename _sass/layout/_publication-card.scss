@@ -1,6 +1,7 @@
 /* ==========================================================================
    PUBLICATION CARDS
-   Markup: _includes/publication-card.html / Data: _data/publications.yml
+   Markup: _includes/publication-card.html
+   Data:   _data/publications.yml, _data/coauthors.yml
    ========================================================================== */
 
 $pub-image-width: 220px;
@@ -37,7 +38,7 @@ html[data-theme="dark"] {
     gap: 1.25em;
   }
 
-  /* Teaser image */
+  /* Teaser image: 16:9 frame, filled by center-cropping (image_fit: contain shows the whole figure) */
   .pub-card__media {
     flex: 0 0 auto;
     width: 100%;
@@ -52,19 +53,19 @@ html[data-theme="dark"] {
       display: block;
       box-sizing: border-box;
       width: 100%;
-      aspect-ratio: 4 / 3;
+      aspect-ratio: 16 / 9;
       border: 1px solid var(--pub-frame);
       border-radius: 6px;
     }
 
     img {
       height: auto;
-      object-fit: contain;
+      object-fit: cover;
       background-color: #fff;
       transition: transform 0.2s ease-out, border-color 0.2s ease-out, box-shadow 0.2s ease-out;
 
-      &.pub-card__img--cover {
-        object-fit: cover;
+      &.pub-card__img--contain {
+        object-fit: contain;
       }
     }
 
@@ -157,6 +158,21 @@ html[data-theme="dark"] {
 
   .pub-card__me {
     font-weight: 700;
+  }
+
+  /* Co-author links (_data/coauthors.yml): dotted underline, accent color on hover */
+  .pub-card__authors a {
+    color: inherit;
+    text-decoration: underline dotted;
+    text-decoration-color: var(--global-text-color-light);
+    text-underline-offset: 0.2em;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--pub-accent);
+      text-decoration: underline solid;
+      text-decoration-color: currentColor;
+    }
   }
 
   .pub-card__links {

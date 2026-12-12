@@ -1,26 +1,46 @@
 {%- comment -%}
   Publication card (image on the left, details on the right).
-  Usage: include publication-card.html with pub=<an item of site.data.publications>
-  Data:  _data/publications.yml / Styles: _sass/layout/_publication-card.scss
-  Note:  _layouts/compress.html joins all lines in production,
-         so the script below must not use // comments.
+  Usage:  include publication-card.html with pub=<an item of site.data.publications>
+  Data:   _data/publications.yml (papers), _data/coauthors.yml (co-author links)
+  Styles: _sass/layout/_publication-card.scss
+  Links to other sites (title, buttons, co-authors) open in a new tab.
+  Note:   _layouts/compress.html joins all lines in production,
+          so the script below must not use // comments.
 {%- endcomment -%}
 {%- assign card = include.pub -%}
-{%- assign card_authors = card.authors | escape -%}
-{%- for my_name in site.publication_my_names -%}
-{%- capture my_name_html -%}<strong class="pub-card__me">{{ my_name }}</strong>{%- endcapture -%}
-{%- assign card_authors = card_authors | replace: my_name, my_name_html -%}
+{%- capture card_authors -%}
+{%- assign author_count = 0 -%}
+{%- assign author_items = card.authors | replace: "、", "," | split: "," -%}
+{%- for author_item in author_items -%}
+{%- assign author_text = author_item | strip -%}
+{%- if author_text == "" -%}{%- continue -%}{%- endif -%}
+{%- assign author_name = author_text | remove: "*" | remove: "†" | remove: "‡" | strip -%}
+{%- assign author_mark = author_text | remove_first: author_name | strip -%}
+{%- assign author_compact = author_name | remove: " " | remove: "　" -%}
+{%- assign author_url = site.data.coauthors[author_name] -%}
+{%- unless author_url -%}{%- assign author_url = site.data.coauthors[author_compact] -%}{%- endunless -%}
+{%- if author_count > 0 -%}, {% endif -%}
+{%- if site.publication_my_names contains author_name or site.publication_my_names contains author_compact -%}
+<strong class="pub-card__me">{{ author_name | escape }}</strong>
+{%- elsif author_url -%}
+<a href="{{ author_url | escape }}"{% if author_url contains "://" %} target="_blank" rel="noopener"{% endif %}>{{ author_name | escape }}</a>
+{%- else -%}
+{{ author_name | escape }}
+{%- endif -%}
+{{ author_mark | escape }}
+{%- assign author_count = author_count | plus: 1 -%}
 {%- endfor -%}
+{%- endcapture -%}
 {%- assign card_main_link = card.links | first -%}
 <article class="pub-card" id="pub-{{ card.id }}">
 <div class="pub-card__media">
 {%- if card.image -%}
 {%- assign card_image_url = card.image | relative_url -%}
 <a class="pub-card__image-link image-popup" href="{{ card_image_url }}" title="{{ card.title | escape }}">
-<img{% if card.image_fit == "cover" %} class="pub-card__img--cover"{% endif %} src="{{ card_image_url }}" alt="{{ card.image_alt | default: card.title | escape }}" width="440" height="330" loading="lazy">
+<img{% if card.image_fit == "contain" %} class="pub-card__img--contain"{% endif %} src="{{ card_image_url }}" alt="{{ card.image_alt | default: card.title | escape }}" width="480" height="270" loading="lazy">
 </a>
 {%- else -%}
-<div class="pub-card__placeholder" aria-hidden="true">Teaser image<br>(4:3)</div>
+<div class="pub-card__placeholder" aria-hidden="true">Teaser image<br>(16:9)</div>
 {%- endif -%}
 </div>
 <div class="pub-card__body">
@@ -29,13 +49,13 @@
 {%- for award in card.awards -%}<span class="pub-badge pub-badge--award">🏆 {{ award }}</span>{%- endfor -%}
 </div>
 <h3 class="pub-card__title">
-{%- if card_main_link -%}<a href="{{ card_main_link.url }}">{{ card.title }}</a>{%- else -%}{{ card.title }}{%- endif -%}
+{%- if card_main_link -%}<a href="{{ card_main_link.url | escape }}"{% if card_main_link.url contains "://" %} target="_blank" rel="noopener"{% endif %}>{{ card.title }}</a>{%- else -%}{{ card.title }}{%- endif -%}
 </h3>
 <p class="pub-card__authors">{{ card_authors }}</p>
 <p class="pub-card__venue"><em>{{ card.venue }}</em>{% if card.details %}, {{ card.details }}{% endif %}, {{ card.year }}</p>
 {%- if card.links.size > 0 or card.bibtex -%}
 <div class="pub-card__links">
-{%- for link in card.links -%}<a class="pub-btn" href="{{ link.url }}">{{ link.label }}</a>{%- endfor -%}
+{%- for link in card.links -%}<a class="pub-btn" href="{{ link.url | escape }}"{% if link.url contains "://" %} target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>{%- endfor -%}
 {%- if card.bibtex -%}<button type="button" class="pub-btn" data-bibtex-toggle aria-expanded="false" aria-controls="bibtex-{{ card.id }}">BibTeX</button>{%- endif -%}
 </div>
 {%- endif -%}

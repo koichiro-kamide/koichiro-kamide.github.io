@@ -4,12 +4,15 @@
 # selected : true にすると Selected Publications に表示
 # type     : journal / international / domestic / preprint（バッジの色が決まる）
 # badge    : バッジに表示する略称（例: "KBS 2026"）
+# authors  : 著者を「, 」区切りで書く。自分の名前は太字になり、
+#            _data/coauthors.yml に載っている共著者は名前がリンクになる
 # image    : 図のパス（例: /images/publications/kbs2026.webp）。クリックで拡大表示
 #            空欄のあいだは点線の枠を表示
-# image_fit: 省略時は図全体を 4:3 の枠に収める。cover にすると枠いっぱいに表示（はみ出た部分は切れる）
+# image_fit: 省略時は 16:9 の枠いっぱいに表示（はみ出た部分は中央を基準に切り抜き）。
+#            contain にすると切り抜かずに図全体を表示（枠との差は白い余白になる）
 # image_alt: 図の説明（読み上げ用）
 # awards   : 受賞があれば列挙（金色のバッジになる）
-# links    : 先頭のリンクが論文タイトルのリンク先になる
+# links    : 先頭のリンクが論文タイトルのリンク先になる。他のサイトへのリンクは新しいタブで開く
 # bibtex   : 書くと BibTeX ボタンが表示される
 
 - id: kbs2026

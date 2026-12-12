@@ -53,7 +53,7 @@
 {%- for photo in news_item.photos -%}
 {%- if photo.video %}
 <div id="news-video-{{ news_item.date | date: '%Y%m%d' }}-{{ forloop.index }}" class="about-news__video-box mfp-hide">
-<video src="{{ photo.video | relative_url }}" poster="{{ photo.src | relative_url }}" controls playsinline muted preload="none"></video>
+<video src="{{ photo.video | relative_url }}" poster="{{ photo.src | relative_url }}" controls playsinline preload="none"></video>
 <p class="about-news__video-caption">{{ photo.alt | escape }}</p>
 </div>
 {%- endif -%}

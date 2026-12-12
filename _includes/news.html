@@ -25,7 +25,8 @@
 {%- comment -%}
   News photos: each item's photos form their own gallery in the site's image viewer (Magnific Popup from main.min.js,
   which loads at the end of the page). Without it, a photo link just opens the image.
-  Videos (class mfp-inline) play in the viewer and are paused when it moves on or closes.
+  Videos (class mfp-inline) play in the viewer with sound and are paused when it moves on or closes;
+  if the browser blocks playing with sound, they start muted (the player's sound button turns it on).
 {%- endcomment %}
 <script>
   document.addEventListener("DOMContentLoaded", function () {
@@ -58,7 +59,13 @@
             if (video) {
               var playing = video.play();
               if (playing && playing.catch) {
-                playing.catch(function () {});
+                playing.catch(function () {
+                  video.muted = true;
+                  var mutedPlaying = video.play();
+                  if (mutedPlaying && mutedPlaying.catch) {
+                    mutedPlaying.catch(function () {});
+                  }
+                });
               }
             }
           },

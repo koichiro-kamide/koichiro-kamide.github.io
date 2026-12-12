@@ -2,7 +2,7 @@
    Publication cards (_includes/publication-card.html)
    - "BibTeX" button: shows / hides the BibTeX of a card
    - "Copy" button: copies the BibTeX to the clipboard
-   - Filter buttons (data-pub-filter, e.g. on _pages/preview-publications.html):
+   - Filter buttons (data-pub-filter, e.g. on _pages/publications.html):
      show all sections, only one type (data-pub-type), or "first": only the
      cards marked data-pub-first (first-author papers), in every section
    Styles: _sass/layout/_publication-card.scss

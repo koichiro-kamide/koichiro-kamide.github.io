@@ -3,10 +3,10 @@
    ========================================================================== */
 
 $(document).ready(function () {
-  // detect OS/browser preference
-  const browserPref = window.matchMedia('(prefers-color-scheme: dark)').matches
-    ? 'dark'
-    : 'light';
+  // Always light: the site no longer follows the OS dark mode setting
+  // (the dark colors stay in _sass/theme/_dark.scss for the theme editor, ?theme-editor).
+  // assets/js/main.min.js was edited the same way by hand; rebuild it with "npm run build:js" after changing this file.
+  const browserPref = 'light';
 
   // Set the theme on page load or when explicitly called
   var setTheme = function (theme) {
@@ -26,15 +26,6 @@ $(document).ready(function () {
   };
 
   setTheme();
-
-  // if user hasn't chosen a theme, follow OS changes
-  window
-    .matchMedia('(prefers-color-scheme: dark)')
-    .addEventListener("change", (e) => {
-      if (!localStorage.getItem("theme")) {
-        setTheme(e.matches ? "dark" : "light");
-      }
-    });
 
   // Toggle the theme manually
   var toggleTheme = function () {

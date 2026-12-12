@@ -9,14 +9,14 @@
 | パス | 内容 |
 |---|---|
 | `_pages/about.md` | トップページ（自己紹介・業績、日本語／中文／English 切替） |
-| `_pages/preview-publications.html` | 論文カードの試作ページ（`/preview/publications/`、検索エンジン対象外） |
+| `_pages/publications.html` | 論文ページ（`/publications/`、全論文のカードと絞り込み。旧 `/preview/publications/` からは自動で転送） |
 | `_data/publications.yml` | 論文カードに表示する業績データ |
 | `_data/coauthors.yml` | 共著者のリンク先（論文カードの著者名をクリックすると開くページ） |
 | `_includes/publication-card.html` | 論文カードの HTML |
 | `_sass/layout/_publication-card.scss` | 論文カードのスタイル（カードとバッジの色を含む） |
 | `assets/js/publications.js` | 論文カードの BibTeX の表示・コピーと、種類での絞り込み |
 | `assets/js/pub-lightbox.js` | 論文カードの図の拡大表示（ホイールで拡大・縮小、ドラッグで移動） |
-| `_sass/theme/_default.scss`, `_sass/theme/_dark.scss` | サイトの色（ライト／ダーク。トップページの言語ボタンと業績リストの枠も含む） |
+| `_sass/theme/_default.scss`, `_sass/theme/_dark.scss` | サイトの色（ライト／ダーク。トップページの言語ボタンと業績リストの枠も含む）。サイトは常にライトで表示（`assets/js/_main.js` と `main.min.js`） |
 | `_sass/layout/_base.scss` | フォント（`--font-sans`: 英語 Inter、日本語 Noto Sans JP、中国語 Noto Sans SC。読み込みは `_includes/head/custom.html`） |
 | `assets/js/theme-editor.js` | 色を試すツール（下の「色の調整」） |
 | `_config.yml` | サイト全体の設定（名前、説明文、サイドバーのリンクなど） |
@@ -44,7 +44,7 @@ bundle exec jekyll serve -l -H localhost
 
 どのページでも、アドレスの末尾に `?theme-editor` を付けて開くと（例: https://koichiro-kamide.github.io/?theme-editor ）、右下に色の調整パネルが出ます。
 
-- 色の四角をクリックして選ぶと、すぐにページに反映されます。「ライト／ダーク」で、どちらのテーマの色を変えるかを選びます（サイトはふだん OS の設定に合わせて切り替わりますが、エディタを使っている間はここで選んだほうで表示します）。
+- 色の四角をクリックして選ぶと、すぐにページに反映されます。「ライト／ダーク」で、どちらのテーマの色を変えるかを選びます（サイトはふだん常にライトで表示します。ダークの色はエディタを使っている間だけ、ここでダークを選ぶと表示されます）。
 - 右の数字はコントラスト比です。文字は 4.5:1 以上が読みやすさの目安です。
 - 選んだ色はこのブラウザだけに保存され、ほかのページに移っても残ります。サイトのファイルは変わりません。
 - 「変更をコピー」で、変更した色を CSS としてコピーできます。これをテーマのファイル（ライトは `_sass/theme/_default.scss`、ダークは `_sass/theme/_dark.scss`、論文カードの色は `_sass/layout/_publication-card.scss`）に書き写すと、サイトに反映されます。

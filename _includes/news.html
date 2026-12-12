@@ -13,9 +13,9 @@
   Filter by tag (tag: in _data/news.yml). Same look as the publications page filter (.pub-filter, _publication-card.scss);
   hidden in the HTML so it only appears when the script below runs. "All" shows the usual 5 + past news;
   a tag shows every item with that tag in one list (past news opened, its summary hidden).
-  Buttons: tag|emoji|ja|zh|en
+  Buttons: tag|emoji|ja|zh|en, separated by commas (labels may contain ";", e.g. &amp;)
 {%- endcomment -%}
-{%- assign news_filters = "research|📄|研究|研究|Research;award|🏆|受賞|获奖|Awards;milestone|🎓|節目|里程碑|Milestones;lab|☕|研究室の日常|研究室日常|Lab Life" | split: ";" -%}
+{%- assign news_filters = "research|📄|研究|研究|Research,award|🏆|受賞・表彰|奖项与荣誉|Awards &amp; Honors,milestone|🎓|節目|里程碑|Milestones,lab|☕|研究室の日常|研究室日常|Lab Life" | split: "," -%}
 <div class="pub-filter about-news-filter" role="group" aria-label="Filter news" hidden>
 <button type="button" class="pub-filter__btn" data-news-filter="all" aria-pressed="true"><span data-language-text="ja">すべて</span><span data-language-text="zh" lang="zh-CN">全部</span><span data-language-text="en" lang="en">All</span> <span class="pub-filter__count">{{ site.data.news.size }}</span></button>
 {%- for news_filter in news_filters -%}

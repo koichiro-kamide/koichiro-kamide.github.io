@@ -9,6 +9,21 @@
 {%- capture news_items_recent -%}
 {%- for item in site.data.news limit: news_shown -%}{% include news-item.html item=item %}{%- endfor -%}
 {%- endcapture -%}
+{%- comment -%}
+  Filter by tag (tag: in _data/news.yml). Same look as the publications page filter (.pub-filter, _publication-card.scss);
+  hidden in the HTML so it only appears when the script below runs. "All" shows the usual 5 + past news;
+  a tag shows every item with that tag in one list (past news opened, its summary hidden).
+  Buttons: tag|emoji|ja|zh|en
+{%- endcomment -%}
+{%- assign news_filters = "research|📄|研究|研究|Research;award|🏆|受賞|获奖|Awards;milestone|🎓|節目|里程碑|Milestones;lab|☕|研究室の日常|研究室日常|Lab Life" | split: ";" -%}
+<div class="pub-filter about-news-filter" role="group" aria-label="Filter news" hidden>
+<button type="button" class="pub-filter__btn" data-news-filter="all" aria-pressed="true"><span data-language-text="ja">すべて</span><span data-language-text="zh" lang="zh-CN">全部</span><span data-language-text="en" lang="en">All</span> <span class="pub-filter__count">{{ site.data.news.size }}</span></button>
+{%- for news_filter in news_filters -%}
+{%- assign news_filter_parts = news_filter | split: "|" -%}
+{%- assign news_filter_items = site.data.news | where: "tag", news_filter_parts[0] %}
+<button type="button" class="pub-filter__btn" data-news-filter="{{ news_filter_parts[0] }}" aria-pressed="false">{{ news_filter_parts[1] }} <span data-language-text="ja">{{ news_filter_parts[2] }}</span><span data-language-text="zh" lang="zh-CN">{{ news_filter_parts[3] }}</span><span data-language-text="en" lang="en">{{ news_filter_parts[4] }}</span> <span class="pub-filter__count">{{ news_filter_items.size }}</span></button>
+{%- endfor %}
+</div>
 <ul class="about-news">{{ news_items_recent }}</ul>
 {%- if news_rest > 0 %}
 <details class="about-news-more">
@@ -30,6 +45,44 @@
   The <video> has class mfp-prevent-close so tapping it (e.g. its controls on a phone) does not close the viewer.
 {%- endcomment %}
 <script>
+  (function () {
+    var bar = document.querySelector(".about-news-filter");
+    if (!bar) {
+      return;
+    }
+    var more = document.querySelector(".about-news-more");
+    var filtered = false;
+    var moreWasOpen = false;
+    bar.hidden = false;
+    bar.addEventListener("click", function (event) {
+      var button = event.target.closest ? event.target.closest("[data-news-filter]") : null;
+      if (!button) {
+        return;
+      }
+      var tag = button.getAttribute("data-news-filter");
+      bar.querySelectorAll("[data-news-filter]").forEach(function (other) {
+        other.setAttribute("aria-pressed", other === button ? "true" : "false");
+      });
+      document.querySelectorAll(".about-news > li[data-news-tag]").forEach(function (item) {
+        item.hidden = tag !== "all" && item.getAttribute("data-news-tag") !== tag;
+      });
+      if (!more) {
+        return;
+      }
+      if (tag !== "all") {
+        if (!filtered) {
+          moreWasOpen = more.open;
+        }
+        more.open = true;
+        more.classList.add("is-filtered");
+        filtered = true;
+      } else if (filtered) {
+        more.open = moreWasOpen;
+        more.classList.remove("is-filtered");
+        filtered = false;
+      }
+    });
+  })();
   document.addEventListener("DOMContentLoaded", function () {
     var $ = window.jQuery;
     if (!$ || !$.fn.magnificPopup) {

@@ -214,6 +214,16 @@ redirect_from:
     top: -44px;
     color: #fff;
   }
+  /* News filter (tag: in _data/news.yml): the buttons use the publications page style (.pub-filter) */
+  .about-news-filter {
+    margin: 0 0 0.6rem;
+  }
+  .about-news li[hidden] {
+    display: none;
+  }
+  .about-news-more.is-filtered > summary {
+    display: none;
+  }
   .about-news-more summary {
     margin: 0.4rem 0;
     color: var(--global-link-color);

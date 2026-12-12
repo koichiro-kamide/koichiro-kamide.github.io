@@ -3,7 +3,11 @@
 # トップページには上から5件、残りは「過去のニュース」に折りたたんで表示します。
 #
 # date  : 日付（YYYY-MM-DD）。発表・受賞は実際の発表日・受賞日、採択は採択の通知日
-# award : true にすると先頭に 🏆 を付ける
+# tag   : 分類（必須）。先頭の絵文字と、トップページのフィルターのボタンに対応
+#         research  📄 論文の採択・発表・公開
+#         award     🏆 受賞・表彰・授業料免除など
+#         milestone 🎓 研究室配属・卒業論文・進学・入試の合格など
+#         lab       ☕ 研究室の日常（新メンバー・見学・設備など）
 # url   : 書くと文がリンクになる（論文ページのカードは /publications/#pub-<publications.yml の id>）
 # ja / zh / en : 各言語の文（トップページの言語切り替えに合わせて表示）。<strong>…</strong> で太字
 # photos: （任意）写真。文の下の「写真を見る」で開き、クリックで拡大。src は images/news/ に置いた画像、alt は写真の説明
@@ -30,12 +34,14 @@
 # 出典: 張研究室のニュース（https://www.labzhang.com/）のうち上出に関係するもの、ほか
 
 - date: 2026-12-08
+  tag: research
   url: /publications/#pub-si2026
   ja: "<strong>異なる骨格形式に対応可能な人物動作認識</strong>に関する共著論文が、SI2026 で発表されました。"
   zh: "关于<strong>可适配不同骨架格式的人体动作识别</strong>的合著论文，在 SI2026 上进行了汇报。"
   en: "Our paper on <strong>human action recognition that works across different skeleton formats</strong> was presented at SICE SI2026."
 
 - date: 2026-11-13
+  tag: award
   ja: "富山大学の<strong>卓越した学生に対する授業料免除</strong>（2026年度後期・全額免除）の対象者に選ばれました。"
   zh: "我入选了富山大学<strong>优秀学生学费减免</strong>（2026学年度后期，全额减免）。"
   en: "I was selected for the <strong>Tuition Exemption for Outstanding Students</strong> (full exemption, second semester of 2026) at the University of Toyama."
@@ -45,11 +51,13 @@
       alt: "授業料免除決定通知書（免除額は非表示） / Notice of the tuition exemption (amount hidden)"
 
 - date: 2026-09-28
+  tag: lab
   ja: "張研究室に、さらに<strong>1名の留学生</strong>が研究生として加わりました。"
   zh: "张研究室又新加入了<strong>1名外国留学生</strong>。"
   en: "<strong>Another international research student</strong> joined the Zhang Lab."
 
 - date: 2026-09-01
+  tag: milestone
   ja: "富山大学大学院 理工学研究科の<strong>博士後期課程入学試験に合格</strong>しました。引き続き張潮先生のご指導の下で研究に取り組みます。"
   zh: "我通过了富山大学研究生院理工学研究科的<strong>博士研究生入学考试</strong>，将继续在张潮教授的指导下开展研究。"
   en: "I passed the <strong>entrance examination for the doctoral program</strong> at the Graduate School of Science and Engineering, University of Toyama, and will continue my research under the supervision of Prof. Chao Zhang."
@@ -59,6 +67,7 @@
       alt: "博士後期課程入試の合格通知書（受験番号は非表示） / Notice of passing the doctoral entrance examination (exam number hidden)"
 
 - date: 2026-09-01
+  tag: research
   url: /publications/#pub-jiasc2026
   ja: "Alpha-CLIP を用いた<strong>言語指示に基づくロボットの把持検出</strong>に関する筆頭著者論文が、JIASC 2026 で発表されました。"
   zh: "我的第一作者论文——利用 Alpha-CLIP 实现<strong>基于语言指令的机器人抓取检测</strong>，在 JIASC 2026 上进行了汇报。"
@@ -76,24 +85,27 @@
       alt: "岡山の桃太郎像 / The Momotaro statue in Okayama"
 
 - date: 2026-08-10
+  tag: research
   url: /publications/#pub-gcce2026
   ja: "合成画像を活用して<strong>ドローン画像中の非歩行者の検出精度</strong>を高める共著論文が、IEEE GCCE 2026 に採択されました。"
   zh: "利用合成图像提升<strong>无人机图像中非行人的检测精度</strong>的合著论文，被 IEEE GCCE 2026 录用。"
   en: "Our paper on improving <strong>non-pedestrian human detection in UAV images</strong> with synthetic image composition was accepted to IEEE GCCE 2026."
 
 - date: 2026-07-30
+  tag: lab
   ja: "張研究室に、新たに<strong>1名の留学生</strong>が研究生として加わりました。"
   zh: "张研究室新加入了<strong>1名外国留学生</strong>。"
   en: "<strong>A new international research student</strong> joined the Zhang Lab."
 
 - date: 2026-07-11
+  tag: research
   url: /publications/#pub-aciiw2026
   ja: "<strong>3次元の身体動作から感情を認識</strong>する共著論文が、ACII 2026 の MMAC Challenge に採択されました。"
   zh: "<strong>从三维身体动作中识别情感</strong>的合著论文，被 ACII 2026 MMAC Challenge 录用。"
   en: "Our paper on <strong>emotion recognition from 3D body motion</strong> was accepted to the MMAC Challenge at ACII 2026."
 
 - date: 2026-06-20
-  award: true
+  tag: award
   url: /publications/#pub-condensation2026
   ja: "<strong>骨格動作データセットの凝縮</strong>により学習時間を89%以上削減する共著論文が、NICOGRAPH International 2026 で <strong>Short Paper Award</strong> を受賞しました。"
   zh: "通过<strong>骨架动作数据集浓缩</strong>将训练时间缩短89%以上的合著论文，在 NICOGRAPH International 2026 获得 <strong>Short Paper Award</strong>。"
@@ -104,35 +116,41 @@
       alt: "Short Paper Award の賞状（署名と印影はぼかしています） / The Short Paper Award certificate (signature and seal blurred)"
 
 - date: 2026-05-31
+  tag: research
   url: /publications/#pub-vt3dad2026
   ja: "視覚特徴と言語特徴を統合した<strong>カテゴリ横断型3次元異常検知</strong>に関する共著論文（VT-3DAD）が、ICMV 2026 に採択されました。"
   zh: "融合视觉与语言特征的<strong>跨类别三维异常检测</strong>合著论文（VT-3DAD），被 ICMV 2026 录用。"
   en: "Our paper on <strong>cross-category 3D anomaly detection</strong> that combines visual and language features (VT-3DAD) was accepted to ICMV 2026."
 
 - date: 2026-04-30
+  tag: research
   url: /publications/#pub-dmp3dad2026
   ja: "多視点の深度画像を用いて、少数の正常サンプルから<strong>カテゴリ横断型3次元異常検知</strong>を行う共著論文（DMP-3DAD）が、<strong>IEICE Transactions on Information and Systems</strong> に採択されました。"
   zh: "将三维形状转换为多视角深度图、仅凭少量正常样本实现<strong>跨类别三维异常检测</strong>的合著论文（DMP-3DAD），被 <strong>IEICE Transactions on Information and Systems</strong> 录用。"
   en: "Our paper on <strong>cross-category 3D anomaly detection</strong> from a few normal samples using multi-view depth images (DMP-3DAD) was accepted to <strong>IEICE Transactions on Information and Systems</strong>."
 
 - date: 2026-04-23
+  tag: research
   url: /publications/#pub-fgsynth2026
   ja: "疑似的な欠陥を検査対象の物体上に生成して学習する<strong>画像異常検知</strong>の共著論文が、NICOGRAPH International 2026 のポスター発表に採択されました。"
   zh: "在检测对象上生成伪缺陷进行学习的<strong>图像异常检测</strong>合著论文，被 NICOGRAPH International 2026 海报展示录用。"
   en: "Our poster paper on <strong>image anomaly detection</strong> that learns from synthetic defects placed on the inspected objects was accepted to NICOGRAPH International 2026."
 
 - date: 2026-04-10
+  tag: lab
   ja: "張研究室に、新たに<strong>学部4年生5名</strong>が加わりました。"
   zh: "张研究室新加入了<strong>5名本科四年级学生</strong>。"
   en: "<strong>Five fourth-year undergraduates</strong> joined the Zhang Lab."
 
 - date: 2026-03-19
+  tag: research
   url: /publications/#pub-condensation2026
   ja: "<strong>骨格ベースの動作認識・動作異常検知</strong>に関する共著論文3本が、NICOGRAPH International 2026 に採択されました。"
   zh: "关于<strong>骨架动作识别与动作异常检测</strong>的3篇合著论文，被 NICOGRAPH International 2026 录用。"
   en: "Three of our papers on <strong>skeleton-based action recognition and action anomaly detection</strong> were accepted to NICOGRAPH International 2026."
 
 - date: 2026-02-26
+  tag: lab
   ja: "インドの学生の皆さんが、<strong>張研究室の見学</strong>に来てくれました。"
   zh: "来自印度的学生们来<strong>参观了张研究室</strong>。"
   en: "Students from India <strong>visited the Zhang Lab</strong>."
@@ -142,29 +160,34 @@
       alt: "研究室を見学するインドの学生の皆さん。中央の白い服が自分です（見学の方の顔はぼかしています） / Students from India visiting the lab; I am in the middle in white (visitors' faces blurred)"
 
 - date: 2026-02-12
+  tag: research
   url: /publications/#pub-3dkeyad2026
   ja: "高解像度の3次元点群から微細な形状の欠陥を見つける<strong>3次元異常検知</strong>の共著論文（3DKeyAD）が、<strong>IEICE Transactions on Information and Systems</strong> に採択されました。"
   zh: "从高分辨率三维点云中发现细微形状缺陷的<strong>三维异常检测</strong>合著论文（3DKeyAD），被 <strong>IEICE Transactions on Information and Systems</strong> 录用。"
   en: "Our paper on <strong>3D anomaly detection</strong> that finds subtle geometric defects in high-resolution point clouds (3DKeyAD) was accepted to <strong>IEICE Transactions on Information and Systems</strong>."
 
 - date: 2025-12-15
+  tag: research
   url: https://arxiv.org/abs/2512.13560
   ja: "2人の人物の動きと位置関係をあわせて捉える<strong>人物間インタラクションの3次元異常検知</strong>に関する共著論文が、arXiv で公開されました。"
   zh: "同时捕捉两人动作与位置关系的<strong>三维人际交互异常检测</strong>合著论文，已在 arXiv 公开。"
   en: "Our paper on <strong>3D human-human interaction anomaly detection</strong>, which models two people's motion and spatial relation together, is now on arXiv."
 
 - date: 2025-12-09
+  tag: research
   url: /publications/#pub-kbs2026
   ja: "少数の正常動作から正常性を柔軟に定義し、カテゴリごとの再学習を不要にする<strong>Few-shot 人物動作異常検知</strong>の筆頭著者論文が、<strong>Knowledge-Based Systems</strong>（IF 7.6）に採択されました。"
   zh: "仅凭少量正常动作灵活定义正常性、无需按类别重新训练的<strong>小样本人体动作异常检测</strong>第一作者论文，被 <strong>Knowledge-Based Systems</strong>（IF 7.6）录用。"
   en: "My first-author paper on <strong>unified few-shot human action anomaly detection</strong>, which adapts to new normal actions without retraining, was accepted to <strong>Knowledge-Based Systems</strong> (IF 7.6)."
 
 - date: 2025-10-14
+  tag: lab
   ja: "張研究室に、新たに<strong>5名の留学生</strong>が研究生として加わりました。研究室の留学生がさらに増え、ますます国際的な環境になりました。"
   zh: "张研究室又新加入了<strong>5名外国留学生</strong>，研究室变得更加国际化。"
   en: "<strong>Five more international research students</strong> joined the Zhang Lab, making it an even more international place."
 
 - date: 2025-08-28
+  tag: research
   url: /publications/#pub-eiss2025-kamide
   ja: "<strong>データ拡張を用いた人物動作異常検知</strong>に関する筆頭著者論文を、IEEJ EIS 2025 で発表しました。同大会では、複数人物の相互作用を考慮した動作異常検知に関する共著論文も発表されました。"
   zh: "我在 IEEJ EIS 2025 上汇报了关于<strong>基于数据增强的人体动作异常检测</strong>的第一作者论文。同一大会上还汇报了考虑多人交互的动作异常检测合著论文。"
@@ -184,13 +207,14 @@
       alt: "神々しく輝きながら眠る猫 / A cat napping in a heavenly glow"
 
 - date: 2025-08-26
+  tag: research
   url: https://arxiv.org/abs/2508.17726
   ja: "<strong>Few-shot 人物動作異常検知</strong>に関する筆頭著者論文を、arXiv で公開しました。"
   zh: "关于<strong>小样本人体动作异常检测</strong>的第一作者论文，已在 arXiv 公开。"
   en: "My first-author paper on <strong>few-shot human action anomaly detection</strong> is now available on arXiv."
 
 - date: 2025-06-06
-  award: true
+  tag: award
   url: /publications/#pub-qcav2025
   ja: "複数種類の特徴を統合してデータを分類する<strong>マルチビュークラスタリング</strong>の共著論文が、QCAV 2025 で <strong>Best Paper Award</strong> を受賞しました。"
   zh: "融合多种特征对数据进行分类的<strong>多视图聚类</strong>合著论文，在 QCAV 2025 获得 <strong>Best Paper Award</strong>。"
@@ -201,11 +225,13 @@
       alt: "Best Paper Award の賞状（署名はぼかしています） / The Best Paper Award certificate (signatures blurred)"
 
 - date: 2025-04-10
+  tag: lab
   ja: "張研究室に、新たに<strong>学部4年生5名</strong>と、研究生として<strong>留学生2名</strong>が加わりました。"
   zh: "张研究室新加入了<strong>5名本科四年级学生</strong>和<strong>2名外国留学生</strong>。"
   en: "<strong>Five fourth-year undergraduates</strong> and <strong>two international research students</strong> joined the Zhang Lab."
 
 - date: 2025-04-01
+  tag: milestone
   ja: "富山大学大学院 理工学研究科の<strong>修士課程に進学</strong>しました。引き続き張研究室で、コンピュータビジョンと機械学習の研究に取り組みます。"
   zh: "我进入富山大学研究生院理工学研究科，开始了<strong>硕士研究生阶段</strong>的学习，并将继续在张研究室从事计算机视觉与机器学习研究。"
   en: "I started my <strong>master's studies</strong> at the Graduate School of Science and Engineering, University of Toyama, continuing my research in computer vision and machine learning in the Zhang Lab."
@@ -216,6 +242,7 @@
       alt: "満開の桜にかかった虹（空は富山でおなじみの曇り空） / A rainbow over the cherry blossoms, under Toyama's usual cloudy sky"
 
 - date: 2025-03-05
+  tag: research
   url: /publications/#pub-dia2025
   ja: "1つのモデルですべての動作カテゴリに対応する<strong>人物動作異常検知</strong>の筆頭著者論文を、DIA 2025 で発表しました。"
   zh: "我在 DIA 2025 上汇报了用一个模型应对所有动作类别的<strong>人体动作异常检测</strong>第一作者论文。"
@@ -236,13 +263,14 @@
       alt: "敦賀赤レンガ倉庫のキャラクターのパネル / A character standee at the Tsuruga Red Brick Warehouse"
 
 - date: 2025-02-22
-  award: true
+  tag: award
   url: /publications/#pub-ite-me2025
   ja: "少数の正常サンプルによる<strong>3次元人物動作異常検知</strong>の研究を映像情報メディア学会 メディア工学研究会（ME）で発表し、<strong>研究奨励賞</strong>を受賞しました。"
   zh: "我在日本映像信息媒体学会媒体工学研究会（ME）上汇报了基于少量正常样本的<strong>三维人体动作异常检测</strong>研究，并获得<strong>研究奖励奖</strong>。"
   en: "I received the <strong>Research Encouragement Award</strong> at the ITE Media Engineering (ME) meeting for my work on <strong>few-shot 3D human action anomaly detection</strong>."
 
 - date: 2025-02-12
+  tag: milestone
   ja: "人物動作異常検知に関する<strong>卒業研究</strong>の発表を終え、卒業論文を完成させました。ご指導いただいた張潮先生と、支えてくださった研究室の皆さんに感謝します。"
   zh: "我完成了关于人体动作异常检测的<strong>本科毕业研究</strong>答辩与毕业论文。衷心感谢张潮教授的悉心指导和研究室伙伴们的支持。"
   en: "I presented and completed my <strong>undergraduate thesis</strong> on human action anomaly detection. Many thanks to Prof. Chao Zhang and my lab members for their guidance and support."
@@ -263,6 +291,7 @@
       alt: "卒論の提出（研究室の共有フォルダ） / Submitting my thesis to the lab's shared folder"
 
 - date: 2025-01-25
+  tag: lab
   ja: "研究室の水道工事が終わり、ついに<strong>水道水が飲めるように</strong>なりました。小さな変化ですが嬉しくて、さっそくカップ焼きそばを作って試しました。"
   zh: "研究室的水管改造完成了，终于<strong>可以直接饮用自来水</strong>了。虽然只是一个小小的变化，但我太高兴了，马上就用它泡了一碗杯装炒面。"
   en: "Our lab finally has <strong>drinkable tap water</strong>. A small improvement, but I was so happy that I tried it right away with a cup of instant yakisoba."
@@ -279,18 +308,21 @@
       alt: "嬉しくてさっそく作ったカップ焼きそば / Instant yakisoba, made right away to celebrate"
 
 - date: 2025-01-07
+  tag: research
   url: /publications/#pub-dia2025
   ja: "1つのモデルですべての動作カテゴリに対応する<strong>人物動作異常検知</strong>の筆頭著者論文が、DIA 2025 に採択されました。"
   zh: "用一个模型应对所有动作类别的<strong>人体动作异常检测</strong>第一作者论文，被 DIA 2025 录用。"
   en: "My first-author paper on <strong>human action anomaly detection</strong> that handles all action categories with a single model was accepted to DIA 2025."
 
 - date: 2024-11-23
+  tag: research
   url: /publications/#pub-qcav2025
   ja: "複数種類の特徴を統合してデータを分類する<strong>マルチビュークラスタリング</strong>の共著論文が、QCAV 2025 に採択されました。"
   zh: "融合多种特征对数据进行分类的<strong>多视图聚类</strong>合著论文，被 QCAV 2025 录用。"
   en: "Our paper on <strong>multi-view clustering</strong>, which groups data by combining multiple types of features, was accepted to QCAV 2025."
 
 - date: 2024-09-26
+  tag: lab
   ja: "張研究室に<strong>5名の留学生</strong>が研究生として加わりました。メンバーの増加に合わせて机も増え、研究室がより国際的でにぎやかな環境になりました。"
   zh: "张研究室新加入了<strong>5名外国留学生</strong>。随着成员增加，研究室也添置了新的办公桌，变得更加国际化、更加热闹。"
   en: "<strong>Five international research students</strong> joined the Zhang Lab. New desks arrived with them, and our lab became a livelier, more international place."
@@ -303,6 +335,7 @@
       alt: "机が増えた研究室 / The lab with the new desks set up"
 
 - date: 2024-07-16
+  tag: milestone
   ja: "富山大学大学院 理工学研究科の<strong>修士課程入学試験に合格</strong>しました。引き続き張潮先生のご指導の下で研究に取り組みます。"
   zh: "我通过了富山大学研究生院理工学研究科的<strong>硕士研究生入学考试</strong>，将继续在张潮教授的指导下开展研究。"
   en: "I passed the <strong>entrance examination for the master's program</strong> at the Graduate School of Science and Engineering, University of Toyama."
@@ -313,6 +346,7 @@
       alt: "富山大学の封筒の「きっときとな大学」（きっときと: 富山弁で「新鮮で生き生きした」） / The University of Toyama envelope: “Kitokito na Daigaku” (kitokito means “fresh and lively” in the Toyama dialect)"
 
 - date: 2024-04-22
+  tag: lab
   ja: "富山大学 張研究室の<strong>初顔合わせ</strong>を行いました。立ち上げ直後の研究室はまだ段ボールでいっぱいでしたが、ここから私たちの研究活動が始まりました。"
   zh: "富山大学张研究室举行了<strong>首次见面会</strong>。刚成立的研究室里还堆满了纸箱，而我们的科研之路就从这里开始。"
   en: "We held the <strong>first gathering of the Zhang Lab</strong> at the University of Toyama. The new lab was still full of cardboard boxes, but this is where our research began."
@@ -323,6 +357,7 @@
       alt: "段ボールが並ぶ立ち上げ直後の張研究室（2024年4月） / The new Zhang Lab full of cardboard boxes (April 2024)"
 
 - date: 2024-04-08
+  tag: milestone
   url: https://www.labzhang.com/
   ja: "張潮先生が福井大学から富山大学に着任され、新たに発足した張研究室に<strong>1期生</strong>として配属されました。"
   zh: "随着张潮教授从福井大学调任至富山大学，我作为<strong>首届学生</strong>加入了新成立的张研究室。"

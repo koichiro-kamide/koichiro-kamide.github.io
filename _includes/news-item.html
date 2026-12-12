@@ -1,5 +1,6 @@
 {%- comment -%}
   One news item (_includes/news.html, data: _data/news.yml).
+  tag: decides the emoji in front of the text and which filter button of _includes/news.html shows the item.
   photos: (optional) are folded under the text and open in the site's image viewer (Magnific Popup, set up in _includes/news.html,
   one gallery per news item). A photo with video: shows src as a still with a play mark and plays the mp4 in the viewer;
   without the viewer script, the link opens the mp4 itself.
@@ -12,11 +13,18 @@
 {%- else -%}
 {%- assign news_url = nil -%}
 {%- endif -%}
-<li>
+{%- case news_item.tag -%}
+{%- when "research" -%}{%- assign news_emoji = "📄" -%}{%- assign news_tag_name = "Research" -%}
+{%- when "award" -%}{%- assign news_emoji = "🏆" -%}{%- assign news_tag_name = "Awards" -%}
+{%- when "milestone" -%}{%- assign news_emoji = "🎓" -%}{%- assign news_tag_name = "Milestones" -%}
+{%- when "lab" -%}{%- assign news_emoji = "☕" -%}{%- assign news_tag_name = "Lab Life" -%}
+{%- else -%}{%- assign news_emoji = nil -%}{%- assign news_tag_name = nil -%}
+{%- endcase -%}
+<li data-news-tag="{{ news_item.tag | escape }}">
 <time class="about-news__date" datetime="{{ news_item.date | date: '%Y-%m-%d' }}">{{ news_item.date | date: "%Y/%m/%d" }}</time>
 <div class="about-news__body">
 <span class="about-news__text">
-{%- if news_item.award %}🏆 {% endif -%}
+{%- if news_emoji %}<span class="about-news__tag" role="img" aria-label="{{ news_tag_name }}" title="{{ news_tag_name }}">{{ news_emoji }}</span> {% endif -%}
 {%- if news_url %}<a href="{{ news_url | escape }}"{% if news_url contains "://" %} target="_blank" rel="noopener"{% endif %}>{% endif -%}
 <span data-language-text="ja">{{ news_item.ja }}</span>
 <span data-language-text="zh" lang="zh-CN">{{ news_item.zh }}</span>

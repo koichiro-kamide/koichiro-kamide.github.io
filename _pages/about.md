@@ -160,6 +160,9 @@ redirect_from:
   .about-news__gallery--rows {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+  .about-news__gallery--single {
+    max-width: 16.75rem;
+  }
   .about-news__gallery a {
     display: block;
     overflow: hidden;

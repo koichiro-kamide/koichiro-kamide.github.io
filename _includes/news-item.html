@@ -38,7 +38,7 @@
 <span data-language-text="en" lang="en">View photos ({{ news_item.photos.size }})</span>
 {%- endif %}
 </summary>
-<div class="about-news__gallery{% if news_item.photos.size > 5 %} about-news__gallery--rows{% endif %}">
+<div class="about-news__gallery{% if news_item.photos.size > 5 %} about-news__gallery--rows{% elsif news_item.photos.size == 1 %} about-news__gallery--single{% endif %}">
 {%- for photo in news_item.photos -%}
 {%- assign photo_url = photo.src | relative_url -%}
 {%- if photo.video -%}

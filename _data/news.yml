@@ -130,6 +130,9 @@
   ja: "富山大学大学院 理工学研究科の<strong>修士課程に進学</strong>しました。引き続き張研究室で、コンピュータビジョンと機械学習の研究に取り組みます。"
   zh: "我进入富山大学研究生院理工学研究科，开始了<strong>硕士研究生阶段</strong>的学习，并将继续在张研究室从事计算机视觉与机器学习研究。"
   en: "I started my <strong>master's studies</strong> at the Graduate School of Science and Engineering, University of Toyama, continuing my research in computer vision and machine learning in the Zhang Lab."
+  photos:
+    - src: /images/news/2025-04-entrance-1.jpg
+      alt: "入学を祝う「ご入学おめでとうございます」の大型ディスプレイ / A large display reading “Congratulations on your enrollment”"
 
 - date: 2025-03-05
   url: /publications/#pub-dia2025

@@ -1,5 +1,6 @@
 /* ==========================================================================
    Enlarged view for the figures of the publication cards (_includes/publication-card.html)
+   and for award certificates (the card's "Certificate" button)
    - Click a figure to enlarge it; click again (without dragging), press Esc or "×" to close
    - Mouse wheel / trackpad pinch: zoom in and out around the cursor
    - Drag with the mouse (or one finger): move the figure; two fingers: pinch to zoom
@@ -16,7 +17,7 @@
   }
   window.pubLightboxLoaded = true;
 
-  var LINK_SELECTOR = ".pub-card__image-link";
+  var LINK_SELECTOR = ".pub-card__image-link, .pub-card__certificate-link";
   var DRAG_THRESHOLD = 5;   /* px a pointer may move and still count as a click */
   var MAX_ZOOM = 8;         /* largest size, as a multiple of the fitted size */
   var HINT_MS = 3000;
@@ -105,7 +106,7 @@
     }
     lastFocus = link;
     var thumbnail = link.querySelector("img");
-    image.alt = thumbnail ? thumbnail.alt : "";
+    image.alt = thumbnail ? thumbnail.alt : link.getAttribute("title") || "";
     overlay.setAttribute("aria-label", link.getAttribute("title") || image.alt || "Figure");
     image.style.visibility = "hidden";
     image.onload = function () {

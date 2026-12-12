@@ -4,7 +4,8 @@
   Data:   _data/publications.yml (papers), _data/coauthors.yml (co-author links)
   Styles: _sass/layout/_publication-card.scss
   Links to other sites (title, buttons, co-authors) open in a new tab.
-  Figures open in the zoomable view of assets/js/pub-lightbox.js (not the site's Magnific Popup gallery).
+  Figures (and award certificates, from the "Certificate" button) open in the zoomable view of
+  assets/js/pub-lightbox.js (not the site's Magnific Popup gallery).
   BibTeX show / copy and the type filter: assets/js/publications.js.
   data-pub-first marks papers whose first author is one of site.publication_my_names ("First Author" filter).
 {%- endcomment -%}
@@ -57,9 +58,11 @@
 {%- for award in card.awards -%}<span class="pub-badge pub-badge--award">🏆 {{ award }}</span>{%- endfor -%}
 </div>
 {%- endif -%}
-{%- if card.links.size > 0 or card.bibtex -%}
+{%- if card.links.size > 0 or card.bibtex or card.award_certificate -%}
 <div class="pub-card__links">
 {%- for link in card.links -%}<a class="pub-btn" href="{{ link.url | escape }}"{% if link.url contains "://" %} target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>{%- endfor -%}
+{%- comment -%} "#certificate" keeps the theme's _main.js from adding its own image popup to links that end in .jpg / .png {%- endcomment -%}
+{%- if card.award_certificate -%}<a class="pub-btn pub-card__certificate-link" href="{{ card.award_certificate | relative_url }}#certificate" title="{{ card.awards | join: ', ' | escape }} certificate">Certificate</a>{%- endif -%}
 {%- if card.bibtex -%}<button type="button" class="pub-btn" data-bibtex-toggle aria-expanded="false" aria-controls="bibtex-{{ card.id }}">BibTeX</button>{%- endif -%}
 </div>
 {%- endif %}

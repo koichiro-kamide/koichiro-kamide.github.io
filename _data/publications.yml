@@ -17,6 +17,8 @@
 #            省略時は中央。拡大表示ではいつも図全体を表示
 # image_alt: 図の説明（読み上げ用）
 # awards   : 受賞があれば列挙（会議名の行の下に金色のバッジで表示）
+# award_certificate: 賞状の画像（例: /images/news/2025-06-qcav-award-1.jpg）。書くと Certificate ボタンが付き、
+#            押すと図と同じ拡大表示で開く。署名・印影はぼかし、PDF ではなく画像にする
 # links    : 先頭のリンクが論文タイトルのリンク先になる。他のサイトへのリンクは新しいタブで開く
 # bibtex   : 書くと BibTeX ボタンが表示される
 
@@ -185,6 +187,7 @@
   image_alt: "Overview: skeleton features of the training set are clustered into prototypes per class, and CTR-GCN is trained from scratch on them"
   summary: "Condensing skeleton-based action datasets through class-wise selection of representative motion sequences, preserving temporal structure while reducing model training time by over 89% and retaining competitive recognition performance."
   awards: ["Short Paper Award"]
+  award_certificate: /images/news/2026-06-nicograph-award-1.jpg
   links:
     - label: Paper
       url: https://ieeexplore.ieee.org/document/11741025
@@ -233,6 +236,7 @@
   year: 2025
   summary: "Improving multi-view clustering under incomplete view correspondence through dynamically adaptive negative pair partitioning, mitigating false negative interference and learning more discriminative cross-view representations."
   awards: ["Best Paper Award"]
+  award_certificate: /images/news/2025-06-qcav-award-1.jpg
   links:
     - label: Paper
       url: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13737/137370K/Dynamically-adaptive-negative-pairs-for-contrastive-multiview-clustering/10.1117/12.3076527.short

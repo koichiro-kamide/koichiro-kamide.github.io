@@ -2,7 +2,9 @@
 #
 # id       : 英数字の識別子（ページ内で重複しないように）
 # selected : true にするとトップページ用の Selected Publications 候補（試作ページは種類ごとに全件表示）
-# type     : journal / international / domestic / preprint（バッジの色が決まる）
+# type     : journal / international / domestic（国内会議）/ meeting（研究会）/ preprint（バッジの色が決まる）
+#            domestic と meeting は図の欄なし（image を書いたときだけ図を表示）
+# lang     : 日本語の論文は ja（斜体にしない、日本語向けの表示）
 # badge    : バッジに表示する略称（例: "KBS 2026"）
 # venue    : 掲載誌・会議名。venue_url を書くと名前がリンクになる（新しいタブで開く）
 # details  : 巻・号・ページなど（省略可）
@@ -247,3 +249,102 @@
   links:
     - label: Paper
       url: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13737/137370K/Dynamically-adaptive-negative-pairs-for-contrastive-multiview-clustering/10.1117/12.3076527.short
+
+- id: si2026
+  selected: false
+  type: domestic
+  lang: ja
+  badge: "SI 2026"
+  title: "異種骨格形式への転用を可能とする骨格ベース動作認識"
+  authors: "大竹 陸友, 上出 耕一郎, 韋 一金, 堀田 克哉, 顧 淳祉, 張 潮"
+  venue: "第27回計測自動制御学会システムインテグレーション部門講演会（SI2026）"
+  venue_url: "https://si2026.sice-si.org/index.php"
+  details: "1F8-14"
+  year: 2026
+  awards: []
+  links: []
+
+- id: jiasc2026
+  selected: false
+  type: domestic
+  lang: ja
+  badge: "JIASC 2026"
+  title: "Alpha-CLIP を用いた言語指示に基づく把持検出に関する検討"
+  authors: "上出耕一郎, 鄒亜文, 韋一金, 張潮"
+  venue: "電気学会産業応用部門大会"
+  venue_url: "https://gakkai-web.net/jiasc/program/hp26/"
+  details: "6-O1-3"
+  year: 2026
+  awards: []
+  links: []
+
+- id: eiss2025-maeda
+  selected: false
+  type: domestic
+  lang: ja
+  badge: "IEEJ EIS 2025"
+  title: "相互作用を意識した複数人物の動作異常検知"
+  authors: "前田駿, 顧淳祉, 上出耕一郎, 東海彰吾, 張潮"
+  venue: "電気学会 電子・情報・システム部門大会"
+  venue_url: "https://www.iee.jp/eiss/event/conf2025"
+  details: "OS4-2-9, pp. 979–982"
+  year: 2025
+  awards: []
+  links: []
+
+- id: eiss2025-kamide
+  selected: false
+  type: domestic
+  lang: ja
+  badge: "IEEJ EIS 2025"
+  title: "データ拡張を用いた人物動作異常検知"
+  authors: "上出耕一郎, 前田駿, 坂井俊介, 顧淳祉, 張潮"
+  venue: "電気学会 電子・情報・システム部門大会"
+  venue_url: "https://www.iee.jp/eiss/event/conf2025"
+  details: "OS4-2-8, pp. 975–978"
+  year: 2025
+  awards: []
+  links: []
+
+- id: dia2025
+  selected: false
+  type: domestic
+  lang: ja
+  badge: "DIA 2025"
+  title: "One-Model-All-Category Human Action Anomaly Detection"
+  authors: "Koichiro Kamide, Chunzhi Gu, Shun Maeda, Jun Yu, Chao Zhang"
+  venue: "動的画像処理実利用化ワークショップ（DIA）"
+  venue_url: "https://www.tc-iaip.org/dia/2025/"
+  details: "IS2-30, pp. 356–360"
+  year: 2025
+  awards: []
+  links: []
+
+- id: ite-me2025
+  selected: false
+  type: meeting
+  lang: ja
+  badge: "ITE ME 2025"
+  title: "Few-shot三次元人物動作異常検知"
+  authors: "上出耕一郎, 顧淳祉, 前田駿, 余俊, 張潮"
+  venue: "映像情報メディア学会 メディア工学研究会（ME）"
+  venue_url: "https://www.ite.or.jp/ken/program/index.php?tgs_regid=eaad7329a67e51120a4fda78e0770437c4d94cd15318bc2211cb5356630849dd&tgid=ITE-ME"
+  year: 2025
+  awards: ["研究奨励賞"]
+  links: []
+
+- id: h2iad2025
+  selected: false
+  type: preprint
+  badge: "Under Review"
+  title: "3D Human-Human Interaction Anomaly Detection"
+  authors: "Shun Maeda, Chunzhi Gu, Koichiro Kamide, Katsuya Hotta, Shangce Gao, Chao Zhang"
+  venue: "arXiv preprint"
+  venue_url: https://arxiv.org/abs/2512.13560
+  details: "arXiv:2512.13560"
+  year: 2025
+  summary: "Introduces anomaly detection for two-person interactions, with a network that shares motion embeddings across both people and encodes their spatial relation."
+  awards: []
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2512.13560

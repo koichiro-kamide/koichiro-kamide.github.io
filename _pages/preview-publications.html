@@ -9,7 +9,7 @@ noindex: true
 <p class="notice--info">論文カードの試作ページです。トップページからはリンクしていません。図をクリックすると拡大表示されます（ホイールで拡大・縮小、ドラッグで移動、もう一度クリックで閉じる）。</p>
 
 {%- comment -%} Sections: type|heading|filter button label {%- endcomment -%}
-{%- assign pub_sections = "journal|Journal Papers|Journal;international|International Conferences|International Conference" | split: ";" -%}
+{%- assign pub_sections = "journal|Journal Papers|Journal;international|International Conferences|International Conference;domestic|Domestic Conferences in Japan|Domestic Conference;meeting|Technical Meetings in Japan|Technical Meeting;preprint|Under Review|Under Review" | split: ";" -%}
 {%- assign pub_total = 0 -%}
 {%- for pub_section in pub_sections -%}
 {%- assign pub_section_type = pub_section | split: "|" | first -%}

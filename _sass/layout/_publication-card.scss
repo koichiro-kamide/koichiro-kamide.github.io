@@ -44,6 +44,11 @@ html[data-theme="dark"] {
     gap: 1.25em;
   }
 
+  /* Japanese cards (lang: ja): no slanted text, which looks broken in Japanese */
+  &:lang(ja) em {
+    font-style: normal;
+  }
+
   /* Teaser image: 16:9 frame, filled by center-cropping (image_fit: contain shows the whole figure) */
   .pub-card__media {
     flex: 0 0 auto;
@@ -260,7 +265,8 @@ html[data-theme="dark"] {
     background-color: var(--pub-badge-international);
   }
 
-  &--domestic {
+  &--domestic,
+  &--meeting {
     background-color: var(--pub-badge-domestic);
   }
 

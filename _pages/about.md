@@ -98,20 +98,28 @@ redirect_from:
     display: inline !important;
   }
 
-  #about-lang-zh:target ~ .about-language-content [data-language-block="ja"],
-  #about-lang-en:target ~ .about-language-content [data-language-block="ja"],
-  #about-lang-zh:target ~ .about-language-content [data-language-text="ja"],
-  #about-lang-en:target ~ .about-language-content [data-language-text="ja"] {
+  /* With the script: data-language on .about-language-page picks the language (set by the script at the end;
+     a switch keeps the reader's place). Without it: the #about-lang-* link targets do (:target). */
+  .about-language-page:not(.js-language) #about-lang-zh:target ~ .about-language-content [data-language-block="ja"],
+  .about-language-page:not(.js-language) #about-lang-en:target ~ .about-language-content [data-language-block="ja"],
+  .about-language-page:not(.js-language) #about-lang-zh:target ~ .about-language-content [data-language-text="ja"],
+  .about-language-page:not(.js-language) #about-lang-en:target ~ .about-language-content [data-language-text="ja"],
+  .about-language-page.js-language:not([data-language="ja"]) .about-language-content [data-language-block="ja"],
+  .about-language-page.js-language:not([data-language="ja"]) .about-language-content [data-language-text="ja"] {
     display: none !important;
   }
 
-  #about-lang-zh:target ~ .about-language-content [data-language-block="zh"],
-  #about-lang-en:target ~ .about-language-content [data-language-block="en"] {
+  .about-language-page:not(.js-language) #about-lang-zh:target ~ .about-language-content [data-language-block="zh"],
+  .about-language-page:not(.js-language) #about-lang-en:target ~ .about-language-content [data-language-block="en"],
+  .about-language-page.js-language[data-language="zh"] .about-language-content [data-language-block="zh"],
+  .about-language-page.js-language[data-language="en"] .about-language-content [data-language-block="en"] {
     display: block !important;
   }
 
-  #about-lang-zh:target ~ .about-language-content [data-language-text="zh"],
-  #about-lang-en:target ~ .about-language-content [data-language-text="en"] {
+  .about-language-page:not(.js-language) #about-lang-zh:target ~ .about-language-content [data-language-text="zh"],
+  .about-language-page:not(.js-language) #about-lang-en:target ~ .about-language-content [data-language-text="en"],
+  .about-language-page.js-language[data-language="zh"] .about-language-content [data-language-text="zh"],
+  .about-language-page.js-language[data-language="en"] .about-language-content [data-language-text="en"] {
     display: inline !important;
   }
 
@@ -513,6 +521,12 @@ redirect_from:
 
       document.documentElement.lang = language === "zh" ? "zh-CN" : language;
 
+      var languagePage = document.querySelector(".about-language-page");
+      if (languagePage) {
+        languagePage.classList.add("js-language");
+        languagePage.setAttribute("data-language", language);
+      }
+
       var pageTitle = document.querySelector(".page__title");
       if (pageTitle) {
         pageTitle.textContent = titles[language];
@@ -532,9 +546,46 @@ redirect_from:
 
     var languageMenu = document.querySelector(".masthead__lang-menu");
 
+    /* Shown section headings in page order: every language has the same sections, so the n-th heading
+       before a switch is the same section as the n-th one after it (this keeps the reader at the same place) */
+    function shownHeadings() {
+      return Array.prototype.filter.call(document.querySelectorAll(".about-language-content h2"), function (heading) {
+        return heading.getClientRects().length > 0;
+      });
+    }
+
+    function headingIndexAtTop() {
+      var found = -1;
+      shownHeadings().forEach(function (heading, index) {
+        if (heading.getBoundingClientRect().top <= 120) {
+          found = index;
+        }
+      });
+      return found;
+    }
+
     document.querySelectorAll("[data-language-link]").forEach(function (link) {
-      link.addEventListener("click", function () {
-        updatePageLanguage(link.getAttribute("data-language-link"));
+      link.addEventListener("click", function (event) {
+        var language = link.getAttribute("data-language-link");
+        var scrollX = window.scrollX;
+        var scrollY = window.scrollY;
+        var anchorIndex = headingIndexAtTop();
+        var anchorTop = anchorIndex >= 0 ? shownHeadings()[anchorIndex].getBoundingClientRect().top : 0;
+
+        /* No jump: neither the link's own scroll to its #about-lang-* target nor the theme's smooth scroll (added later to every link) */
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        updatePageLanguage(language);
+        try {
+          window.history.replaceState(null, "", "#about-lang-" + language);
+        } catch (error) {
+          /* The URL just keeps the old language when history is unavailable. */
+        }
+        window.scrollTo({ left: scrollX, top: scrollY, behavior: "instant" });
+        var anchorAfter = anchorIndex >= 0 ? shownHeadings()[anchorIndex] : null;
+        if (anchorAfter) {
+          window.scrollBy({ left: 0, top: anchorAfter.getBoundingClientRect().top - anchorTop, behavior: "instant" });
+        }
         if (languageMenu) {
           languageMenu.open = false;
         }
@@ -563,9 +614,6 @@ redirect_from:
       || (supportedLanguages.indexOf(requestedLanguage) !== -1 ? requestedLanguage : null)
       || (supportedLanguages.indexOf(savedLanguage) !== -1 ? savedLanguage : "ja");
 
-    if (!languageFromHash() && initialLanguage !== "ja") {
-      window.location.hash = "about-lang-" + initialLanguage;
-    }
     updatePageLanguage(initialLanguage);
   }());
 </script>

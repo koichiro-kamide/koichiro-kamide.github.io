@@ -13,7 +13,12 @@
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
+            {% comment %} On the linked page itself (e.g. Publications on /publications/), the item becomes "Top", back to the top page {% endcomment %}
+            {% if page.url == link.url %}
+            <li class="masthead__menu-item"><a href="{{ base_path }}/">Top</a></li>
+            {% else %}
             <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            {% endif %}
           {% endfor %}
           {% comment %} Language menu: only on the top page (_pages/about.md switches its text; the script there handles the choice) {% endcomment %}
           {% if page.url == "/" %}

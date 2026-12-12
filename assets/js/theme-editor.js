@@ -62,6 +62,7 @@
       rows: [
         { name: "--pub-accent", label: "アクセント", note: "ボタン・ホバー時の色", against: "bg" },
         { name: "--pub-frame", label: "図の枠" },
+        { name: "--pub-divider", label: "カードの区切り線" },
         { name: "--pub-badge-award", label: "バッジ：受賞", against: "#5c4300", againstName: "バッジの文字" }
       ]
     },

@@ -1,0 +1,114 @@
+# トップページの「ニュース」（_includes/news.html）
+# 新しいものを上に書いてください。トップページには上から5件、残りは「過去のニュース」に折りたたんで表示します。
+#
+# date  : 日付（YYYY-MM-DD）
+# award : true にすると先頭に 🏆 を付ける
+# url   : 書くと文がリンクになる（論文ページのカードは /publications/#pub-<publications.yml の id>）
+# ja / zh / en : 各言語の文（トップページの言語切り替えに合わせて表示）
+#
+# 出典: 張研究室のニュース（https://www.labzhang.com/）のうち上出に関係するもの
+
+- date: 2026-12-08
+  url: /publications/#pub-si2026
+  ja: "第27回計測自動制御学会システムインテグレーション部門講演会（SI2026）で共著論文を発表しました"
+  zh: "在第27届日本计测自动控制学会系统集成部门讲演会（SI2026）上发表了合著论文"
+  en: "Co-authored paper presented at SICE SI2026 (27th System Integration Division Conference)"
+
+- date: 2026-09-01
+  url: /publications/#pub-jiasc2026
+  ja: "2026年電気学会産業応用部門大会（JIASC 2026）で筆頭著者論文を発表しました"
+  zh: "在2026年日本电气学会产业应用部门大会（JIASC 2026）上发表了第一作者论文"
+  en: "Presented a first-author paper at JIASC 2026 (IEEJ Industry Applications Society Conference)"
+
+- date: 2026-08-10
+  url: /publications/#pub-gcce2026
+  ja: "共著論文が GCCE 2026 に採択されました"
+  zh: "合著论文被 GCCE 2026 录用"
+  en: "Co-authored paper accepted to GCCE 2026"
+
+- date: 2026-07-11
+  url: /publications/#pub-aciiw2026
+  ja: "共著論文が ACII 2026 の MMAC Challenge に採択されました"
+  zh: "合著论文被 ACII 2026 MMAC Challenge 录用"
+  en: "Co-authored paper accepted to the MMAC Challenge at ACII 2026"
+
+- date: 2026-06-20
+  award: true
+  url: /publications/#pub-condensation2026
+  ja: "共著論文が NICOGRAPH International 2026 で Short Paper Award を受賞しました"
+  zh: "合著论文在 NICOGRAPH International 2026 获得 Short Paper Award"
+  en: "Co-authored paper received the Short Paper Award at NICOGRAPH International 2026"
+
+- date: 2026-05-31
+  url: /publications/#pub-vt3dad2026
+  ja: "共著論文が ICMV 2026 に採択されました"
+  zh: "合著论文被 ICMV 2026 录用"
+  en: "Co-authored paper accepted to ICMV 2026"
+
+- date: 2026-04-30
+  url: /publications/#pub-dmp3dad2026
+  ja: "共著論文（DMP-3DAD）が IEICE Transactions on Information and Systems に採択されました"
+  zh: "合著论文（DMP-3DAD）被 IEICE Transactions on Information and Systems 录用"
+  en: "Co-authored paper (DMP-3DAD) accepted to IEICE Transactions on Information and Systems"
+
+- date: 2026-04-23
+  url: /publications/#pub-fgsynth2026
+  ja: "共著のポスター論文が NICOGRAPH International 2026 に採択されました"
+  zh: "合著海报论文被 NICOGRAPH International 2026 录用"
+  en: "Co-authored poster paper accepted to NICOGRAPH International 2026"
+
+- date: 2026-03-19
+  url: /publications/#pub-condensation2026
+  ja: "共著論文3本が NICOGRAPH International 2026 に採択されました"
+  zh: "3篇合著论文被 NICOGRAPH International 2026 录用"
+  en: "Three co-authored papers accepted to NICOGRAPH International 2026"
+
+- date: 2026-02-12
+  url: /publications/#pub-3dkeyad2026
+  ja: "共著論文（3DKeyAD）が IEICE Transactions on Information and Systems に採択されました"
+  zh: "合著论文（3DKeyAD）被 IEICE Transactions on Information and Systems 录用"
+  en: "Co-authored paper (3DKeyAD) accepted to IEICE Transactions on Information and Systems"
+
+- date: 2025-12-15
+  url: https://arxiv.org/abs/2512.13560
+  ja: "共著論文「3D Human-Human Interaction Anomaly Detection」を arXiv で公開しました"
+  zh: "合著论文《3D Human-Human Interaction Anomaly Detection》已在 arXiv 公开"
+  en: "Co-authored paper \"3D Human-Human Interaction Anomaly Detection\" released on arXiv"
+
+- date: 2025-12-09
+  url: /publications/#pub-kbs2026
+  ja: "筆頭著者論文が Knowledge-Based Systems（IF 7.6）に採択されました"
+  zh: "第一作者论文被 Knowledge-Based Systems（IF 7.6）录用"
+  en: "First-author paper accepted to Knowledge-Based Systems (IF 7.6)"
+
+- date: 2025-08-28
+  url: /publications/#pub-eiss2025-kamide
+  ja: "電気学会 電子・情報・システム部門大会（IEEJ EIS 2025）で論文2本（うち筆頭著者1本）を発表しました"
+  zh: "在日本电气学会电子・信息・系统部门大会（IEEJ EIS 2025）上发表了2篇论文（其中1篇为第一作者）"
+  en: "Presented two papers (one as first author) at IEEJ EIS 2025 (Electronics, Information and Systems Society Conference)"
+
+- date: 2025-08-26
+  url: https://arxiv.org/abs/2508.17726
+  ja: "Few-shot 人物動作異常検知の筆頭著者論文を arXiv で公開しました"
+  zh: "小样本人体动作异常检测的第一作者论文已在 arXiv 公开"
+  en: "First-author paper on few-shot human action anomaly detection released on arXiv"
+
+- date: 2025-06-06
+  award: true
+  url: /publications/#pub-qcav2025
+  ja: "共著論文が QCAV 2025 で Best Paper Award を受賞しました"
+  zh: "合著论文在 QCAV 2025 获得 Best Paper Award"
+  en: "Co-authored paper received the Best Paper Award at QCAV 2025"
+
+- date: 2025-02-22
+  award: true
+  url: /publications/#pub-ite-me2025
+  ja: "映像情報メディア学会 メディア工学研究会（ME）で発表し、研究奨励賞を受賞しました"
+  zh: "在日本映像信息媒体学会媒体工学研究会（ME）上发表，并获得研究奖励奖"
+  en: "Presented at the ITE Media Engineering (ME) meeting and received the Research Encouragement Award"
+
+- date: 2025-01-08
+  url: /publications/#pub-dia2025
+  ja: "動的画像処理実利用化ワークショップ（DIA 2025）で筆頭著者論文を発表しました"
+  zh: "在动态图像处理实用化研讨会（DIA 2025）上发表了第一作者论文"
+  en: "Presented a first-author paper at DIA 2025 (Workshop on Dynamic Image Processing for Real Application)"

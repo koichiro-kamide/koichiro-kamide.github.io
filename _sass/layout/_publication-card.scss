@@ -7,16 +7,18 @@
 $pub-image-width: 220px;
 
 /* Card colors: accent for buttons and highlights, frame for figures (readable on both themes),
-   and the award badge background (the same on both themes) */
+   divider for the lines between cards, and the award badge background (the same on both themes) */
 :root {
   --pub-accent: #2563a6;
   --pub-frame: #d5d9dc;
+  --pub-divider: #c2c6c7;
   --pub-badge-award: #fbe7a1;
 }
 
 html[data-theme="dark"] {
   --pub-accent: #7cc4e4;
   --pub-frame: #6f7377;
+  --pub-divider: #5c6064;
 }
 
 .pub-list {
@@ -28,10 +30,12 @@ html[data-theme="dark"] {
   flex-direction: column;
   gap: 0.9em;
   padding: 1.25em 0;
+  /* Links to a card (e.g. /publications/#pub-kbs2026 from the news): stop below the fixed header */
+  scroll-margin-top: 5em;
 
   /* Line between cards: on every shown card after the first shown one, so it stays right when the filter hides cards */
   &:not([hidden]) ~ &:not([hidden]) {
-    border-top: 1px solid var(--global-border-color);
+    border-top: 1px solid var(--pub-divider);
   }
 
   /* Figure and text side by side; the BibTeX box and the summary wrap to full-width rows below them */

@@ -112,6 +112,46 @@ redirect_from:
   .publication-category[open] summary {
     margin-bottom: 1rem;
   }
+  /* News (_includes/news.html): date on the left, text on the right */
+  .about-news {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .about-news li {
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0.4rem 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  .about-news__date {
+    flex: 0 0 auto;
+    color: var(--global-text-color-light);
+    font-variant-numeric: tabular-nums;
+  }
+  .about-news__text a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .about-news__text a:hover,
+  .about-news__text a:focus-visible {
+    color: var(--about-accent);
+    text-decoration: underline;
+  }
+  .about-news-more summary {
+    margin: 0.4rem 0;
+    color: var(--global-link-color);
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  @media (max-width: 37.5em) {
+    .about-news li {
+      flex-direction: column;
+      gap: 0;
+    }
+  }
 </style>
 
 <div class="about-language-page" markdown="1">
@@ -160,6 +200,17 @@ I conduct research on anomaly detection in the [Zhang Laboratory](https://www.la
 
 ## Research Interests
 Deep learning, computer vision, anomaly detection, human motion, and related topics
+</div>
+
+<h2>
+  <span data-language-text="ja">ニュース</span>
+  <span data-language-text="zh" lang="zh-CN">新闻</span>
+  <span data-language-text="en" lang="en">News</span>
+</h2>
+
+{% comment %} News: _data/news.yml, rendered by _includes/news.html {% endcomment %}
+<div class="about-news-wrap" markdown="0">
+{% include news.html %}
 </div>
 
 <h2>

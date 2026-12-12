@@ -1,0 +1,24 @@
+{%- comment -%}
+  News list on the top page (_pages/about.md).
+  Data: _data/news.yml (newest first). The first 5 items are shown; the rest fold into "past news".
+  Text is in ja / zh / en spans, shown by the top page's language switch.
+  Styles: the <style> block of _pages/about.md (.about-news).
+{%- endcomment -%}
+{%- assign news_shown = 5 -%}
+{%- assign news_rest = site.data.news.size | minus: news_shown -%}
+{%- capture news_items_recent -%}
+{%- for item in site.data.news limit: news_shown -%}{% include news-item.html item=item %}{%- endfor -%}
+{%- endcapture -%}
+<ul class="about-news">{{ news_items_recent }}</ul>
+{%- if news_rest > 0 %}
+<details class="about-news-more">
+<summary>
+  <span data-language-text="ja">過去のニュース（{{ news_rest }}件）</span>
+  <span data-language-text="zh" lang="zh-CN">往期新闻（{{ news_rest }}条）</span>
+  <span data-language-text="en" lang="en">Past news ({{ news_rest }})</span>
+</summary>
+<ul class="about-news">
+{%- for item in site.data.news offset: news_shown -%}{% include news-item.html item=item %}{%- endfor -%}
+</ul>
+</details>
+{%- endif %}

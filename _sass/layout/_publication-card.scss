@@ -181,6 +181,18 @@ html[data-theme="dark"] {
     }
   }
 
+  /* Venue links (venue_url): same color as the text and no underline, like the title; accent color on hover */
+  .pub-card__venue a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--pub-accent);
+      text-decoration: underline;
+    }
+  }
+
   .pub-card__links {
     display: flex;
     flex-wrap: wrap;

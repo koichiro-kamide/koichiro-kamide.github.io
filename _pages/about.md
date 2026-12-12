@@ -208,25 +208,25 @@ Sosuke Suzuki, Yijin Wei, <u>Koichiro Kamide</u>, Ran Dong, Haoran Xie, Chao Zha
 Zi Wang, Katsuya Hotta, Yawen Zou, <u>Koichiro Kamide</u>, Yijin Wei, Chao Zhang, Jun Yu,  
 [International Conference on Machine Vision (ICMV)](https://icmv.org/), 2026 (accepted)
 
-[5] **Image Anomaly Detection with Foreground-Aware Anomaly Synthesis**  
+[5] **Image Anomaly Detection with Foreground-Aware Anomaly Synthesis** [[pdf](https://ieeexplore.ieee.org/document/11740970)]  
 Shohei Fuwa, <u>Koichiro Kamide</u>, Chunzhi Gu, Chao Zhang,  
-[NICOGRAPH International (NicoInt)](https://www.art-science.org/nicograph/nicoint2026/), 2026 (accepted)
+[NICOGRAPH International (NicoInt)](https://www.art-science.org/nicograph/nicoint2026/), 2026
 
-[4] **Human Action Recognition via Dataset Condensation**  
+[4] **Human Action Recognition via Dataset Condensation** [[pdf](https://ieeexplore.ieee.org/document/11741025)]  
 Yijin Wei, Yawen Zou, <u>Koichiro Kamide</u>, Chunzhi Gu, Hangli Ge, Chao Zhang,  
-[NICOGRAPH International (NicoInt)](https://www.art-science.org/nicograph/nicoint2026/), 2026 (accepted)
+[NICOGRAPH International (NicoInt)](https://www.art-science.org/nicograph/nicoint2026/), 2026
 
-[3] **Topology-Aware Multi-Scale Learning for Skeleton-Based Human Action Anomaly Detection**  
+[3] **Topology-Aware Multi-Scale Learning for Skeleton-Based Human Action Anomaly Detection** [[pdf](https://ieeexplore.ieee.org/document/11740989)]  
 Shun Maeda, Yijin Wei, <u>Koichiro Kamide</u>, Shogo Tokai, Chunzhi Gu, Chao Zhang,  
-[NICOGRAPH International (NicoInt)](https://www.art-science.org/nicograph/nicoint2026/), 2026 (accepted)
+[NICOGRAPH International (NicoInt)](https://www.art-science.org/nicograph/nicoint2026/), 2026
 
-[2] **Human Action Anomaly Detection via Spatial-Temporal Transformer Network**  
+[2] **Human Action Anomaly Detection via Spatial-Temporal Transformer Network** [[pdf](https://ieeexplore.ieee.org/document/11741020)]  
 Kousuke Yamamoto, <u>Koichiro Kamide</u>, Yijin Wei, Chunzhi Gu, Chao Zhang,  
-[NICOGRAPH International (NicoInt)](https://www.art-science.org/nicograph/nicoint2026/), 2026 (accepted)
+[NICOGRAPH International (NicoInt)](https://www.art-science.org/nicograph/nicoint2026/), 2026
 
-[1] **Dynamically Adaptive Negative Pairs for Contrastive Multi-View Clustering**<br>
+[1] **Dynamically Adaptive Negative Pairs for Contrastive Multi-View Clustering** [[pdf](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13737/137370K/Dynamically-adaptive-negative-pairs-for-contrastive-multiview-clustering/10.1117/12.3076527.short)]<br>
 Yu Ding, <u>Koichiro Kamide</u>, Jun Yu, Chao Zhang,<br>
-[Quality Control by Artificial Vision (QCAV)](https://www.tc-iaip.org/qcav/2025/), S5-4, 2025 (accepted)
+[Quality Control by Artificial Vision (QCAV)](https://www.tc-iaip.org/qcav/2025/), Proc. SPIE 13737, 137370K, 2025
 
 </details>
 
@@ -298,14 +298,14 @@ Shun Maeda, Chunzhi Gu, <u>Koichiro Kamide</u>, Katsuya Hotta, Shangce Gao, Chao
 </summary>
 
 [3] [**Short Paper Award**](https://www.art-science.org/nicograph/nicoint2026/#nicoint2026-awards:~:text=and%20Haoran%20Xie-,Short%20Paper%20Award,-Human%20Action%20Recognition)  
-**Human Action Recognition via Dataset Condensation**,  
+**Human Action Recognition via Dataset Condensation** [[pdf](https://ieeexplore.ieee.org/document/11741025)],  
 Yijin Wei, Yawen Zou, <u>Koichiro Kamide</u>, Chunzhi Gu, Hangli Ge, Chao Zhang,  
 [NICOGRAPH International (NicoInt)](https://www.art-science.org/nicograph/nicoint2026/), 2026
 
 [2] [**Best Paper Award**](https://www.tc-iaip.org/qcav/2025/#:~:text=S5%2D4%E2%80%83Dynamically%20Adaptive%20Negative%20Pairs%20for%20Contrastive%20Multi%2DView%20Clustering)  
-**Dynamically Adaptive Negative Pairs for Contrastive Multi-View Clustering**  
+**Dynamically Adaptive Negative Pairs for Contrastive Multi-View Clustering** [[pdf](https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13737/137370K/Dynamically-adaptive-negative-pairs-for-contrastive-multiview-clustering/10.1117/12.3076527.short)]  
 Yu Ding, <u>Koichiro Kamide</u>, Jun Yu, Chao Zhang,  
-[Quality Control by Artificial Vision (QCAV)](https://www.tc-iaip.org/qcav/2025/), S5-4, 2025
+[Quality Control by Artificial Vision (QCAV)](https://www.tc-iaip.org/qcav/2025/), Proc. SPIE 13737, 137370K, 2025
 
 [1]
 [**研究奨励賞**](https://www.ite.or.jp/study/me/files/award.html)<br>

@@ -173,13 +173,14 @@
   venue: "NICOGRAPH International (NicoInt)"
   venue_url: https://www.art-science.org/nicograph/nicoint2026/
   year: 2026
-  status: accepted
   image: /images/publications/fgsynth2026.webp
   image_fit: contain
   image_alt: "Anomaly maps on two images: original image, ground truth, and results without and with the foreground mask"
   summary: "Image anomaly detection that synthesizes pseudo-anomalies with awareness of the foreground object, reducing false responses on the background."
   awards: []
-  links: []
+  links:
+    - label: Paper
+      url: https://ieeexplore.ieee.org/document/11740970
 
 - id: condensation2026
   selected: false
@@ -190,13 +191,14 @@
   venue: "NICOGRAPH International (NicoInt)"
   venue_url: https://www.art-science.org/nicograph/nicoint2026/
   year: 2026
-  status: accepted
   image: /images/publications/condensation2026.webp
   image_fit: contain
   image_alt: "Overview: skeleton features of the training set are clustered into prototypes per class, and CTR-GCN is trained from scratch on them"
   summary: "Condenses a skeleton action dataset into a small set of clustered prototypes, on which an action recognition model is trained from scratch."
   awards: []
-  links: []
+  links:
+    - label: Paper
+      url: https://ieeexplore.ieee.org/document/11741025
 
 - id: multiscale2026
   selected: false
@@ -207,13 +209,14 @@
   venue: "NICOGRAPH International (NicoInt)"
   venue_url: https://www.art-science.org/nicograph/nicoint2026/
   year: 2026
-  status: accepted
   image: /images/publications/multiscale2026.webp
   image_fit: contain
   image_alt: "Skeleton graphs at four scales, from the full joint graph to a coarse body graph"
   summary: "Skeleton-based action anomaly detection that learns body topology at multiple scales, from the full joint graph to coarse body graphs."
   awards: []
-  links: []
+  links:
+    - label: Paper
+      url: https://ieeexplore.ieee.org/document/11740989
 
 - id: sttransformer2026
   selected: false
@@ -224,12 +227,13 @@
   venue: "NICOGRAPH International (NicoInt)"
   venue_url: https://www.art-science.org/nicograph/nicoint2026/
   year: 2026
-  status: accepted
   image: /images/publications/sttransformer2026.webp
   image_alt: "Overview: spatial and temporal transformers over whole-body, upper-body and lower-body skeleton streams, followed by a normalizing flow"
   summary: "Detects anomalous human actions with spatial and temporal transformers over whole-, upper- and lower-body skeleton streams and a normalizing flow."
   awards: []
-  links: []
+  links:
+    - label: Paper
+      url: https://ieeexplore.ieee.org/document/11741020
 
 - id: qcav2025
   selected: false
@@ -239,9 +243,10 @@
   authors: "Yu Ding, Koichiro Kamide, Jun Yu, Chao Zhang"
   venue: "Quality Control by Artificial Vision (QCAV)"
   venue_url: https://www.tc-iaip.org/qcav/2025/
-  details: "S5-4"
+  details: "Proc. SPIE 13737, 137370K"
   year: 2025
-  status: accepted
   summary: "A contrastive multi-view clustering method that adapts its negative pairs dynamically during training."
   awards: []
-  links: []
+  links:
+    - label: Paper
+      url: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13737/137370K/Dynamically-adaptive-negative-pairs-for-contrastive-multiview-clustering/10.1117/12.3076527.short

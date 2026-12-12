@@ -35,7 +35,7 @@
   image: /images/publications/dmp3dad2026.webp
   image_position: left
   image_alt: "Overview of DMP-3DAD: reference and test point clouds are projected into realistic depth maps from a fixed grid of 10 views, encoded by the frozen CLIP visual encoder only, and compared by view-wise weighted similarity"
-  summary: "A training-free method that detects cross-category 3D anomalies from a few normal samples using CLIP features of realistic depth-map projections."
+  summary: "Detecting out-of-category 3D objects through multi-view depth projection and weighted similarity of frozen CLIP features, enabling accurate few-shot anomaly detection without category-specific training."
   awards: []
   links:
     - label: Paper
@@ -64,7 +64,7 @@
   year: 2026
   image: /images/publications/3dkeyad2026.webp
   image_alt: "Anomaly detection on high-resolution point clouds of a shell and a starfish: rendered input, ground truth (anomalous regions in blue), and anomaly maps without and with 3DKeyAD"
-  summary: "A registration-based method that localizes anomalies on high-resolution 3D point clouds by comparing keypoint-guided clusters with normal prototypes."
+  summary: "Detecting subtle geometric defects in high-resolution 3D point clouds by combining multi-prototype alignment with keypoint-guided local comparisons, enabling accurate and computationally efficient anomaly localization."
   awards: []
   links:
     - label: Paper
@@ -95,7 +95,7 @@
   year: 2026
   image: /images/publications/kbs2026.webp
   image_alt: "Overview of the framework: action encoder, contrastive learning, generative data augmentation, and few-shot human action anomaly detection"
-  summary: "A unified contrastive learning framework for detecting anomalous human actions with limited training samples."
+  summary: "Detecting anomalous human actions with only a few normal training samples through a unified contrastive learning framework."
   awards: []
   links:
     - label: Paper
@@ -122,9 +122,9 @@
   venue_url: https://www.ieee-gcce.org/2026/index.html
   year: 2026
   image: /images/publications/gcce2026.webp
-  image_fit: contain
+  image_position: right
   image_alt: "Detection results on a UAV street image: ground truth, original, augmentation only, and synthetic composition with augmentation"
-  summary: "Improves the detection of non-pedestrian humans in UAV images by training with synthetically composed images."
+  summary: "Detecting non-pedestrian humans in UAV imagery by compositing diverse human instances into training images, improving detection rates without modifying the detector architecture or degrading localization quality."
   awards: []
   links: []
 
@@ -139,7 +139,7 @@
   year: 2026
   image: /images/publications/aciiw2026.webp
   image_alt: "Overview of the framework: a 6D rotation-based model, a kinetic multi-stream model and a metadata-conditioned weak label distribution model, combined by a weighted probability ensemble"
-  summary: "A multi-branch framework that recognizes emotions from body motion by combining kinetic skeleton streams with metadata-conditioned soft labels."
+  summary: "Recognizing emotional expressions from 3D skeleton motion by integrating complementary kinematic features and ambiguity-aware label learning, improving recognition performance across unseen performers."
   awards: []
   links:
     - label: Paper
@@ -157,7 +157,7 @@
   image: /images/publications/vt3dad2026.webp
   image_fit: contain
   image_alt: "Overview of VT-3DAD: a visual branch compares multi-view depth-map features of the test and reference point clouds, and a text branch builds normal anchors from depth-aware prompts; both are fused into a dual-space anomaly score"
-  summary: "A training-free method that adds CLIP text-based normal anchors to visual similarity for few-shot cross-category 3D anomaly detection."
+  summary: "Detecting out-of-category 3D objects by complementing visual reference matching with CLIP-based textual semantic anchors, improving few-shot anomaly detection accuracy and stability without additional training."
   awards: []
   links:
     - label: Paper
@@ -175,7 +175,7 @@
   image: /images/publications/fgsynth2026.webp
   image_fit: contain
   image_alt: "Anomaly maps on two images: original image, ground truth, and results without and with the foreground mask"
-  summary: "Image anomaly detection that synthesizes pseudo-anomalies with awareness of the foreground object, reducing false responses on the background."
+  summary: "Improving industrial anomaly localization by using SAM3 to restrict synthetic defects to inspected objects, suppressing object-related false positives and enhancing pixel-level anomaly segmentation."
   awards: []
   links:
     - label: Paper
@@ -193,7 +193,7 @@
   image: /images/publications/condensation2026.webp
   image_fit: contain
   image_alt: "Overview: skeleton features of the training set are clustered into prototypes per class, and CTR-GCN is trained from scratch on them"
-  summary: "Condenses a skeleton action dataset into a small set of clustered prototypes, on which an action recognition model is trained from scratch."
+  summary: "Accelerating skeleton-based action recognition training through class-wise selection of representative motion sequences, substantially reducing training time while preserving temporal dynamics and achieving competitive performance under limited data budgets."
   awards: ["Short Paper Award"]
   links:
     - label: Paper
@@ -211,7 +211,7 @@
   image: /images/publications/multiscale2026.webp
   image_fit: contain
   image_alt: "Skeleton graphs at four scales, from the full joint graph to a coarse body graph"
-  summary: "Skeleton-based action anomaly detection that learns body topology at multiple scales, from the full joint graph to coarse body graphs."
+  summary: "Detecting anomalous human actions by learning multi-scale motion representations from topology-preserving skeleton abstractions, improving the modeling of complex and coordinated full-body dynamics."
   awards: []
   links:
     - label: Paper
@@ -228,7 +228,7 @@
   year: 2026
   image: /images/publications/sttransformer2026.webp
   image_alt: "Overview: spatial and temporal transformers over whole-body, upper-body and lower-body skeleton streams, followed by a normalizing flow"
-  summary: "Detects anomalous human actions with spatial and temporal transformers over whole-, upper- and lower-body skeleton streams and a normalizing flow."
+  summary: "Detecting anomalous human actions through staged spatial and temporal self-attention, capturing dynamic inter-joint relationships and long-range motion dependencies beyond predefined skeletal graph connections."
   awards: []
   links:
     - label: Paper
@@ -244,7 +244,7 @@
   venue_url: https://www.tc-iaip.org/qcav/2025/
   details: "Proc. SPIE 13737, 137370K"
   year: 2025
-  summary: "A contrastive multi-view clustering method that adapts its negative pairs dynamically during training."
+  summary: "Improving multi-view clustering under incomplete view correspondence through dynamically adaptive negative pair partitioning, mitigating false negative interference and learning more discriminative cross-view representations."
   awards: ["Best Paper Award"]
   links:
     - label: Paper
@@ -346,7 +346,7 @@
   image: /images/publications/h2iad2025.webp
   image_fit: contain
   image_alt: "IADNet maps two-person motion sequences into a latent distribution: chatting lies near the center and is judged normal, while a high-five and sitting on the other person's leg fall far from it and are judged anomalous"
-  summary: "Introduces anomaly detection for two-person interactions, with a network that shares motion embeddings across both people and encodes their spatial relation."
+  summary: "Detecting anomalous human-human interactions by jointly modeling synchronized motion dynamics and interpersonal spatial relationships, enabling interaction-level anomaly detection beyond conventional single-person approaches."
   awards: []
   links:
     - label: Paper

@@ -7,4 +7,6 @@
 #   - title: "Publications"
 #     url: /publications/
 
-main: []
+main:
+  - title: "Publications"
+    url: /publications/

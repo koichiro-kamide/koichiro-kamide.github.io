@@ -30,7 +30,7 @@
 - title: "Anomaly Detection"
   image: /images/publications/3dkeyad2026.webp
   image_alt: "Anomaly maps on high-resolution 3D point clouds of a shell and a starfish"
-  ja: "限られた正常サンプルから正常性を学習し、未知の異常を検出するための汎化性の高い特徴表現。"
-  zh: "从有限的正常样本中学习正常性、检测未知异常的高泛化性特征表示。"
-  en: "Generalizable feature representations that learn normality from a few normal samples and detect unseen anomalies."
+  ja: "画像・3D点群・人物動作など多様なデータにおいて、正常から逸脱した未知の異常を検出・位置特定する技術。"
+  zh: "面向图像、三维点云和人体动作等多种数据，捕捉偏离正常的模式，检测并定位未知异常的技术。"
+  en: "Detecting and localizing unseen anomalies as deviations from normality across diverse data, including images, 3D point clouds and human motion."
   keywords: ["Few-shot Learning", "Contrastive Learning", "3D Anomaly Detection"]

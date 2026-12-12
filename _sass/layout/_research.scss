@@ -1,6 +1,8 @@
 /* ==========================================================================
    Research interest cards on the top page (_includes/research-interests.html, data: _data/research.yml)
    Three columns on wide screens, one column on phones; figure on top, then title, text and keywords.
+   The cards share their rows (subgrid), so in each row of cards the titles, texts and keywords start at the
+   same height even when one title wraps onto two lines.
    ========================================================================== */
 
 .research-grid {
@@ -11,8 +13,10 @@
 }
 
 .research-card {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-row: span 4; /* figure, title, text, keywords */
+  grid-template-rows: subgrid;
+  row-gap: 0;
   overflow: hidden;
   border: 1px solid var(--pub-frame);
   border-radius: 8px;
@@ -35,10 +39,10 @@
   }
 
   .research-card__body {
-    display: flex;
-    flex: 1 1 auto;
-    flex-direction: column;
-    gap: 0.5em;
+    display: grid;
+    grid-row: span 3; /* title, text, keywords */
+    grid-template-rows: subgrid;
+    row-gap: 0.5em;
     padding: 0.85em 1em 1em;
   }
 
@@ -49,7 +53,6 @@
   }
 
   .research-card__text {
-    flex: 1 1 auto;
     margin: 0;
     font-size: 0.85em;
     line-height: 1.55;
@@ -59,6 +62,7 @@
   .research-card__tags {
     display: flex;
     flex-wrap: wrap;
+    align-content: flex-start; /* keep the pills their own height when the row is taller than they need */
     gap: 0.3em;
     margin: 0.2em 0 0;
     padding: 0;

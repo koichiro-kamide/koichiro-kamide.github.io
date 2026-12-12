@@ -46,6 +46,15 @@
   en: "<strong>Another international research student</strong> joined the Zhang Lab."
 
 - date: 2026-09-01
+  ja: "富山大学大学院 理工学研究科の<strong>博士後期課程入学試験に合格</strong>しました。引き続き張潮先生のご指導の下で研究に取り組みます。"
+  zh: "我通过了富山大学研究生院理工学研究科的<strong>博士研究生入学考试</strong>，将继续在张潮教授的指导下开展研究。"
+  en: "I passed the <strong>entrance examination for the doctoral program</strong> at the Graduate School of Science and Engineering, University of Toyama, and will continue my research under the supervision of Prof. Chao Zhang."
+  photos:
+    - src: /images/news/2026-09-doctoral-admission-1.jpg
+      position: center top
+      alt: "博士後期課程入試の合格通知書（受験番号は非表示） / Notice of passing the doctoral entrance examination (exam number hidden)"
+
+- date: 2026-09-01
   url: /publications/#pub-jiasc2026
   ja: "Alpha-CLIP を用いた<strong>言語指示に基づくロボットの把持検出</strong>に関する筆頭著者論文が、JIASC 2026 で発表されました。"
   zh: "我的第一作者论文——利用 Alpha-CLIP 实现<strong>基于语言指令的机器人抓取检测</strong>，在 JIASC 2026 上进行了汇报。"

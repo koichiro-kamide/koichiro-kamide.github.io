@@ -8,6 +8,9 @@
 # keywords : キーワード（英語。3言語で共通）
 
 - title: "Robotic Vision & Learning"
+  image: /images/research/robotic-vision.webp
+  image_position: "50% 75%"
+  image_alt: "A robot arm reaching for folded towels next to a laundry basket in front of a washing machine"
   ja: "視覚言語モデルを活用したロボットの知覚・行動学習と、ロボットタスクに有効な視覚特徴の獲得。"
   zh: "利用视觉语言模型的机器人感知与行为学习，以及获取对机器人任务有效的视觉特征。"
   en: "Robot perception and action learning with vision-language models, and learning visual features that work well for robotic tasks."

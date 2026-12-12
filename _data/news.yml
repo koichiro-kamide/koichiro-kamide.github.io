@@ -6,6 +6,8 @@
 # award : true にすると先頭に 🏆 を付ける
 # url   : 書くと文がリンクになる（論文ページのカードは /publications/#pub-<publications.yml の id>）
 # ja / zh / en : 各言語の文（トップページの言語切り替えに合わせて表示）。<strong>…</strong> で太字
+# photos: （任意）写真。文の下の「写真を見る」で開き、クリックで拡大。src は images/news/ に置いた画像、alt は写真の説明
+#         写真は長辺1400px程度に縮小し、位置情報などのメタデータを消してから置く。人が写っている場合は本人の了承を取る
 #
 # 書き方の方針
 #   何があったか（採択・発表・受賞など）＋ どんな研究か（専門外の人にも分かる言葉で）＋ 必要なら特筆点
@@ -169,6 +171,11 @@
   ja: "富山大学 張研究室の<strong>初顔合わせ</strong>を行いました。立ち上げ直後の研究室はまだ段ボールでいっぱいでしたが、ここから私たちの研究活動が始まりました。"
   zh: "富山大学张研究室举行了<strong>首次见面会</strong>。刚成立的研究室里还堆满了纸箱，而我们的科研之路就从这里开始。"
   en: "We held the <strong>first gathering of the Zhang Lab</strong> at the University of Toyama. The new lab was still full of cardboard boxes, but this is where our research began."
+  photos:
+    - src: /images/news/2024-04-lab-start-1.jpg
+      alt: "立ち上げ直後の張研究室（2024年4月） / The Zhang Lab right after it was set up (April 2024)"
+    - src: /images/news/2024-04-lab-start-2.jpg
+      alt: "段ボールが並ぶ立ち上げ直後の張研究室（2024年4月） / The new Zhang Lab full of cardboard boxes (April 2024)"
 
 - date: 2024-04-08
   url: https://www.labzhang.com/

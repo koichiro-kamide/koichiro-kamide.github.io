@@ -1,4 +1,7 @@
-{%- comment -%} One news item (_includes/news.html, data: _data/news.yml) {%- endcomment -%}
+{%- comment -%}
+  One news item (_includes/news.html, data: _data/news.yml).
+  photos: (optional) are folded under the text and open in the site's image viewer (Magnific Popup, class "image-popup").
+{%- endcomment -%}
 {%- assign news_item = include.item -%}
 {%- if news_item.url contains "://" -%}
 {%- assign news_url = news_item.url -%}
@@ -9,6 +12,7 @@
 {%- endif -%}
 <li>
 <time class="about-news__date" datetime="{{ news_item.date | date: '%Y-%m-%d' }}">{{ news_item.date | date: "%Y/%m/%d" }}</time>
+<div class="about-news__body">
 <span class="about-news__text">
 {%- if news_item.award %}🏆 {% endif -%}
 {%- if news_url %}<a href="{{ news_url | escape }}"{% if news_url contains "://" %} target="_blank" rel="noopener"{% endif %}>{% endif -%}
@@ -17,4 +21,20 @@
 <span data-language-text="en" lang="en">{{ news_item.en }}</span>
 {%- if news_url %}</a>{% endif -%}
 </span>
+{%- if news_item.photos and news_item.photos.size > 0 %}
+<details class="about-news__photos">
+<summary>
+<span data-language-text="ja">写真を見る（{{ news_item.photos.size }}枚）</span>
+<span data-language-text="zh" lang="zh-CN">查看照片（{{ news_item.photos.size }}张）</span>
+<span data-language-text="en" lang="en">View photos ({{ news_item.photos.size }})</span>
+</summary>
+<div class="about-news__gallery">
+{%- for photo in news_item.photos -%}
+{%- assign photo_url = photo.src | relative_url -%}
+<a class="image-popup" href="{{ photo_url }}" title="{{ photo.alt | escape }}"><img src="{{ photo_url }}" alt="{{ photo.alt | escape }}" width="1400" height="1050" loading="lazy"></a>
+{%- endfor -%}
+</div>
+</details>
+{%- endif %}
+</div>
 </li>

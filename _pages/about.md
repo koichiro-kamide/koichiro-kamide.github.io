@@ -140,6 +140,35 @@ redirect_from:
     color: var(--about-accent);
     text-decoration: underline;
   }
+  .about-news__body {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  /* News photos (photos: in _data/news.yml): folded under the text, open in the site's image viewer */
+  .about-news__photos summary {
+    margin-top: 0.25rem;
+    color: var(--global-link-color);
+    cursor: pointer;
+  }
+  .about-news__gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+    max-width: 34rem;
+    margin-top: 0.5rem;
+  }
+  .about-news__gallery a {
+    display: block;
+    overflow: hidden;
+    border-radius: 6px;
+  }
+  .about-news__gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
   .about-news-more summary {
     margin: 0.4rem 0;
     color: var(--global-link-color);

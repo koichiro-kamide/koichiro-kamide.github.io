@@ -85,6 +85,10 @@
   ja: "<strong>骨格動作データセットの凝縮</strong>により学習時間を89%以上削減する共著論文が、NICOGRAPH International 2026 で <strong>Short Paper Award</strong> を受賞しました。"
   zh: "通过<strong>骨架动作数据集浓缩</strong>将训练时间缩短89%以上的合著论文，在 NICOGRAPH International 2026 获得 <strong>Short Paper Award</strong>。"
   en: "Our paper on <strong>skeleton-based dataset condensation</strong>, which cuts training time by over 89%, received the <strong>Short Paper Award</strong> at NICOGRAPH International 2026."
+  photos:
+    - src: /images/news/2026-06-nicograph-award-1.jpg
+      position: center 20%
+      alt: "Short Paper Award の賞状（署名と印影はぼかしています） / The Short Paper Award certificate (signature and seal blurred)"
 
 - date: 2026-05-31
   url: /publications/#pub-vt3dad2026
@@ -178,6 +182,10 @@
   ja: "複数種類の特徴を統合してデータを分類する<strong>マルチビュークラスタリング</strong>の共著論文が、QCAV 2025 で <strong>Best Paper Award</strong> を受賞しました。"
   zh: "融合多种特征对数据进行分类的<strong>多视图聚类</strong>合著论文，在 QCAV 2025 获得 <strong>Best Paper Award</strong>。"
   en: "Our paper on <strong>multi-view clustering</strong>, which groups data by combining multiple types of features, received the <strong>Best Paper Award</strong> at QCAV 2025."
+  photos:
+    - src: /images/news/2025-06-qcav-award-1.jpg
+      position: center 20%
+      alt: "Best Paper Award の賞状（署名はぼかしています） / The Best Paper Award certificate (signatures blurred)"
 
 - date: 2025-04-10
   ja: "張研究室に、新たに<strong>学部4年生5名</strong>と、研究生として<strong>留学生2名</strong>が加わりました。"

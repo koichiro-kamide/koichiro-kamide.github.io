@@ -120,6 +120,11 @@
   zh: "融合多种特征对数据进行分类的<strong>多视图聚类</strong>合著论文，在 QCAV 2025 获得 <strong>Best Paper Award</strong>。"
   en: "Our paper on <strong>multi-view clustering</strong>, which groups data by combining multiple types of features, received the <strong>Best Paper Award</strong> at QCAV 2025."
 
+- date: 2025-04-01
+  ja: "富山大学大学院 理工学研究科の<strong>修士課程に進学</strong>しました。引き続き張研究室で、コンピュータビジョンと機械学習の研究に取り組みます。"
+  zh: "我进入富山大学研究生院理工学研究科，开始了<strong>硕士研究生阶段</strong>的学习，并将继续在张研究室从事计算机视觉与机器学习研究。"
+  en: "I started my <strong>master's studies</strong> at the Graduate School of Science and Engineering, University of Toyama, continuing my research in computer vision and machine learning in the Zhang Lab."
+
 - date: 2025-03-05
   url: /publications/#pub-dia2025
   ja: "1つのモデルですべての動作カテゴリに対応する<strong>人物動作異常検知</strong>の筆頭著者論文を、DIA 2025 で発表しました。"
@@ -132,3 +137,41 @@
   ja: "少数の正常サンプルによる<strong>3次元人物動作異常検知</strong>の研究を映像情報メディア学会 メディア工学研究会（ME）で発表し、<strong>研究奨励賞</strong>を受賞しました。"
   zh: "我在日本映像信息媒体学会媒体工学研究会（ME）上汇报了基于少量正常样本的<strong>三维人体动作异常检测</strong>研究，并获得<strong>研究奖励奖</strong>。"
   en: "I received the <strong>Research Encouragement Award</strong> at the ITE Media Engineering (ME) meeting for my work on <strong>few-shot 3D human action anomaly detection</strong>."
+
+- date: 2025-02-12
+  ja: "人物動作異常検知に関する<strong>卒業研究</strong>の発表を終え、卒業論文を完成させました。ご指導いただいた張潮先生と、支えてくださった研究室の皆さんに感謝します。"
+  zh: "我完成了关于人体动作异常检测的<strong>本科毕业研究</strong>答辩与毕业论文。衷心感谢张潮教授的悉心指导和研究室伙伴们的支持。"
+  en: "I presented and completed my <strong>undergraduate thesis</strong> on human action anomaly detection. Many thanks to Prof. Chao Zhang and my lab members for their guidance and support."
+
+- date: 2025-01-07
+  url: /publications/#pub-dia2025
+  ja: "1つのモデルですべての動作カテゴリに対応する<strong>人物動作異常検知</strong>の筆頭著者論文が、DIA 2025 に採択されました。"
+  zh: "用一个模型应对所有动作类别的<strong>人体动作异常检测</strong>第一作者论文，被 DIA 2025 录用。"
+  en: "My first-author paper on <strong>human action anomaly detection</strong> that handles all action categories with a single model was accepted to DIA 2025."
+
+- date: 2024-11-23
+  url: /publications/#pub-qcav2025
+  ja: "複数種類の特徴を統合してデータを分類する<strong>マルチビュークラスタリング</strong>の共著論文が、QCAV 2025 に採択されました。"
+  zh: "融合多种特征对数据进行分类的<strong>多视图聚类</strong>合著论文，被 QCAV 2025 录用。"
+  en: "Our paper on <strong>multi-view clustering</strong>, which groups data by combining multiple types of features, was accepted to QCAV 2025."
+
+- date: 2024-09-26
+  ja: "張研究室に<strong>5名の留学生</strong>が研究生として加わり、研究室がより国際的な環境になりました。"
+  zh: "张研究室新加入了<strong>5名外国留学生</strong>，研究室的环境变得更加国际化。"
+  en: "<strong>Five international research students</strong> joined the Zhang Lab, making our lab a more international environment."
+
+- date: 2024-07-16
+  ja: "富山大学大学院 理工学研究科の<strong>修士課程入学試験に合格</strong>しました。引き続き張潮先生のご指導の下で研究に取り組みます。"
+  zh: "我通过了富山大学研究生院理工学研究科的<strong>硕士研究生入学考试</strong>，将继续在张潮教授的指导下开展研究。"
+  en: "I passed the <strong>entrance examination for the master's program</strong> at the Graduate School of Science and Engineering, University of Toyama."
+
+- date: 2024-04-22
+  ja: "富山大学 張研究室の<strong>初顔合わせ</strong>を行いました。立ち上げ直後の研究室はまだ段ボールでいっぱいでしたが、ここから私たちの研究活動が始まりました。"
+  zh: "富山大学张研究室举行了<strong>首次见面会</strong>。刚成立的研究室里还堆满了纸箱，而我们的科研之路就从这里开始。"
+  en: "We held the <strong>first gathering of the Zhang Lab</strong> at the University of Toyama. The new lab was still full of cardboard boxes, but this is where our research began."
+
+- date: 2024-04-08
+  url: https://www.labzhang.com/
+  ja: "張潮先生が福井大学から富山大学に着任され、新たに発足した張研究室に<strong>1期生</strong>として配属されました。"
+  zh: "随着张潮教授从福井大学调任至富山大学，我作为<strong>首届学生</strong>加入了新成立的张研究室。"
+  en: "I joined the newly established Zhang Lab at the University of Toyama as one of its <strong>first students</strong>, following Prof. Chao Zhang's move from the University of Fukui."

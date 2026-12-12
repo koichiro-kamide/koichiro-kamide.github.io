@@ -1,42 +1,51 @@
 # トップページの「ニュース」（_includes/news.html）
-# 新しいものを上に書いてください。トップページには上から5件、残りは「過去のニュース」に折りたたんで表示します。
+# 新しいものを上に書いてください（日付順に並べ替えはしません）。
+# トップページには上から5件、残りは「過去のニュース」に折りたたんで表示します。
 #
-# date  : 日付（YYYY-MM-DD）
+# date  : 日付（YYYY-MM-DD）。発表・受賞は実際の発表日・受賞日、採択は採択の通知日
 # award : true にすると先頭に 🏆 を付ける
 # url   : 書くと文がリンクになる（論文ページのカードは /publications/#pub-<publications.yml の id>）
 # ja / zh / en : 各言語の文（トップページの言語切り替えに合わせて表示）。<strong>…</strong> で太字
 #
 # 書き方の方針
-#   何があったか（採択・発表・受賞など）＋ どんな研究か（テーマ・着眼点）＋ 必要なら特筆点（筆頭著者・受賞・成果）
-#   1〜2文（日本語 40〜100字、英語 15〜30語）。論文の詳しい内容は論文ページの概要に任せる
-#   筆頭著者: 「筆頭著者論文」/ "My first-author paper"、共著: 「共著論文」/ "Our paper"
-#   太字は1文に1〜2か所（研究テーマ、受賞名、重要な採択先）
+#   何があったか（採択・発表・受賞など）＋ どんな研究か（専門外の人にも分かる言葉で）＋ 必要なら特筆点
+#   1〜2文（日本語 40〜100字、英語 15〜30語）。技術的な詳細は論文ページの概要に任せる
+#   太字は1件に1〜2か所: 研究テーマ / 掲載誌（ジャーナル）/ 賞の名称 / 助成制度の名称
+#
+#   表現の使い分け（筆頭著者かどうかと、実際に発表したのが誰かは別に考える）
+#     自分が発表した      : 〜論文を〇〇で発表しました       / I presented my (first-author) paper ... at XX
+#     共著者が発表した    : 共著論文が〇〇で発表されました   / Our paper ... was presented at XX
+#     筆頭著者論文の採択  : 筆頭著者論文が〇〇に採択されました / My first-author paper ... was accepted to XX
+#     共著論文の採択      : 共著論文が〇〇に採択されました   / Our paper ... was accepted to XX
+#     個人としての受賞    : 〇〇賞を受賞しました             / I received the XX Award
+#     共著論文としての受賞: 共著論文が〇〇賞を受賞しました   / Our paper received the XX Award
+#     研究助成・奨学金    : 〇〇に選ばれました               / I was selected for XX
 #
 # 出典: 張研究室のニュース（https://www.labzhang.com/）のうち上出に関係するもの、ほか
 
 - date: 2026-12-08
   url: /publications/#pub-si2026
-  ja: "<strong>異なる骨格形式への転用</strong>を可能にする骨格ベース動作認識に関する共著論文を、SI2026 で発表しました。"
-  zh: "关于可迁移至<strong>不同骨架格式</strong>的骨架动作识别的合著论文，在 SI2026 上发表。"
-  en: "Our paper on skeleton-based action recognition that transfers across <strong>different skeleton formats</strong> was presented at SICE SI2026."
+  ja: "<strong>異なる骨格形式に対応可能な人物動作認識</strong>に関する共著論文が、SI2026 で発表されました。"
+  zh: "关于<strong>可适配不同骨架格式的人体动作识别</strong>的合著论文，在 SI2026 上进行了汇报。"
+  en: "Our paper on <strong>human action recognition that works across different skeleton formats</strong> was presented at SICE SI2026."
 
 - date: 2026-09-01
   url: /publications/#pub-jiasc2026
   ja: "Alpha-CLIP を用いた<strong>言語指示に基づくロボットの把持検出</strong>に関する筆頭著者論文を、JIASC 2026 で発表しました。"
-  zh: "在 JIASC 2026 上发表了关于利用 Alpha-CLIP 的<strong>基于语言指令的机器人抓取检测</strong>的第一作者论文。"
+  zh: "我在 JIASC 2026 上汇报了利用 Alpha-CLIP 实现<strong>基于语言指令的机器人抓取检测</strong>的第一作者论文。"
   en: "I presented my first-author paper on <strong>language-guided robotic grasp detection</strong> with Alpha-CLIP at JIASC 2026."
 
 - date: 2026-08-10
   url: /publications/#pub-gcce2026
-  ja: "<strong>合成画像</strong>を用いて、ドローン画像に写る歩行者以外の姿勢の人物の検出を改善する共著論文が、IEEE GCCE 2026 に採択されました。"
-  zh: "利用<strong>合成图像</strong>改进无人机图像中非行人姿态人物检测的合著论文，被 IEEE GCCE 2026 录用。"
-  en: "Our paper on detecting non-pedestrian humans in UAV images through <strong>synthetic image composition</strong> was accepted to IEEE GCCE 2026."
+  ja: "合成画像を活用して<strong>ドローン画像中の非歩行者の検出精度</strong>を高める共著論文が、IEEE GCCE 2026 に採択されました。"
+  zh: "利用合成图像提升<strong>无人机图像中非行人的检测精度</strong>的合著论文，被 IEEE GCCE 2026 录用。"
+  en: "Our paper on improving <strong>non-pedestrian human detection in UAV images</strong> with synthetic image composition was accepted to IEEE GCCE 2026."
 
 - date: 2026-07-11
   url: /publications/#pub-aciiw2026
-  ja: "<strong>3次元骨格の動きから感情を認識</strong>する共著論文が、ACII 2026 の MMAC Challenge に採択されました。"
-  zh: "<strong>从三维骨架动作中识别情感</strong>的合著论文，被 ACII 2026 MMAC Challenge 录用。"
-  en: "Our paper on <strong>emotion recognition from 3D skeleton motion</strong> was accepted to the MMAC Challenge at ACII 2026."
+  ja: "<strong>3次元の身体動作から感情を認識</strong>する共著論文が、ACII 2026 の MMAC Challenge に採択されました。"
+  zh: "<strong>从三维身体动作中识别情感</strong>的合著论文，被 ACII 2026 MMAC Challenge 录用。"
+  en: "Our paper on <strong>emotion recognition from 3D body motion</strong> was accepted to the MMAC Challenge at ACII 2026."
 
 - date: 2026-06-20
   award: true
@@ -47,21 +56,21 @@
 
 - date: 2026-05-31
   url: /publications/#pub-vt3dad2026
-  ja: "視覚とテキストの正常空間をそろえる<strong>カテゴリ横断の3次元異常検知</strong>（VT-3DAD）に関する共著論文が、ICMV 2026 に採択されました。"
-  zh: "通过对齐视觉与文本正常空间实现<strong>跨类别三维异常检测</strong>（VT-3DAD）的合著论文，被 ICMV 2026 录用。"
-  en: "Our paper on <strong>cross-category 3D anomaly detection</strong> that aligns visual and text normal spaces (VT-3DAD) was accepted to ICMV 2026."
+  ja: "視覚特徴と言語特徴を統合した<strong>カテゴリ横断型3次元異常検知</strong>に関する共著論文（VT-3DAD）が、ICMV 2026 に採択されました。"
+  zh: "融合视觉与语言特征的<strong>跨类别三维异常检测</strong>合著论文（VT-3DAD），被 ICMV 2026 录用。"
+  en: "Our paper on <strong>cross-category 3D anomaly detection</strong> that combines visual and language features (VT-3DAD) was accepted to ICMV 2026."
 
 - date: 2026-04-30
   url: /publications/#pub-dmp3dad2026
-  ja: "多視点の深度マップと CLIP 特徴を用いて、少数の正常サンプルから<strong>カテゴリ横断の3次元異常検知</strong>を行う共著論文（DMP-3DAD）が、<strong>IEICE Transactions on Information and Systems</strong> に採択されました。"
-  zh: "利用多视角深度图与 CLIP 特征、仅凭少量正常样本实现<strong>跨类别三维异常检测</strong>的合著论文（DMP-3DAD），被 <strong>IEICE Transactions on Information and Systems</strong> 录用。"
-  en: "Our paper on <strong>cross-category 3D anomaly detection</strong> from a few normal samples via multi-view depth maps and CLIP features (DMP-3DAD) was accepted to <strong>IEICE Transactions on Information and Systems</strong>."
+  ja: "多視点の深度画像を用いて、少数の正常サンプルから<strong>カテゴリ横断型3次元異常検知</strong>を行う共著論文（DMP-3DAD）が、<strong>IEICE Transactions on Information and Systems</strong> に採択されました。"
+  zh: "将三维形状转换为多视角深度图、仅凭少量正常样本实现<strong>跨类别三维异常检测</strong>的合著论文（DMP-3DAD），被 <strong>IEICE Transactions on Information and Systems</strong> 录用。"
+  en: "Our paper on <strong>cross-category 3D anomaly detection</strong> from a few normal samples using multi-view depth images (DMP-3DAD) was accepted to <strong>IEICE Transactions on Information and Systems</strong>."
 
 - date: 2026-04-23
   url: /publications/#pub-fgsynth2026
-  ja: "SAM3 の前景マスクで疑似異常を検査対象の物体上に生成する<strong>画像異常検知</strong>の共著論文が、NICOGRAPH International 2026 のポスター発表に採択されました。"
-  zh: "利用 SAM3 前景掩码在检测对象上生成伪异常的<strong>图像异常检测</strong>合著论文，被 NICOGRAPH International 2026 海报展示录用。"
-  en: "Our poster paper on <strong>image anomaly detection</strong> with foreground-aware anomaly synthesis using SAM3 was accepted to NICOGRAPH International 2026."
+  ja: "疑似的な欠陥を検査対象の物体上に生成して学習する<strong>画像異常検知</strong>の共著論文が、NICOGRAPH International 2026 のポスター発表に採択されました。"
+  zh: "在检测对象上生成伪缺陷进行学习的<strong>图像异常检测</strong>合著论文，被 NICOGRAPH International 2026 海报展示录用。"
+  en: "Our poster paper on <strong>image anomaly detection</strong> that learns from synthetic defects placed on the inspected objects was accepted to NICOGRAPH International 2026."
 
 - date: 2026-03-19
   url: /publications/#pub-condensation2026
@@ -71,13 +80,13 @@
 
 - date: 2026-02-12
   url: /publications/#pub-3dkeyad2026
-  ja: "キーポイントに基づく点群クラスタリングで<strong>高解像度3次元点群の異常</strong>を検出する共著論文（3DKeyAD）が、<strong>IEICE Transactions on Information and Systems</strong> に採択されました。"
-  zh: "基于关键点点云聚类检测<strong>高分辨率三维点云异常</strong>的合著论文（3DKeyAD），被 <strong>IEICE Transactions on Information and Systems</strong> 录用。"
-  en: "Our paper on <strong>anomaly detection in high-resolution 3D point clouds</strong> via keypoint-guided point clustering (3DKeyAD) was accepted to <strong>IEICE Transactions on Information and Systems</strong>."
+  ja: "高解像度の3次元点群から微細な形状の欠陥を見つける<strong>3次元異常検知</strong>の共著論文（3DKeyAD）が、<strong>IEICE Transactions on Information and Systems</strong> に採択されました。"
+  zh: "从高分辨率三维点云中发现细微形状缺陷的<strong>三维异常检测</strong>合著论文（3DKeyAD），被 <strong>IEICE Transactions on Information and Systems</strong> 录用。"
+  en: "Our paper on <strong>3D anomaly detection</strong> that finds subtle geometric defects in high-resolution point clouds (3DKeyAD) was accepted to <strong>IEICE Transactions on Information and Systems</strong>."
 
 - date: 2025-12-15
   url: https://arxiv.org/abs/2512.13560
-  ja: "2人の人物の動きと位置関係をあわせて捉える<strong>人物間インタラクションの3次元異常検知</strong>に関する共著論文を、arXiv で公開しました。"
+  ja: "2人の人物の動きと位置関係をあわせて捉える<strong>人物間インタラクションの3次元異常検知</strong>に関する共著論文が、arXiv で公開されました。"
   zh: "同时捕捉两人动作与位置关系的<strong>三维人际交互异常检测</strong>合著论文，已在 arXiv 公开。"
   en: "Our paper on <strong>3D human-human interaction anomaly detection</strong>, which models two people's motion and spatial relation together, is now on arXiv."
 
@@ -89,9 +98,9 @@
 
 - date: 2025-08-28
   url: /publications/#pub-eiss2025-kamide
-  ja: "<strong>データ拡張を用いた人物動作異常検知</strong>（筆頭著者）と、複数人物の相互作用を考慮した動作異常検知（共著）の2本を、IEEJ EIS 2025 で発表しました。"
-  zh: "在 IEEJ EIS 2025 上发表了<strong>基于数据增强的人体动作异常检测</strong>（第一作者）和考虑多人交互的动作异常检测（合著）2篇论文。"
-  en: "I presented two papers at IEEJ EIS 2025: my first-author paper on <strong>human action anomaly detection with data augmentation</strong>, and a co-authored one on interaction-aware anomaly detection."
+  ja: "<strong>データ拡張を用いた人物動作異常検知</strong>に関する筆頭著者論文を、IEEJ EIS 2025 で発表しました。同大会では、複数人物の相互作用を考慮した動作異常検知に関する共著論文も発表されました。"
+  zh: "我在 IEEJ EIS 2025 上汇报了关于<strong>基于数据增强的人体动作异常检测</strong>的第一作者论文。同一大会上还汇报了考虑多人交互的动作异常检测合著论文。"
+  en: "I presented my first-author paper on <strong>human action anomaly detection with data augmentation</strong> at IEEJ EIS 2025, where our paper on interaction-aware anomaly detection was also presented."
 
 - date: 2025-08-26
   url: https://arxiv.org/abs/2508.17726
@@ -102,19 +111,19 @@
 - date: 2025-06-06
   award: true
   url: /publications/#pub-qcav2025
-  ja: "対照学習の負例ペアを動的に適応させる<strong>マルチビュークラスタリング</strong>の共著論文が、QCAV 2025 で <strong>Best Paper Award</strong> を受賞しました。"
-  zh: "动态自适应对比学习负样本对的<strong>多视图聚类</strong>合著论文，在 QCAV 2025 获得 <strong>Best Paper Award</strong>。"
-  en: "Our paper on <strong>contrastive multi-view clustering</strong> with dynamically adaptive negative pairs received the <strong>Best Paper Award</strong> at QCAV 2025."
+  ja: "複数種類の特徴を統合してデータを分類する<strong>マルチビュークラスタリング</strong>の共著論文が、QCAV 2025 で <strong>Best Paper Award</strong> を受賞しました。"
+  zh: "融合多种特征对数据进行分类的<strong>多视图聚类</strong>合著论文，在 QCAV 2025 获得 <strong>Best Paper Award</strong>。"
+  en: "Our paper on <strong>multi-view clustering</strong>, which groups data by combining multiple types of features, received the <strong>Best Paper Award</strong> at QCAV 2025."
+
+- date: 2025-03-05
+  url: /publications/#pub-dia2025
+  ja: "1つのモデルですべての動作カテゴリに対応する<strong>人物動作異常検知</strong>の筆頭著者論文を、DIA 2025 で発表しました。"
+  zh: "我在 DIA 2025 上汇报了用一个模型应对所有动作类别的<strong>人体动作异常检测</strong>第一作者论文。"
+  en: "I presented my first-author paper on <strong>human action anomaly detection</strong> that handles all action categories with a single model at DIA 2025."
 
 - date: 2025-02-22
   award: true
   url: /publications/#pub-ite-me2025
   ja: "少数の正常サンプルによる<strong>3次元人物動作異常検知</strong>の研究を映像情報メディア学会 メディア工学研究会（ME）で発表し、<strong>研究奨励賞</strong>を受賞しました。"
-  zh: "在日本映像信息媒体学会媒体工学研究会（ME）上发表了基于少量正常样本的<strong>三维人体动作异常检测</strong>研究，并获得<strong>研究奖励奖</strong>。"
+  zh: "我在日本映像信息媒体学会媒体工学研究会（ME）上汇报了基于少量正常样本的<strong>三维人体动作异常检测</strong>研究，并获得<strong>研究奖励奖</strong>。"
   en: "I received the <strong>Research Encouragement Award</strong> at the ITE Media Engineering (ME) meeting for my work on <strong>few-shot 3D human action anomaly detection</strong>."
-
-- date: 2025-01-08
-  url: /publications/#pub-dia2025
-  ja: "1つのモデルで<strong>すべての動作カテゴリの異常</strong>を検知する人物動作異常検知の筆頭著者論文を、DIA 2025 で発表しました。"
-  zh: "在 DIA 2025 上发表了用一个模型检测<strong>所有动作类别异常</strong>的人体动作异常检测第一作者论文。"
-  en: "I presented my first-author paper on human action anomaly detection that covers <strong>all action categories with a single model</strong> at DIA 2025."

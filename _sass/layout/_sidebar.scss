@@ -262,3 +262,36 @@
     }
   }
 }
+
+/* No "Follow" button (removed from _includes/author-profile.html): on narrow screens the links are always shown,
+   in a row under the photo and name, instead of in a drop-down */
+@media (max-width: #{$large - 1px}) {
+  .author__urls-wrapper {
+    display: block;
+    margin-top: 0.6em;
+    cursor: default;
+  }
+
+  .author__urls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.1em;
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    z-index: auto;
+
+    &:before,
+    &:after {
+      display: none;
+    }
+
+    a {
+      margin-bottom: 0;
+      font-size: $type-size-6;
+    }
+  }
+}

@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Koichiro Kamide / About Me"
+title                    : "Koichiro Kamide"
 title_separator          : "-"
 name                     : &name "Koichiro Kamide"
 description              : &description "Koichiro Kamide (上出耕一郎), a second-year master's student at the University of Toyama, researching deep learning, computer vision, anomaly detection, and human motion."

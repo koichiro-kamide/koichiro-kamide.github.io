@@ -163,6 +163,20 @@ Deep learning, computer vision, anomaly detection, human motion, and related top
 </div>
 
 <h2>
+  <span data-language-text="ja">代表論文</span>
+  <span data-language-text="zh" lang="zh-CN">代表论文</span>
+  <span data-language-text="en" lang="en">Featured Publication</span>
+</h2>
+
+{% comment %} Papers with selected: true in _data/publications.yml, as cards (_includes/publication-card.html) {% endcomment %}
+{% assign featured_pubs = site.data.publications | where: "selected", true %}
+<div class="pub-list" markdown="0">
+{%- for pub in featured_pubs -%}
+{% include publication-card.html pub=pub %}
+{%- endfor -%}
+</div>
+
+<h2>
   <span data-language-text="ja">研究業績</span>
   <span data-language-text="zh" lang="zh-CN">研究成果</span>
   <span data-language-text="en" lang="en">Publications</span>

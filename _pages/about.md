@@ -8,6 +8,13 @@ redirect_from:
 ---
 
 <style>
+  /* Colors of this page (can be tried out with the theme editor: open the page with ?theme-editor) */
+  :root {
+    --about-accent: #2a7ae2;
+    --about-button-border: #7a8288;
+    --about-box-border: #e5e5e5;
+  }
+
   .language-switcher {
     display: flex;
     flex-wrap: wrap;
@@ -26,7 +33,7 @@ redirect_from:
 
   .language-switcher a {
     padding: 0.35rem 0.8rem;
-    border: 1px solid #7a8288;
+    border: 1px solid var(--about-button-border);
     border-radius: 999px;
     background: transparent;
     color: inherit;
@@ -39,7 +46,7 @@ redirect_from:
 
   .language-switcher a:hover,
   .language-switcher a:focus-visible {
-    border-color: #2a7ae2;
+    border-color: var(--about-accent);
     text-decoration: none;
   }
 
@@ -47,14 +54,14 @@ redirect_from:
   #about-lang-ja:target ~ .language-switcher a[data-language-link="ja"],
   #about-lang-zh:target ~ .language-switcher a[data-language-link="zh"],
   #about-lang-en:target ~ .language-switcher a[data-language-link="en"] {
-    border-color: #2a7ae2;
-    background: #2a7ae2;
+    border-color: var(--about-accent);
+    background: var(--about-accent);
     color: #fff;
   }
 
   #about-lang-zh:target ~ .language-switcher a[data-language-link="ja"],
   #about-lang-en:target ~ .language-switcher a[data-language-link="ja"] {
-    border-color: #7a8288;
+    border-color: var(--about-button-border);
     background: transparent;
     color: inherit;
   }
@@ -91,7 +98,7 @@ redirect_from:
 
   .publication-category {
     margin: 1rem 0;
-    border: 1px solid #e5e5e5;
+    border: 1px solid var(--about-box-border);
     border-radius: 0.35rem;
     padding: 0.25rem 0.75rem;
   }
@@ -105,7 +112,7 @@ redirect_from:
 
   .publication-category summary:hover,
   .publication-category summary:focus-visible {
-    color: #2a7ae2;
+    color: var(--about-accent);
   }
 
   .publication-category[open] summary {

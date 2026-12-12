@@ -13,7 +13,10 @@
 | `_data/publications.yml` | 論文カードに表示する業績データ |
 | `_data/coauthors.yml` | 共著者のリンク先（論文カードの著者名をクリックすると開くページ） |
 | `_includes/publication-card.html` | 論文カードの HTML |
-| `_sass/layout/_publication-card.scss` | 論文カードのスタイル |
+| `_sass/layout/_publication-card.scss` | 論文カードのスタイル（カードとバッジの色を含む） |
+| `_sass/theme/_default.scss`, `_sass/theme/_dark.scss` | サイトの色（ライト／ダーク） |
+| `_sass/layout/_base.scss` | フォント（`--font-sans`: 英語 Inter、日本語 Noto Sans JP、中国語 Noto Sans SC。読み込みは `_includes/head/custom.html`） |
+| `assets/js/theme-editor.js` | 色を試すツール（下の「色の調整」） |
 | `_config.yml` | サイト全体の設定（名前、説明文、サイドバーのリンクなど） |
 | `_data/navigation.yml` | ヘッダーのメニュー |
 | `images/` | 顔写真とファビコン（論文の画像は `images/publications/` に置く） |
@@ -34,6 +37,16 @@ bundle exec jekyll serve -l -H localhost
 ```
 
 どちらも http://localhost:4000 で確認できます。
+
+## 色の調整（テーマエディタ）
+
+どのページでも、アドレスの末尾に `?theme-editor` を付けて開くと（例: https://koichiro-kamide.github.io/?theme-editor ）、右下に色の調整パネルが出ます。
+
+- 色の四角をクリックして選ぶと、すぐにページに反映されます。「ライト／ダーク」で、どちらのテーマの色を変えるかを選びます（サイトはふだん OS の設定に合わせて切り替わりますが、エディタを使っている間はここで選んだほうで表示します）。
+- 右の数字はコントラスト比です。文字は 4.5:1 以上が読みやすさの目安です。
+- 選んだ色はこのブラウザだけに保存され、ほかのページに移っても残ります。サイトのファイルは変わりません。
+- 「変更をコピー」で、変更した色を CSS としてコピーできます。これをテーマのファイル（`_sass/theme/_default.scss`、`_sass/theme/_dark.scss`、`_sass/layout/_publication-card.scss`、`_pages/about.md`）に書き写すと、サイトに反映されます。
+- 「終了」でパネルを閉じます。変更した色もこのブラウザから消えます。
 
 ## テーマ
 

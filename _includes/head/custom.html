@@ -13,6 +13,49 @@
 {% if page.noindex %}<meta name="robots" content="noindex"/>{% endif %}
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 
+<!-- Fonts: Inter (English), Noto Sans JP (Japanese), Noto Sans SC (Chinese); font list in _sass/layout/_base.scss.
+     Loaded without holding up the page: text shows in system fonts until they arrive, or if Google Fonts cannot be reached. -->
+{%- assign google_fonts_url = "https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Noto+Sans+JP:wght@400..700&family=Noto+Sans+SC:wght@400..700&display=swap" %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{{ google_fonts_url | escape }}" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="{{ google_fonts_url | escape }}"></noscript>
+
+<!-- Theme color editor (assets/js/theme-editor.js): open any page with ?theme-editor to start it.
+     While it is on, this applies the colors chosen in it before the page is drawn. -->
+<script>
+  (function () {
+    var on = /[?&]theme-editor(=|&|$)/.test(window.location.search);
+    var css = null;
+    var mode = null;
+    try {
+      if (on && window.localStorage.getItem("theme-editor") === null) {
+        window.localStorage.setItem("theme-editor", "{}");
+      }
+      on = on || window.localStorage.getItem("theme-editor") !== null;
+      css = on ? window.localStorage.getItem("theme-editor-css") : null;
+      mode = on ? window.localStorage.getItem("theme-editor-mode") : null;
+    } catch (error) {
+      css = null;
+    }
+    if (!on) {
+      return;
+    }
+    if (mode === "light" || mode === "dark") {
+      document.documentElement.setAttribute("data-theme", mode);
+    }
+    if (css) {
+      var style = document.createElement("style");
+      style.id = "theme-editor-style";
+      style.textContent = css;
+      document.head.appendChild(style);
+    }
+    var script = document.createElement("script");
+    script.src = "{{ base_path }}/assets/js/theme-editor.js";
+    document.head.appendChild(script);
+  })();
+</script>
+
 
 <!-- Support for MatJax -->
 <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>

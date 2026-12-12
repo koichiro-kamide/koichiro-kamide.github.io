@@ -7,6 +7,18 @@ html {
   min-height: 100%;
 }
 
+/* Font list ($sans-serif in _themes.scss): web fonts first, then system fonts, used while the web fonts
+   load or where Google Fonts cannot be reached. Han characters take the forms of the first CJK font in
+   the list, so Chinese text (lang="zh-...") puts Noto Sans SC before Noto Sans JP. */
+:root {
+  --font-sans: "Inter", "Noto Sans JP", "Noto Sans SC", "Segoe UI", Roboto, "Helvetica Neue", Arial, "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+[lang|="zh"] {
+  --font-sans: "Inter", "Noto Sans SC", "Noto Sans JP", "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-family: var(--font-sans);
+}
+
 body {
   /* Set via _themes.scss */
   color: var(--global-text-color);

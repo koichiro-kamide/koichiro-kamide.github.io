@@ -6,10 +6,16 @@
 
 $pub-image-width: 220px;
 
-/* Card colors: accent for buttons and highlights, frame for figures (readable on both themes) */
+/* Card colors: accent for buttons and highlights, frame for figures (readable on both themes),
+   and badge backgrounds (the same on both themes) */
 :root {
   --pub-accent: #2563a6;
   --pub-frame: #d5d9dc;
+  --pub-badge-journal: #1f3a68;
+  --pub-badge-international: #2563a6;
+  --pub-badge-domestic: #5f6b76;
+  --pub-badge-preprint: #e6e9ec;
+  --pub-badge-award: #fbe7a1;
 }
 
 html[data-theme="dark"] {
@@ -214,26 +220,26 @@ html[data-theme="dark"] {
   white-space: nowrap;
 
   &--journal {
-    background-color: #1f3a68;
+    background-color: var(--pub-badge-journal);
   }
 
   &--international {
-    background-color: #2563a6;
+    background-color: var(--pub-badge-international);
   }
 
   &--domestic {
-    background-color: #5f6b76;
+    background-color: var(--pub-badge-domestic);
   }
 
   &--preprint {
     border-color: #c9ced3;
-    background-color: #e6e9ec;
+    background-color: var(--pub-badge-preprint);
     color: #3d4449;
   }
 
   &--award {
     border-color: #e0b43a;
-    background-color: #fbe7a1;
+    background-color: var(--pub-badge-award);
     color: #5c4300;
   }
 }

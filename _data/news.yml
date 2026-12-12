@@ -173,6 +173,11 @@
   ja: "富山大学大学院 理工学研究科の<strong>修士課程入学試験に合格</strong>しました。引き続き張潮先生のご指導の下で研究に取り組みます。"
   zh: "我通过了富山大学研究生院理工学研究科的<strong>硕士研究生入学考试</strong>，将继续在张潮教授的指导下开展研究。"
   en: "I passed the <strong>entrance examination for the master's program</strong> at the Graduate School of Science and Engineering, University of Toyama."
+  photos:
+    - src: /images/news/2024-07-admission-1.jpg
+      alt: "大学院入試の合格通知書（受験番号は非表示） / Notice of passing the master's entrance examination (exam number hidden)"
+    - src: /images/news/2024-07-admission-2.jpg
+      alt: "富山大学の封筒の「きっときとな大学」（きっときと: 富山弁で「新鮮で生き生きした」） / The University of Toyama envelope: “Kitokito na Daigaku” (kitokito means “fresh and lively” in the Toyama dialect)"
 
 - date: 2024-04-22
   ja: "富山大学 張研究室の<strong>初顔合わせ</strong>を行いました。立ち上げ直後の研究室はまだ段ボールでいっぱいでしたが、ここから私たちの研究活動が始まりました。"

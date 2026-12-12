@@ -304,6 +304,30 @@ redirect_from:
   .about-news-more.is-filtered > summary {
     display: none;
   }
+  /* Awards, grants, education and certifications: no bullets, date column like the news (date on its own line on phones) */
+  ul.about-cv {
+    display: grid;
+    /* One date column width for every section (wide enough for the longest date, "2021年4月–2025年3月" / "October 2026–March 2027") */
+    grid-template-columns: minmax(11.25em, max-content) minmax(0, 1fr);
+    column-gap: 1rem;
+    row-gap: 0.45rem;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    list-style: none;
+  }
+  ul.about-cv:lang(en) {
+    grid-template-columns: minmax(13.25em, max-content) minmax(0, 1fr);
+  }
+  ul.about-cv li {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    margin: 0;
+  }
+  .about-cv__date {
+    color: var(--global-text-color-light);
+    font-variant-numeric: tabular-nums;
+  }
   .about-news-more summary {
     margin: 0.4rem 0;
     color: var(--global-link-color);
@@ -314,6 +338,16 @@ redirect_from:
     .about-news li {
       flex-direction: column;
       gap: 0;
+    }
+    ul.about-cv,
+    ul.about-cv li {
+      display: block;
+    }
+    ul.about-cv li + li {
+      margin-top: 0.6rem;
+    }
+    .about-cv__date {
+      display: block;
     }
   }
 </style>
@@ -398,62 +432,74 @@ redirect_from:
 
 <div data-language-block="ja" lang="ja" markdown="1">
 ## 受賞
-* 2026年6月　[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，NICOGRAPH International 2026（共著）
-* 2025年6月　[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，QCAV 2025（共著）
-* 2025年2月　[研究奨励賞](https://www.ite.or.jp/study/me/files/award.html)，映像情報メディア学会 メディア工学研究会（ME）
+* <span class="about-cv__date">2026年6月</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，NICOGRAPH International 2026（共著）</span>
+* <span class="about-cv__date">2025年6月</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，QCAV 2025（共著）</span>
+* <span class="about-cv__date">2025年2月</span><span class="about-cv__text">[研究奨励賞](https://www.ite.or.jp/study/me/files/award.html)，映像情報メディア学会 メディア工学研究会（ME）</span>
+{: .about-cv}
 
 ## 研究助成・フェローシップ
-* 2026年度後期　卓越した学生に対する授業料免除（富山大学）
+* <span class="about-cv__date">2026年度後期</span><span class="about-cv__text">卓越した学生に対する授業料免除（富山大学）</span>
+{: .about-cv}
 
 ## 学歴
-* 2025年4月–現在　富山大学大学院 理工学研究科（2027年3月 修了予定）
-* 2021年4月–2025年3月　富山大学 工学部
+* <span class="about-cv__date">2025年4月–現在</span><span class="about-cv__text">富山大学大学院 理工学研究科（2027年3月 修了予定）</span>
+* <span class="about-cv__date">2021年4月–2025年3月</span><span class="about-cv__text">富山大学 工学部</span>
+{: .about-cv}
 
 ## 資格・試験
-* 2024年4月　TOEIC Listening & Reading Test　865点
-* 2023年6月　応用情報技術者試験（AP）　合格
-* 2023年6月　基本情報技術者試験（FE）　合格
-* 2022年2月　第二種電気工事士　取得
+* <span class="about-cv__date">2024年4月</span><span class="about-cv__text">TOEIC Listening & Reading Test　865点</span>
+* <span class="about-cv__date">2023年6月</span><span class="about-cv__text">応用情報技術者試験（AP）　合格</span>
+* <span class="about-cv__date">2023年6月</span><span class="about-cv__text">基本情報技術者試験（FE）　合格</span>
+* <span class="about-cv__date">2022年2月</span><span class="about-cv__text">第二種電気工事士　取得</span>
+{: .about-cv}
 </div>
 
 <div data-language-block="zh" lang="zh-CN" markdown="1">
 ## 获奖
-* 2026年6月　[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，NICOGRAPH International 2026（合著）
-* 2025年6月　[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，QCAV 2025（合著）
-* 2025年2月　[研究奖励奖](https://www.ite.or.jp/study/me/files/award.html)，日本映像信息媒体学会媒体工学研究会（ME）
+* <span class="about-cv__date">2026年6月</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，NICOGRAPH International 2026（合著）</span>
+* <span class="about-cv__date">2025年6月</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，QCAV 2025（合著）</span>
+* <span class="about-cv__date">2025年2月</span><span class="about-cv__text">[研究奖励奖](https://www.ite.or.jp/study/me/files/award.html)，日本映像信息媒体学会媒体工学研究会（ME）</span>
+{: .about-cv}
 
 ## 研究资助与奖学金
-* 2026学年度后期　优秀学生学费减免（富山大学）
+* <span class="about-cv__date">2026学年度后期</span><span class="about-cv__text">优秀学生学费减免（富山大学）</span>
+{: .about-cv}
 
 ## 教育经历
-* 2025年4月–至今　富山大学研究生院 理工学研究科（预计2027年3月毕业）
-* 2021年4月–2025年3月　富山大学 工学部
+* <span class="about-cv__date">2025年4月–至今</span><span class="about-cv__text">富山大学研究生院 理工学研究科（预计2027年3月毕业）</span>
+* <span class="about-cv__date">2021年4月–2025年3月</span><span class="about-cv__text">富山大学 工学部</span>
+{: .about-cv}
 
 ## 资格证书与考试成绩
-* 2024年4月　TOEIC Listening & Reading Test：865分
-* 2023年6月　通过日本应用信息技术工程师考试（AP）
-* 2023年6月　通过日本基本信息技术工程师考试（FE）
-* 2022年2月　取得日本第二种电气工事士资格
+* <span class="about-cv__date">2024年4月</span><span class="about-cv__text">TOEIC Listening & Reading Test：865分</span>
+* <span class="about-cv__date">2023年6月</span><span class="about-cv__text">通过日本应用信息技术工程师考试（AP）</span>
+* <span class="about-cv__date">2023年6月</span><span class="about-cv__text">通过日本基本信息技术工程师考试（FE）</span>
+* <span class="about-cv__date">2022年2月</span><span class="about-cv__text">取得日本第二种电气工事士资格</span>
+{: .about-cv}
 </div>
 
 <div data-language-block="en" lang="en" markdown="1">
 ## Awards & Honors
-* June 2026: [Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}, NICOGRAPH International 2026 (co-author)
-* June 2025: [Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}, QCAV 2025 (co-author)
-* February 2025: [Research Encouragement Award](https://www.ite.or.jp/study/me/files/award.html), ITE Technical Group on Media Engineering (ME)
+* <span class="about-cv__date">June 2026</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}, NICOGRAPH International 2026 (co-author)</span>
+* <span class="about-cv__date">June 2025</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}, QCAV 2025 (co-author)</span>
+* <span class="about-cv__date">February 2025</span><span class="about-cv__text">[Research Encouragement Award](https://www.ite.or.jp/study/me/files/award.html), ITE Technical Group on Media Engineering (ME)</span>
+{: .about-cv}
 
 ## Fellowships & Grants
-* Second semester of academic year 2026: Tuition Exemption for Outstanding Students, University of Toyama
+* <span class="about-cv__date">October 2026–March 2027</span><span class="about-cv__text">Tuition Exemption for Outstanding Students, University of Toyama</span>
+{: .about-cv}
 
 ## Education
-* April 2025–Present: Graduate School of Science and Engineering, University of Toyama (expected graduation: March 2027)
-* April 2021–March 2025: Faculty of Engineering, University of Toyama
+* <span class="about-cv__date">April 2025–Present</span><span class="about-cv__text">Graduate School of Science and Engineering, University of Toyama (expected graduation: March 2027)</span>
+* <span class="about-cv__date">April 2021–March 2025</span><span class="about-cv__text">Faculty of Engineering, University of Toyama</span>
+{: .about-cv}
 
 ## Certifications & Test Scores
-* April 2024: TOEIC Listening & Reading Test — Score: 865
-* June 2023: Passed Japan's Applied Information Technology Engineer Examination (AP)
-* June 2023: Passed Japan's Fundamental Information Technology Engineer Examination (FE)
-* February 2022: Obtained a Class 2 Electrician License in Japan
+* <span class="about-cv__date">April 2024</span><span class="about-cv__text">TOEIC Listening & Reading Test — Score: 865</span>
+* <span class="about-cv__date">June 2023</span><span class="about-cv__text">Passed Japan's Applied Information Technology Engineer Examination (AP)</span>
+* <span class="about-cv__date">June 2023</span><span class="about-cv__text">Passed Japan's Fundamental Information Technology Engineer Examination (FE)</span>
+* <span class="about-cv__date">February 2022</span><span class="about-cv__text">Obtained a Class 2 Electrician License in Japan</span>
+{: .about-cv}
 </div>
 
 </div>

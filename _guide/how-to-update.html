@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>論文・ニュースの追加ガイド｜koichiro-kamide.github.io</title>
+<style>
+  :root {
+    --text: #1f2328;
+    --muted: #59636e;
+    --line: #d1d9e0;
+    --bg-soft: #f6f8fa;
+    --accent: #1f6feb;
+    --accent-soft: #ddf4ff;
+    --warn: #9a6700;
+    --warn-soft: #fff8c5;
+    --ok: #1a7f37;
+    --ok-soft: #dafbe1;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--text);
+    background: #fff;
+    font-family: system-ui, "Noto Sans JP", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+  }
+  main { max-width: 880px; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; }
+  h1 { font-size: 2rem; line-height: 1.3; margin: 0 0 0.5rem; }
+  h2 {
+    font-size: 1.55rem; line-height: 1.4;
+    margin: 3.5rem 0 1rem; padding-top: 1.5rem;
+    border-top: 3px solid var(--text);
+    scroll-margin-top: 1rem;
+  }
+  h3 { font-size: 1.2rem; margin: 2.2rem 0 0.6rem; scroll-margin-top: 1rem; }
+  h4 { font-size: 1.05rem; margin: 1.6rem 0 0.4rem; }
+  p { margin: 0.6rem 0; }
+  a { color: var(--accent); }
+  .lead { color: var(--muted); font-size: 1.05rem; margin: 0 0 2rem; }
+  code {
+    font-family: ui-monospace, "Cascadia Code", Consolas, "BIZ UDGothic", monospace;
+    font-size: 0.9em;
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 0.05em 0.35em;
+  }
+  kbd {
+    font-family: inherit; font-size: 0.85em;
+    border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px;
+    padding: 0.05em 0.4em; background: #fff;
+  }
+
+  /* Table of contents */
+  .toc { border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.4rem; background: var(--bg-soft); }
+  .toc strong { display: block; margin-bottom: 0.3rem; }
+  .toc ol { margin: 0; padding-left: 1.4rem; }
+  .toc li { margin: 0.15rem 0; }
+
+  /* Overview flow */
+  .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; margin: 1rem 0; }
+  .flow div { border: 2px solid var(--text); border-radius: 10px; padding: 0.7rem 0.8rem; background: #fff; font-size: 0.95rem; line-height: 1.55; }
+  .flow b { display: block; font-size: 1.4rem; line-height: 1.2; margin-bottom: 0.2rem; }
+  @media (max-width: 680px) { .flow { grid-template-columns: 1fr 1fr; } }
+
+  /* Steps */
+  .step { position: relative; margin: 1.6rem 0; padding: 1.1rem 1.3rem 1.1rem 4.2rem; border: 1px solid var(--line); border-radius: 12px; }
+  .step::before {
+    content: attr(data-step);
+    position: absolute; left: 1.1rem; top: 1.1rem;
+    width: 2.2rem; height: 2.2rem; border-radius: 50%;
+    background: var(--text); color: #fff;
+    font-weight: 700; font-size: 1.05rem; line-height: 2.2rem; text-align: center;
+  }
+  .step h3 { margin-top: 0.1rem; }
+  @media (max-width: 560px) {
+    .step { padding: 3.6rem 1rem 1rem; }
+  }
+
+  /* Callouts */
+  .note, .warn, .ok { border-left: 5px solid; border-radius: 6px; padding: 0.7rem 1rem; margin: 1rem 0; }
+  .note { border-color: var(--accent); background: var(--accent-soft); }
+  .warn { border-color: var(--warn); background: var(--warn-soft); }
+  .ok   { border-color: var(--ok); background: var(--ok-soft); }
+  .note > strong:first-child, .warn > strong:first-child, .ok > strong:first-child { display: block; }
+
+  /* Tables */
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; line-height: 1.6; }
+  th, td { border: 1px solid var(--line); padding: 0.5rem 0.7rem; text-align: left; vertical-align: top; }
+  th { background: var(--bg-soft); white-space: nowrap; }
+  td:first-child { white-space: nowrap; }
+  .req { display: inline-block; font-size: 0.78rem; font-weight: 700; border-radius: 999px; padding: 0 0.55em; white-space: nowrap; }
+  .req.must { background: #ffebe9; color: #b42318; }
+  .req.opt { background: var(--bg-soft); color: var(--muted); border: 1px solid var(--line); }
+
+  /* Code blocks with a copy button */
+  .code { position: relative; margin: 0.8rem 0 1.4rem; }
+  .code-title { font-size: 0.9rem; font-weight: 700; color: var(--muted); margin-bottom: 0.25rem; }
+  pre {
+    margin: 0; padding: 1rem 1.1rem; overflow-x: auto;
+    background: #0d1117; color: #e6edf3;
+    border-radius: 10px;
+    font-family: ui-monospace, "Cascadia Code", Consolas, "BIZ UDGothic", monospace;
+    font-size: 0.88rem; line-height: 1.65; tab-size: 2;
+  }
+  pre .c { color: #8b949e; }
+  .copy {
+    position: absolute; right: 0.6rem; top: 1.9rem;
+    border: 1px solid #3d444d; border-radius: 6px;
+    background: #21262d; color: #e6edf3;
+    font: inherit; font-size: 0.82rem; padding: 0.2rem 0.7rem; cursor: pointer;
+  }
+  .copy:hover { background: #30363d; }
+  .copy.done { background: var(--ok); border-color: var(--ok); color: #fff; }
+
+  /* Good / bad comparison */
+  .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin: 0.8rem 0 1.4rem; }
+  .compare > div { border-radius: 10px; padding: 0.6rem 0.9rem; border: 2px solid; }
+  .compare .good { border-color: var(--ok); }
+  .compare .bad { border-color: #cf222e; }
+  .compare .label { font-weight: 700; font-size: 0.9rem; }
+  .compare .good .label { color: var(--ok); }
+  .compare .bad .label { color: #cf222e; }
+  .compare pre { font-size: 0.82rem; padding: 0.7rem 0.8rem; margin-top: 0.3rem; }
+  @media (max-width: 680px) { .compare { grid-template-columns: 1fr; } }
+
+  /* Checklist */
+  .checklist { list-style: none; padding-left: 0; }
+  .checklist li { padding-left: 1.8rem; position: relative; margin: 0.35rem 0; }
+  .checklist li::before { content: "☐"; position: absolute; left: 0; font-size: 1.15rem; line-height: 1.6; }
+
+  .back { font-size: 0.9rem; }
+  footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+
+  @media print {
+    .copy, .back { display: none; }
+    pre { white-space: pre-wrap; background: var(--bg-soft); color: var(--text); border: 1px solid var(--line); }
+    pre .c { color: var(--muted); }
+    h2 { break-before: page; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>論文・ニュースの追加ガイド</h1>
+<p class="lead">
+  自分のホームページ（<a href="https://koichiro-kamide.github.io/">koichiro-kamide.github.io</a>）に、新しい論文とニュースを追加する手順です。<br>
+  どのファイルのどこに何を書くかを、順番に説明します。最後にコピーして使えるテンプレートがあります。
+</p>
+
+<nav class="toc" aria-label="目次">
+  <strong>目次</strong>
+  <ol>
+    <li><a href="#overview">全体の流れと、触るファイル</a></li>
+    <li><a href="#yaml">書く前に：YAML の5つのルール</a></li>
+    <li><a href="#paper">論文を追加する（6ステップ）</a></li>
+    <li><a href="#news">ニュースを追加する（5ステップ）</a></li>
+    <li><a href="#publish">公開する（保存 → コミット → push）</a></li>
+    <li><a href="#trouble">うまくいかないとき</a></li>
+    <li><a href="#templates">テンプレート集（コピー用）</a></li>
+    <li><a href="#award">付録：受賞したとき</a></li>
+    <li><a href="#checklist">最終チェックリスト</a></li>
+  </ol>
+</nav>
+
+<!-- ============================================================ -->
+<h2 id="overview">1. 全体の流れと、触るファイル</h2>
+
+<p>論文もニュースも、<strong>「データのファイルに数行書き足す」だけ</strong>で追加できます。HTML やデザインのファイルを触る必要はありません。</p>
+
+<div class="flow">
+  <div><b>①</b>画像を用意して、決まったフォルダに置く（任意）</div>
+  <div><b>②</b>データのファイル（.yml）に、テンプレートを貼って書き換える</div>
+  <div><b>③</b>保存して、コミット・push する</div>
+  <div><b>④</b>1〜2分待って、公開サイトで確認する</div>
+</div>
+
+<h3>触るファイル・フォルダ</h3>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>何を追加する</th><th>ファイル・フォルダ</th><th>役割</th></tr></thead>
+  <tbody>
+    <tr><td rowspan="3">論文</td><td><code>_data/publications.yml</code></td><td>論文の情報（タイトル・著者・会議名など）を書く</td></tr>
+    <tr><td><code>images/publications/</code></td><td>論文の図（カードの左に出る画像）を置く</td></tr>
+    <tr><td><code>_data/coauthors.yml</code></td><td>共著者の名前をホームページへのリンクにする（任意）</td></tr>
+    <tr><td rowspan="2">ニュース</td><td><code>_data/news.yml</code></td><td>ニュースの日付と文（日本語・中国語・英語）を書く</td></tr>
+    <tr><td><code>images/news/</code></td><td>ニュースの写真・動画を置く</td></tr>
+  </tbody>
+</table>
+</div>
+
+<div class="note">
+  <strong>ヒント</strong>
+  各 .yml ファイルの先頭にも、項目の説明がコメント（<code>#</code> で始まる行）で書いてあります。迷ったらそこも見てください。
+</div>
+
+<!-- ============================================================ -->
+<h2 id="yaml">2. 書く前に：YAML の5つのルール</h2>
+
+<p><code>.yml</code> のファイルは「YAML（ヤムル）」という書き方です。次の5つだけ守れば大丈夫です。<strong>1文字の間違いでサイト全体が更新されなくなる</strong>ことがあるので、ここだけは丁寧に読んでください。</p>
+
+<h4>ルール1：字下げは「半角スペース」。Tab キーは使わない</h4>
+<p>字下げ（行頭の空白）の数で、どの項目がどこに属するかが決まります。テンプレートと同じ数のスペースにそろえてください。</p>
+<div class="compare">
+  <div class="good"><span class="label">○ 正しい（スペース2個ずつ）</span>
+<pre>- id: abc2027
+  type: journal
+  links:
+    - label: Paper</pre></div>
+  <div class="bad"><span class="label">× 間違い（字下げがずれている）</span>
+<pre>- id: abc2027
+   type: journal
+  links:
+  - label: Paper</pre></div>
+</div>
+
+<h4>ルール2：1件は「- 」（ハイフン＋半角スペース）から始まる</h4>
+<p>論文1本・ニュース1件が、<code>- id:</code> や <code>- date:</code> の行から次の <code>- </code> の手前までです。件と件の間には空行を1行入れると見やすくなります。</p>
+
+<h4>ルール3：「項目名: 値」のコロンの後には半角スペース</h4>
+<div class="compare">
+  <div class="good"><span class="label">○ 正しい</span><pre>year: 2027</pre></div>
+  <div class="bad"><span class="label">× 間違い</span><pre>year:2027
+year：2027   （全角のコロン）</pre></div>
+</div>
+
+<h4>ルール4：文章は "ダブルクォート" で囲む</h4>
+<p>タイトルや文は <code>"</code> で囲みます。文の中に <code>"</code> を使いたいときは「」に置き換えてください。</p>
+<div class="compare">
+  <div class="good"><span class="label">○ 正しい</span><pre>title: "Learning X: A Study of Y"</pre></div>
+  <div class="bad"><span class="label">× 間違い（コロンを含むのに囲んでいない）</span><pre>title: Learning X: A Study of Y</pre></div>
+</div>
+
+<h4>ルール5：<code>#</code> から後はコメント（サイトには出ない）</h4>
+<p>メモを残したいときに使えます。逆に、URL 以外の値に <code>#</code> を含めたいときは <code>"</code> で囲んでください。</p>
+
+<!-- ============================================================ -->
+<h2 id="paper">3. 論文を追加する</h2>
+
+<p>論文は <code>_data/publications.yml</code> に書き足します。書いた内容は、自動で <a href="https://koichiro-kamide.github.io/publications/">論文ページ</a> のカードになります（フィルターの件数、First Author の判定、自分の名前の太字も自動）。</p>
+
+<div class="step" data-step="1">
+<h3>id（論文の識別名）を決める</h3>
+<p>英小文字・数字・ハイフンで、ほかの論文と重ならない名前を付けます。<strong>「会議・雑誌の略称＋年」</strong>にすると分かりやすいです。</p>
+<p>例：<code>kbs2026</code>、<code>qcav2025</code>、同じ会議に2本あるときは <code>eiss2025-kamide</code> のように後ろに区別を付ける</p>
+<p>この id は、図のファイル名とニュースからのリンク（<code>/publications/#pub-id</code>）にも使います。</p>
+</div>
+
+<div class="step" data-step="2">
+<h3>図を用意して置く（任意）</h3>
+<p>カードの左に出る図です。なくてもカードは作れます（文字だけのカードになります。国内会議などは図なしで構いません）。</p>
+<ul>
+  <li><strong>置く場所：</strong><code>images/publications/</code></li>
+  <li><strong>ファイル名：</strong>id と同じにする（例：<code>abc2027.webp</code>）</li>
+  <li><strong>形式：</strong>webp がおすすめ（軽い）。png・jpg でも表示できます</li>
+  <li><strong>大きさ：</strong>横幅 1200px 前後の横長の図。論文の概要図（Figure 1 など）が向いています</li>
+  <li><strong>表示のされ方：</strong>16:9 の枠に、中央を基準に切り抜いて表示します。
+    <ul>
+      <li>切り抜かずに図全体を見せたい → <code>image_fit: contain</code> を書く</li>
+      <li>右側や上側を見せたい → <code>image_position: right</code>（<code>left</code> / <code>top</code> / <code>bottom</code> / <code>"30% 50%"</code> など）</li>
+    </ul>
+  </li>
+</ul>
+</div>
+
+<div class="step" data-step="3">
+<h3>publications.yml の「どこに」書くか決める</h3>
+<p>論文は <strong>種類（type）ごとのまとまり</strong>で並んでいて、ファイルに書いた順に表示されます（自動で並べ替えはしません）。<br>
+<strong>同じ種類のまとまりの一番上</strong>（＝最新）に書き足してください。</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>type に書く値</th><th>論文ページの見出し</th><th>どんな論文か</th></tr></thead>
+  <tbody>
+    <tr><td><code>journal</code></td><td>Journal Papers</td><td>論文誌（ジャーナル）</td></tr>
+    <tr><td><code>international</code></td><td>International Conferences</td><td>国際会議</td></tr>
+    <tr><td><code>domestic</code></td><td>Domestic Conferences in Japan</td><td>国内の学会・大会</td></tr>
+    <tr><td><code>meeting</code></td><td>Technical Meetings in Japan</td><td>研究会（ME研究会など）</td></tr>
+    <tr><td><code>preprint</code></td><td>Preprints</td><td>arXiv などのプレプリント</td></tr>
+  </tbody>
+</table>
+</div>
+<p>例：新しい国際会議の論文なら、ファイルの中で最初に出てくる <code>type: international</code> の論文（<code>- id:</code> の行）の<strong>直前</strong>に貼り付けます。</p>
+</div>
+
+<div class="step" data-step="4">
+<h3>テンプレートを貼って、中身を書き換える</h3>
+<p><a href="#templates">テンプレート集</a>から合うものをコピーして貼り、各項目を書き換えます。使わない任意の項目は<strong>行ごと消して</strong>構いません。</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>項目</th><th></th><th>書く内容</th><th>例</th></tr></thead>
+  <tbody>
+    <tr><td><code>id</code></td><td><span class="req must">必須</span></td><td>ステップ1で決めた識別名</td><td><code>abc2027</code></td></tr>
+    <tr><td><code>selected</code></td><td><span class="req must">必須</span></td><td><code>true</code> にするとトップページの「代表論文」に出る。ふだんは <code>false</code></td><td><code>false</code></td></tr>
+    <tr><td><code>type</code></td><td><span class="req must">必須</span></td><td>ステップ3の表の値</td><td><code>international</code></td></tr>
+    <tr><td><code>lang</code></td><td><span class="req opt">日本語の論文だけ</span></td><td>日本語の論文は <code>ja</code>（日本語向けの表示になる）。英語なら書かない</td><td><code>ja</code></td></tr>
+    <tr><td><code>title</code></td><td><span class="req must">必須</span></td><td>論文タイトル</td><td><code>"Few-shot ..."</code></td></tr>
+    <tr><td><code>authors</code></td><td><span class="req must">必須</span></td><td>著者を <code>, </code>（カンマ＋スペース）区切りで、論文と同じ順に。自分の名前は自動で太字になる</td><td><code>"Koichiro Kamide, Chao Zhang"</code></td></tr>
+    <tr><td><code>venue</code></td><td><span class="req must">必須</span></td><td>雑誌名・会議名（略称は括弧で）</td><td><code>"Quality Control by Artificial Vision (QCAV)"</code></td></tr>
+    <tr><td><code>venue_url</code></td><td><span class="req opt">任意</span></td><td>会議・雑誌のページ。書くと会議名がリンクになる</td><td><code>https://...</code></td></tr>
+    <tr><td><code>details</code></td><td><span class="req opt">任意</span></td><td>巻・号・ページ・講演番号など</td><td><code>"Vol. 334, 115133"</code></td></tr>
+    <tr><td><code>year</code></td><td><span class="req must">必須</span></td><td>発表・掲載の年（数字だけ）</td><td><code>2027</code></td></tr>
+    <tr><td><code>status</code></td><td><span class="req opt">任意</span></td><td>採択済みで未発表のときに <code>accepted</code>。年の後に「(accepted)」と出る。発表後は行を消す</td><td><code>accepted</code></td></tr>
+    <tr><td><code>image</code></td><td><span class="req opt">任意</span></td><td>図のパス（ステップ2）</td><td><code>/images/publications/abc2027.webp</code></td></tr>
+    <tr><td><code>image_alt</code></td><td><span class="req opt">図があるとき</span></td><td>図の説明を英語で1文（読み上げ用）</td><td><code>"Overview of the framework ..."</code></td></tr>
+    <tr><td><code>summary</code></td><td><span class="req opt">任意</span></td><td>研究の要点を英語で1文。カードの下に出る</td><td><code>"Detecting ..."</code></td></tr>
+    <tr><td><code>awards</code></td><td><span class="req must">必須</span></td><td>受賞名のリスト。なければ <code>[]</code>（<a href="#award">付録</a>）</td><td><code>[]</code></td></tr>
+    <tr><td><code>links</code></td><td><span class="req must">必須</span></td><td>ボタンのリスト（Paper・Code など）。<strong>先頭のリンクが論文タイトルのリンク先</strong>になる。なければ <code>[]</code></td><td>テンプレート参照</td></tr>
+    <tr><td><code>bibtex</code></td><td><span class="req opt">任意</span></td><td>書くと BibTeX ボタンが出る。<code>|</code> の次の行から、4スペース字下げで貼る</td><td>テンプレート参照</td></tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<div class="step" data-step="5">
+<h3>共著者をリンクにする（任意）</h3>
+<p><code>_data/coauthors.yml</code> に「名前: URL」を1行足すと、その人の名前が全部の論文カードでリンクになります。初めての共著者でホームページがあるときだけ追加します。</p>
+<div class="code">
+<div class="code-title">_data/coauthors.yml に1行足す</div>
+<button class="copy" type="button">コピー</button>
+<pre>Taro Yamada: https://example.com/taro/</pre>
+</div>
+<p>名前は <code>publications.yml</code> の <code>authors</code> と<strong>同じつづり</strong>にしてください。日本語名はスペースなしで書きます（論文側はスペースあり・なしどちらでも一致します）。</p>
+</div>
+
+<div class="step" data-step="6">
+<h3>保存して公開し、確認する</h3>
+<p><a href="#publish">5. 公開する</a>の手順で公開したら、<a href="https://koichiro-kamide.github.io/publications/">論文ページ</a>で次を確認します。</p>
+<ul>
+  <li>正しい見出し（Journal Papers など）の下に、一番上に出ている</li>
+  <li>タイトル・著者・会議名・リンクが正しい。図が出ている（図を付けた場合）</li>
+  <li>上のフィルターの件数が1つ増えている</li>
+</ul>
+<p>論文の採択や発表をニュースにもするなら、続けて<a href="#news">ニュースの追加</a>へ。</p>
+</div>
+
+<p class="back"><a href="#">↑ 目次へ戻る</a></p>
+
+<!-- ============================================================ -->
+<h2 id="news">4. ニュースを追加する</h2>
+
+<p>ニュースは <code>_data/news.yml</code> に書き足します。トップページの「ニュース」には<strong>上から5件</strong>が出て、残りは「過去のニュース」に折りたたまれます。</p>
+
+<div class="step" data-step="1">
+<h3>何を書くか決める（タグと文の方針）</h3>
+<p>このページは研究室の公式ページではなく、<strong>個人の研究者ページ</strong>です。「研究室で何が起きたか」ではなく<strong>「自分が何を経験したか」</strong>を載せます。</p>
+<p>まず、次の4つからタグ（<code>tag</code>）を1つ選びます。先頭の絵文字とトップページのフィルターに使われます。</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>tag に書く値</th><th>表示</th><th>使う場面</th></tr></thead>
+  <tbody>
+    <tr><td><code>research</code></td><td>📄 研究</td><td>論文の採択・発表・公開</td></tr>
+    <tr><td><code>award</code></td><td>🏆 受賞・表彰</td><td>受賞・表彰・授業料免除など</td></tr>
+    <tr><td><code>milestone</code></td><td>🎓 節目</td><td>研究室配属・卒業論文・進学・入試の合格など</td></tr>
+    <tr><td><code>lab</code></td><td>☕ 研究室の日常</td><td>研究室で自分が経験したこと・交流・思い出・感じたこと</td></tr>
+  </tbody>
+</table>
+</div>
+<h4>文の書き方</h4>
+<ul>
+  <li>「何があったか」＋「どんな研究か（専門外の人にも分かる言葉で）」を<strong>1〜2文</strong>で（日本語 40〜100字、英語 15〜30語）</li>
+  <li>太字（<code>&lt;strong&gt;…&lt;/strong&gt;</code>）は1件に1〜2か所：研究テーマ・雑誌名・賞の名前など</li>
+  <li>毎年の新メンバー加入など、自分との関係や感想が特にない出来事は原則載せない</li>
+</ul>
+<h4>言い回しの使い分け（筆頭著者かどうか と 誰が発表したか は別）</h4>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>場面</th><th>日本語</th><th>英語</th></tr></thead>
+  <tbody>
+    <tr><td>自分が発表した</td><td>〜論文を〇〇で発表しました</td><td>I presented my paper ... at XX</td></tr>
+    <tr><td>共著者が発表した</td><td>〜論文が〇〇で発表されました</td><td>Our paper ... was presented at XX</td></tr>
+    <tr><td>筆頭著者論文の採択</td><td>筆頭著者論文が〇〇に採択されました</td><td>My first-author paper ... was accepted to XX</td></tr>
+    <tr><td>共著論文の採択</td><td>共著論文が〇〇に採択されました</td><td>Our paper ... was accepted to XX</td></tr>
+    <tr><td>個人としての受賞</td><td>〇〇賞を受賞しました</td><td>I received the XX Award</td></tr>
+    <tr><td>共著論文としての受賞</td><td>共著論文が〇〇賞を受賞しました</td><td>Our paper received the XX Award</td></tr>
+    <tr><td>助成・奨学金</td><td>〇〇に選ばれました</td><td>I was selected for XX</td></tr>
+  </tbody>
+</table>
+</div>
+</div>
+
+<div class="step" data-step="2">
+<h3>写真を用意して置く（任意）</h3>
+<ul>
+  <li><strong>置く場所：</strong><code>images/news/</code></li>
+  <li><strong>ファイル名：</strong><code>年-月-内容-番号.jpg</code>（例：<code>2027-03-conference-1.jpg</code>、<code>2027-03-conference-2.jpg</code>）</li>
+  <li><strong>大きさ：</strong>長い辺を 1400px 程度に縮小する（Windows の「フォト」アプリの「…」→「画像のサイズ変更」などで可能）</li>
+  <li><strong>位置情報などを消す：</strong>エクスプローラーで写真を右クリック →「プロパティ」→「詳細」→「プロパティや個人情報を削除」→「可能なすべてのプロパティを削除してコピーを作成」</li>
+  <li><strong>動画：</strong>mp4 を 720p 程度に縮小し、再生前に表示する静止画（例：<code>…-2-poster.jpg</code>）も用意する</li>
+</ul>
+<div class="warn">
+  <strong>写真を載せる前に必ず確認</strong>
+  <ul style="margin:0.3rem 0 0;">
+    <li>人が写っている → 本人の了承を取る。取れない人は切り抜くか、ぼかす</li>
+    <li>受験番号・金額・車のナンバー・署名・印影などの個人情報 → 隠す（ぼかし・塗りつぶし）</li>
+    <li>賞状や通知書は PDF のまま載せず、画像にしてから個人情報を隠す</li>
+  </ul>
+</div>
+</div>
+
+<div class="step" data-step="3">
+<h3>news.yml の「一番上」に書き足す</h3>
+<p>ニュースは<strong>ファイルに書いた順に表示</strong>されます（日付で並べ替えはしません）。新しいニュースは、ファイル先頭の説明コメント（<code>#</code> の行）の下、<strong>最初の <code>- date:</code> の行の直前</strong>に貼り付けてください。</p>
+</div>
+
+<div class="step" data-step="4">
+<h3>テンプレートを貼って、中身を書き換える</h3>
+<p><a href="#templates">テンプレート集</a>からコピーして貼ります。</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>項目</th><th></th><th>書く内容</th><th>例</th></tr></thead>
+  <tbody>
+    <tr><td><code>date</code></td><td><span class="req must">必須</span></td><td>日付（年-月-日）。発表・受賞は当日、採択は通知の日</td><td><code>2027-03-05</code></td></tr>
+    <tr><td><code>tag</code></td><td><span class="req must">必須</span></td><td>ステップ1の表の値</td><td><code>research</code></td></tr>
+    <tr><td><code>url</code></td><td><span class="req opt">任意</span></td><td>書くと文全体がリンクになる。論文へは <code>/publications/#pub-</code>＋論文の id</td><td><code>/publications/#pub-abc2027</code></td></tr>
+    <tr><td><code>ja</code></td><td><span class="req must">必須</span></td><td>日本語の文</td><td></td></tr>
+    <tr><td><code>zh</code></td><td><span class="req must">必須</span></td><td>中国語の文（中国語表示のときに出る）</td><td></td></tr>
+    <tr><td><code>en</code></td><td><span class="req must">必須</span></td><td>英語の文（英語表示のときに出る）</td><td></td></tr>
+    <tr><td><code>photos</code></td><td><span class="req opt">任意</span></td><td>写真のリスト。文の下に「写真を見る」が付く</td><td>テンプレート参照</td></tr>
+  </tbody>
+</table>
+</div>
+<p><code>photos</code> の中の1枚ごとの項目：</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>項目</th><th></th><th>書く内容</th></tr></thead>
+  <tbody>
+    <tr><td><code>src</code></td><td><span class="req must">必須</span></td><td>写真のパス（例：<code>/images/news/2027-03-conference-1.jpg</code>）。動画のときは再生前の静止画</td></tr>
+    <tr><td><code>alt</code></td><td><span class="req must">必須</span></td><td>写真の説明。「日本語 / English」の形で書く（拡大表示のときに下に出る）</td></tr>
+    <tr><td><code>position</code></td><td><span class="req opt">任意</span></td><td>一覧の小さな枠で見せる位置（例：<code>center top</code> で上側）</td></tr>
+    <tr><td><code>video</code></td><td><span class="req opt">動画のとき</span></td><td>mp4 のパス</td></tr>
+  </tbody>
+</table>
+</div>
+<div class="note">
+  <strong>ヒント：3か国語の文</strong>
+  まず日本語で書いてから、中国語・英語にします。Claude Code に「このニュースの中国語と英語を書いて」と頼むこともできます。
+</div>
+</div>
+
+<div class="step" data-step="5">
+<h3>保存して公開し、確認する</h3>
+<p><a href="#publish">5. 公開する</a>の手順で公開したら、<a href="https://koichiro-kamide.github.io/">トップページ</a>で次を確認します。</p>
+<ul>
+  <li>ニュースの一番上に出ている。先頭の絵文字（タグ）が合っている</li>
+  <li>右上の Language で 中文・English に切り替えても、文が出ている</li>
+  <li>写真を付けた場合：「写真を見る」で開き、クリックで拡大できる</li>
+  <li>url を付けた場合：クリックで論文ページの該当カードに移動する</li>
+</ul>
+</div>
+
+<p class="back"><a href="#">↑ 目次へ戻る</a></p>
+
+<!-- ============================================================ -->
+<h2 id="publish">5. 公開する（保存 → コミット → push）</h2>
+
+<p>ファイルを保存しただけでは、公開サイトは変わりません。GitHub に送る（push する）と、1〜2分で自動的に公開されます。VS Code での手順です。</p>
+
+<ol>
+  <li>ファイルを保存する（<kbd>Ctrl</kbd> + <kbd>S</kbd>）</li>
+  <li>左のバーの「ソース管理」を開く（<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd>）</li>
+  <li>「変更」に出ているファイル（.yml と、追加した画像）を確認し、ファイル名の横の「＋」で<strong>ステージ</strong>する</li>
+  <li>上の入力欄にメッセージを書く（例：<code>Add the ABC 2027 paper</code>、<code>Add news of the ABC 2027 presentation</code>）</li>
+  <li>「コミット」を押す</li>
+  <li>「変更の同期」（または「…」→「プッシュ」）を押して、GitHub に送る</li>
+  <li>1〜2分待ってから公開サイトを開き、<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd>（強制再読み込み）で確認する</li>
+</ol>
+
+<div class="ok">
+  <strong>公開されたかを確かめるには</strong>
+  GitHub のリポジトリのページで「Actions」タブを開くと、「pages build and deployment」が動いています。緑のチェック ✓ になれば公開完了です。
+</div>
+
+<!-- ============================================================ -->
+<h2 id="trouble">6. うまくいかないとき</h2>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>こんなとき</th><th>よくある原因</th><th>直し方</th></tr></thead>
+  <tbody>
+    <tr><td>サイトが全く変わらない</td><td>push していない／まだ公開処理中</td><td>ソース管理で「変更の同期」を押したか確認。2〜3分待って強制再読み込み</td></tr>
+    <tr><td>Actions が赤い × になった</td><td>YAML の書き間違い（字下げのずれ、Tab、全角コロン、"の閉じ忘れ）</td><td>赤い × を開くとエラーの行番号が出る。<a href="#yaml">5つのルール</a>を見直して直し、もう一度コミット・push</td></tr>
+    <tr><td>図・写真が出ない</td><td>パスとファイル名が一致していない／画像を push していない</td><td>大文字・小文字、拡張子（.webp / .jpg）まで同じか確認。画像もステージしたか確認</td></tr>
+    <tr><td>論文が違う見出しの下に出る</td><td><code>type</code> の値が違う</td><td><a href="#paper">ステップ3の表</a>の値に直す</td></tr>
+    <tr><td>ニュースが一番上に出ない</td><td>ファイルの途中に貼った</td><td>最初の <code>- date:</code> の直前に移す</td></tr>
+    <tr><td>中国語・英語にすると文が消える</td><td><code>zh</code> / <code>en</code> を書き忘れた</td><td>3言語とも書く</td></tr>
+    <tr><td>自分の名前が太字にならない</td><td>つづりが違う</td><td><code>Koichiro Kamide</code> または <code>上出耕一郎</code>（<code>上出 耕一郎</code> も可）と書く</td></tr>
+    <tr><td>古い見た目のまま</td><td>ブラウザに古いデータが残っている</td><td>強制再読み込み。CSS は最大10分ほど古いものが使われることがある</td></tr>
+  </tbody>
+</table>
+</div>
+
+<div class="note">
+  <strong>困ったら</strong>
+  Claude Code に「publications.yml に〇〇の論文を追加して」「この写真でニュースを追加して」と頼めば、ここに書いた手順どおりに作業します。
+</div>
+
+<p class="back"><a href="#">↑ 目次へ戻る</a></p>
+
+<!-- ============================================================ -->
+<h2 id="templates">7. テンプレート集（コピー用）</h2>
+
+<p>「コピー」ボタンでコピーして貼り付け、<code>#</code> の説明と例の値を書き換えてください。<code>#</code> で始まるコメントは残しても消しても構いません。</p>
+
+<h3>論文のテンプレート（<code>_data/publications.yml</code> に貼る）</h3>
+
+<div class="code">
+<div class="code-title">A1. 英語の論文（図・リンク・BibTeX あり）── ジャーナル・国際会議・プレプリント</div>
+<button class="copy" type="button">コピー</button>
+<pre>- id: abc2027                       <span class="c"># 略称＋年。ほかと重ならない名前</span>
+  selected: false                   <span class="c"># true でトップページの「代表論文」に表示</span>
+  type: international               <span class="c"># journal / international / preprint</span>
+  title: "Paper Title Here"
+  authors: "Koichiro Kamide, Taro Yamada, Chao Zhang"
+  venue: "Full Name of the Conference (ABC)"
+  venue_url: https://example.com/abc2027/
+  details: "pp. 1-4"                <span class="c"># 巻・号・ページ。不要なら行ごと削除</span>
+  year: 2027
+  image: /images/publications/abc2027.webp
+  image_alt: "Overview of the proposed method"
+  summary: "One-sentence summary of what the method does and why it helps."
+  awards: []
+  links:
+    - label: Paper                  <span class="c"># 先頭のリンクがタイトルのリンク先になる</span>
+      url: https://example.com/paper
+    - label: Code
+      url: https://github.com/koichiro-kamide/repository
+  bibtex: |
+    @inproceedings{kamide2027abc,
+      title     = {Paper Title Here},
+      author    = {Kamide, Koichiro and Yamada, Taro and Zhang, Chao},
+      booktitle = {Proceedings of the ABC},
+      year      = {2027}
+    }
+</pre>
+</div>
+
+<div class="code">
+<div class="code-title">A2. 日本語の論文（国内会議・研究会、図なし）</div>
+<button class="copy" type="button">コピー</button>
+<pre>- id: abc2027-kamide                <span class="c"># 同じ会議に複数あるときは後ろに区別を付ける</span>
+  selected: false
+  type: domestic                    <span class="c"># domestic（国内会議）/ meeting（研究会）</span>
+  lang: ja
+  title: "日本語の論文タイトル"
+  authors: "上出耕一郎, 山田太郎, 張潮"
+  venue: "学会・大会の正式名称"
+  venue_url: "https://example.com/program/"
+  details: "講演番号やページ"         <span class="c"># 不要なら行ごと削除</span>
+  year: 2027
+  awards: []
+  links: []
+</pre>
+</div>
+
+<div class="code">
+<div class="code-title">A3. 採択済みで、まだ発表・出版されていない論文（A1 に1行足す）</div>
+<button class="copy" type="button">コピー</button>
+<pre>  year: 2027
+  status: accepted                  <span class="c"># 年の後に (accepted) と出る。発表・出版されたら行ごと削除</span>
+</pre>
+</div>
+
+<h3>ニュースのテンプレート（<code>_data/news.yml</code> の一番上に貼る）</h3>
+
+<div class="code">
+<div class="code-title">B1. 基本（文だけ）</div>
+<button class="copy" type="button">コピー</button>
+<pre>- date: 2027-03-05
+  tag: lab                          <span class="c"># research / award / milestone / lab</span>
+  ja: "日本語の文。&lt;strong&gt;強調したい言葉&lt;/strong&gt;を1〜2か所太字に。"
+  zh: "中文的句子。&lt;strong&gt;要强调的词&lt;/strong&gt;。"
+  en: "The sentence in English, with &lt;strong&gt;one or two key words&lt;/strong&gt; in bold."
+</pre>
+</div>
+
+<div class="code">
+<div class="code-title">B2. 論文の採択・発表（論文ページのカードにリンク）</div>
+<button class="copy" type="button">コピー</button>
+<pre>- date: 2027-03-05
+  tag: research
+  url: /publications/#pub-abc2027   <span class="c"># #pub- の後ろは publications.yml の id</span>
+  ja: "〇〇する&lt;strong&gt;研究テーマ&lt;/strong&gt;に関する筆頭著者論文が、ABC 2027 に採択されました。"
+  zh: "关于&lt;strong&gt;研究主题&lt;/strong&gt;的第一作者论文，被 ABC 2027 录用。"
+  en: "My first-author paper on &lt;strong&gt;research topic&lt;/strong&gt; was accepted to ABC 2027."
+</pre>
+</div>
+
+<div class="code">
+<div class="code-title">B3. 写真付き</div>
+<button class="copy" type="button">コピー</button>
+<pre>- date: 2027-03-05
+  tag: research
+  ja: "日本語の文。"
+  zh: "中文的句子。"
+  en: "The sentence in English."
+  photos:
+    - src: /images/news/2027-03-conference-1.jpg
+      alt: "会場の入口 / The entrance of the venue"
+    - src: /images/news/2027-03-conference-2.jpg
+      position: center top          <span class="c"># 一覧で上側を見せたいとき（任意）</span>
+      alt: "発表の様子 / My presentation"
+</pre>
+</div>
+
+<div class="code">
+<div class="code-title">B4. 動画を1本入れる（B3 の photos の中に足す）</div>
+<button class="copy" type="button">コピー</button>
+<pre>    - src: /images/news/2027-03-conference-3-poster.jpg   <span class="c"># 再生前に表示する静止画</span>
+      video: /images/news/2027-03-conference-3.mp4
+      alt: "動画の説明（動画） / Description of the video (video)"
+</pre>
+</div>
+
+<p class="back"><a href="#">↑ 目次へ戻る</a></p>
+
+<!-- ============================================================ -->
+<h2 id="award">8. 付録：受賞したとき</h2>
+
+<p>受賞は3か所に反映します。①論文カードの金色のバッジと賞状ボタン、②ニュース、③トップページの「受賞」欄です。</p>
+
+<h4>① 論文カード（<code>_data/publications.yml</code> のその論文）</h4>
+<p>賞状は画像にして、署名・印影をぼかしてから <code>images/news/</code> に置きます。</p>
+<div class="code">
+<div class="code-title">awards: [] の行を、この2行に置き換える</div>
+<button class="copy" type="button">コピー</button>
+<pre>  awards: ["Best Paper Award"]
+  award_certificate: /images/news/2027-06-abc-award-1.jpg
+</pre>
+</div>
+
+<h4>② ニュース</h4>
+<p>B2 のテンプレートで <code>tag: award</code> にして書きます。写真に賞状を入れても構いません。</p>
+
+<h4>③ トップページの「受賞」欄（<code>_pages/about.md</code>）</h4>
+<p>「## 受賞」「## 获奖」「## Awards &amp; Honors」の3か所の、それぞれの<strong>一番上の行の上</strong>に1行ずつ足します。賞の名前をクリックすると賞状が開き、会議名をクリックすると論文カードに移動します。</p>
+<div class="code">
+<div class="code-title">日本語（## 受賞 の下）</div>
+<button class="copy" type="button">コピー</button>
+<pre>* &lt;span class="about-cv__date"&gt;2027年6月&lt;/span&gt;&lt;span class="about-cv__text"&gt;[Best Paper Award](/images/news/2027-06-abc-award-1.jpg#certificate "Best Paper Award, ABC 2027"){: .about-award-certificate}，[ABC 2027](/publications/#pub-abc2027)（共著）&lt;/span&gt;</pre>
+</div>
+<div class="code">
+<div class="code-title">中国語（## 获奖 の下）</div>
+<button class="copy" type="button">コピー</button>
+<pre>* &lt;span class="about-cv__date"&gt;2027年6月&lt;/span&gt;&lt;span class="about-cv__text"&gt;[Best Paper Award](/images/news/2027-06-abc-award-1.jpg#certificate "Best Paper Award, ABC 2027"){: .about-award-certificate}，[ABC 2027](/publications/#pub-abc2027)（合著）&lt;/span&gt;</pre>
+</div>
+<div class="code">
+<div class="code-title">英語（## Awards &amp; Honors の下）</div>
+<button class="copy" type="button">コピー</button>
+<pre>* &lt;span class="about-cv__date"&gt;June 2027&lt;/span&gt;&lt;span class="about-cv__text"&gt;[Best Paper Award](/images/news/2027-06-abc-award-1.jpg#certificate "Best Paper Award, ABC 2027"){: .about-award-certificate}, [ABC 2027](/publications/#pub-abc2027) (co-author)&lt;/span&gt;</pre>
+</div>
+<p>筆頭著者として個人で受賞した場合は、（共著）（合著）(co-author) を消します。賞状の画像がない場合は、賞の名前のリンク先を賞の公式ページにして、<code>{: .about-award-certificate}</code> を消します。</p>
+
+<p class="back"><a href="#">↑ 目次へ戻る</a></p>
+
+<!-- ============================================================ -->
+<h2 id="checklist">9. 最終チェックリスト</h2>
+
+<h4>論文</h4>
+<ul class="checklist">
+  <li>id がほかと重なっていない</li>
+  <li>同じ type のまとまりの一番上に書いた</li>
+  <li><code>type</code>・<code>year</code>・著者の順番が正しい</li>
+  <li>図のファイル名と <code>image:</code> のパスが一致している（図を付けた場合）</li>
+  <li>リンクがないときは <code>links: []</code>、受賞がないときは <code>awards: []</code></li>
+</ul>
+
+<h4>ニュース</h4>
+<ul class="checklist">
+  <li>news.yml の最初の <code>- date:</code> の直前に書いた</li>
+  <li><code>tag</code> が4つのどれか</li>
+  <li><code>ja</code>・<code>zh</code>・<code>en</code> の3つを書いた</li>
+  <li>写真は縮小・位置情報の削除をした。写っている人の了承を取った</li>
+  <li>写真の <code>alt</code> を「日本語 / English」で書いた</li>
+</ul>
+
+<h4>公開</h4>
+<ul class="checklist">
+  <li>.yml と画像の両方をステージして、コミット・push した</li>
+  <li>GitHub の Actions が緑の ✓ になった</li>
+  <li>公開サイトを強制再読み込みして、3言語で確認した</li>
+</ul>
+
+<footer>
+  このガイドはリポジトリの <code>_guide/how-to-update.html</code> にあります（<code>_</code> で始まるフォルダなので、公開サイトには載りません）。<br>
+  ファイルの仕組みが変わったら、このガイドも合わせて直してください。
+</footer>
+
+</main>
+
+<script>
+  document.querySelectorAll(".copy").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var pre = button.parentElement.querySelector("pre");
+      var text = pre.innerText.replace(/\s+$/, "") + "\n";
+      function done() {
+        button.textContent = "コピーしました";
+        button.classList.add("done");
+        setTimeout(function () {
+          button.textContent = "コピー";
+          button.classList.remove("done");
+        }, 1800);
+      }
+      function copyWithTextarea() {
+        var area = document.createElement("textarea");
+        area.value = text;
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        document.execCommand("copy");
+        area.remove();
+        done();
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done, copyWithTextarea);
+      } else {
+        copyWithTextarea();
+      }
+    });
+  });
+</script>
+</body>
+</html>

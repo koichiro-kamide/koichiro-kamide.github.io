@@ -47,9 +47,20 @@
 
 - date: 2026-09-01
   url: /publications/#pub-jiasc2026
-  ja: "Alpha-CLIP を用いた<strong>言語指示に基づくロボットの把持検出</strong>に関する筆頭著者論文を、JIASC 2026 で発表しました。"
-  zh: "我在 JIASC 2026 上汇报了利用 Alpha-CLIP 实现<strong>基于语言指令的机器人抓取检测</strong>的第一作者论文。"
-  en: "I presented my first-author paper on <strong>language-guided robotic grasp detection</strong> with Alpha-CLIP at JIASC 2026."
+  ja: "Alpha-CLIP を用いた<strong>言語指示に基づくロボットの把持検出</strong>に関する筆頭著者論文が、JIASC 2026 で発表されました。"
+  zh: "我的第一作者论文——利用 Alpha-CLIP 实现<strong>基于语言指令的机器人抓取检测</strong>，在 JIASC 2026 上进行了汇报。"
+  en: "My first-author paper on <strong>language-guided robotic grasp detection</strong> with Alpha-CLIP was presented at JIASC 2026."
+  photos:
+    - src: /images/news/2026-09-jiasc-1.jpg
+      position: center top
+      alt: "総合受付の案内看板（会場は岡山大学） / The reception sign at the venue, Okayama University"
+    - src: /images/news/2026-09-jiasc-2.jpg
+      alt: "発表のあったセッション会場（D25） / The session room (D25)"
+    - src: /images/news/2026-09-jiasc-3.jpg
+      position: center top
+      alt: "セッションのプログラム（6-O1-3 が私たちの論文） / The session program; ours is 6-O1-3"
+    - src: /images/news/2026-09-jiasc-4.jpg
+      alt: "岡山の桃太郎像 / The Momotaro statue in Okayama"
 
 - date: 2026-08-10
   url: /publications/#pub-gcce2026

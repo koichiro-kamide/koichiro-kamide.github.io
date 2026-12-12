@@ -8,7 +8,9 @@
 
 | パス | 内容 |
 |---|---|
-| `_pages/about.md` | トップページ（自己紹介・業績、日本語／中文／English 切替） |
+| `_pages/about.md` | トップページ（自己紹介・ニュース・代表論文・受賞・研究助成・学歴・資格、日本語／中文／English 切替） |
+| `_data/news.yml` | トップページのニュース（表示は `_includes/news.html`） |
+| `_archive/publication-list.md` | 以前トップページにあった研究業績リストの保存版（サイトには公開されない） |
 | `_pages/publications.html` | 論文ページ（`/publications/`、全論文のカードと絞り込み。旧 `/preview/publications/` からは自動で転送） |
 | `_data/publications.yml` | 論文カードに表示する業績データ |
 | `_data/coauthors.yml` | 共著者のリンク先（論文カードの著者名をクリックすると開くページ） |

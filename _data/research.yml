@@ -4,6 +4,7 @@
 # image    : 図のパス（16:9 の枠に切り抜いて表示）。書かないと色付きの枠だけを表示
 # image_position : 切り抜くときにどこを見せるか（left / right / top / bottom、"30% 50%" など）
 # image_alt: 図の説明（読み上げ用）
+# image_credit: 図の出典（他の人のデータ・図を使うとき。HTML 可、リンクは新しいタブで開く）。カードの一番下に小さく表示
 # ja / zh / en : 各言語の説明文
 # keywords : キーワード（英語。3言語で共通）
 
@@ -11,6 +12,7 @@
   image: /images/research/robotic-vision.webp
   image_position: "50% 75%"
   image_alt: "A robot arm reaching for folded towels next to a laundry basket in front of a washing machine"
+  image_credit: 'Images adapted from <a href="https://rail-berkeley.github.io/bridgedata/" target="_blank" rel="noopener">BridgeData V2</a> (<a href="https://proceedings.mlr.press/v229/walke23a.html" target="_blank" rel="noopener">Walke et al., CoRL 2023</a>), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.'
   ja: "視覚言語モデルを活用したロボットの知覚・行動学習と、ロボットタスクに有効な視覚特徴の獲得。"
   zh: "利用视觉语言模型的机器人感知与行为学习，以及获取对机器人任务有效的视觉特征。"
   en: "Robot perception and action learning with vision-language models, and learning visual features that work well for robotic tasks."

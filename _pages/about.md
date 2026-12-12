@@ -310,7 +310,7 @@ redirect_from:
     /* One date column width for every section (wide enough for the longest date, "2021年4月–2025年3月" / "October 2026–March 2027") */
     grid-template-columns: minmax(11.25em, max-content) minmax(0, 1fr);
     column-gap: 1rem;
-    row-gap: 0.45rem;
+    row-gap: 0.85rem;
     margin: 0 0 1.5rem;
     padding: 0;
     list-style: none;
@@ -344,7 +344,7 @@ redirect_from:
       display: block;
     }
     ul.about-cv li + li {
-      margin-top: 0.6rem;
+      margin-top: 1rem;
     }
     .about-cv__date {
       display: block;
@@ -432,9 +432,9 @@ redirect_from:
 
 <div data-language-block="ja" lang="ja" markdown="1">
 ## 受賞
-* <span class="about-cv__date">2026年6月</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，NICOGRAPH International 2026（共著）</span>
-* <span class="about-cv__date">2025年6月</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，QCAV 2025（共著）</span>
-* <span class="about-cv__date">2025年2月</span><span class="about-cv__text">[研究奨励賞](https://www.ite.or.jp/study/me/files/award.html)，映像情報メディア学会 メディア工学研究会（ME）</span>
+* <span class="about-cv__date">2026年6月</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，[NicoInt 2026](/publications/#pub-condensation2026)（共著）</span>
+* <span class="about-cv__date">2025年6月</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，[QCAV 2025](/publications/#pub-qcav2025)（共著）</span>
+* <span class="about-cv__date">2025年2月</span><span class="about-cv__text">[研究奨励賞](https://www.ite.or.jp/study/me/files/award.html)，[ITE-ME](/publications/#pub-ite-me2025)</span>
 {: .about-cv}
 
 ## 研究助成・フェローシップ
@@ -442,7 +442,7 @@ redirect_from:
 {: .about-cv}
 
 ## 学歴
-* <span class="about-cv__date">2025年4月–現在</span><span class="about-cv__text">富山大学大学院 理工学研究科（2027年3月 修了予定）</span>
+* <span class="about-cv__date">2025年4月–現在</span><span class="about-cv__text">富山大学大学院 理工学研究科</span>
 * <span class="about-cv__date">2021年4月–2025年3月</span><span class="about-cv__text">富山大学 工学部</span>
 {: .about-cv}
 
@@ -456,9 +456,9 @@ redirect_from:
 
 <div data-language-block="zh" lang="zh-CN" markdown="1">
 ## 获奖
-* <span class="about-cv__date">2026年6月</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，NICOGRAPH International 2026（合著）</span>
-* <span class="about-cv__date">2025年6月</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，QCAV 2025（合著）</span>
-* <span class="about-cv__date">2025年2月</span><span class="about-cv__text">[研究奖励奖](https://www.ite.or.jp/study/me/files/award.html)，日本映像信息媒体学会媒体工学研究会（ME）</span>
+* <span class="about-cv__date">2026年6月</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，[NicoInt 2026](/publications/#pub-condensation2026)（合著）</span>
+* <span class="about-cv__date">2025年6月</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，[QCAV 2025](/publications/#pub-qcav2025)（合著）</span>
+* <span class="about-cv__date">2025年2月</span><span class="about-cv__text">[研究奖励奖](https://www.ite.or.jp/study/me/files/award.html)，[ITE-ME](/publications/#pub-ite-me2025)</span>
 {: .about-cv}
 
 ## 研究资助与奖学金
@@ -466,7 +466,7 @@ redirect_from:
 {: .about-cv}
 
 ## 教育经历
-* <span class="about-cv__date">2025年4月–至今</span><span class="about-cv__text">富山大学研究生院 理工学研究科（预计2027年3月毕业）</span>
+* <span class="about-cv__date">2025年4月–至今</span><span class="about-cv__text">富山大学研究生院 理工学研究科</span>
 * <span class="about-cv__date">2021年4月–2025年3月</span><span class="about-cv__text">富山大学 工学部</span>
 {: .about-cv}
 
@@ -480,9 +480,9 @@ redirect_from:
 
 <div data-language-block="en" lang="en" markdown="1">
 ## Awards & Honors
-* <span class="about-cv__date">June 2026</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}, NICOGRAPH International 2026 (co-author)</span>
-* <span class="about-cv__date">June 2025</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}, QCAV 2025 (co-author)</span>
-* <span class="about-cv__date">February 2025</span><span class="about-cv__text">[Research Encouragement Award](https://www.ite.or.jp/study/me/files/award.html), ITE Technical Group on Media Engineering (ME)</span>
+* <span class="about-cv__date">June 2026</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}, [NicoInt 2026](/publications/#pub-condensation2026) (co-author)</span>
+* <span class="about-cv__date">June 2025</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}, [QCAV 2025](/publications/#pub-qcav2025) (co-author)</span>
+* <span class="about-cv__date">February 2025</span><span class="about-cv__text">[Research Encouragement Award](https://www.ite.or.jp/study/me/files/award.html), [ITE-ME](/publications/#pub-ite-me2025)</span>
 {: .about-cv}
 
 ## Fellowships & Grants
@@ -490,7 +490,7 @@ redirect_from:
 {: .about-cv}
 
 ## Education
-* <span class="about-cv__date">April 2025–Present</span><span class="about-cv__text">Graduate School of Science and Engineering, University of Toyama (expected graduation: March 2027)</span>
+* <span class="about-cv__date">April 2025–Present</span><span class="about-cv__text">Graduate School of Science and Engineering, University of Toyama</span>
 * <span class="about-cv__date">April 2021–March 2025</span><span class="about-cv__text">Faculty of Engineering, University of Toyama</span>
 {: .about-cv}
 

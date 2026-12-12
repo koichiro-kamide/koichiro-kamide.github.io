@@ -343,6 +343,9 @@
   venue_url: https://arxiv.org/abs/2512.13560
   details: "arXiv:2512.13560"
   year: 2025
+  image: /images/publications/h2iad2025.webp
+  image_fit: contain
+  image_alt: "IADNet maps two-person motion sequences into a latent distribution: chatting lies near the center and is judged normal, while a high-five and sitting on the other person's leg fall far from it and are judged anomalous"
   summary: "Introduces anomaly detection for two-person interactions, with a network that shares motion embeddings across both people and encodes their spatial relation."
   awards: []
   links:

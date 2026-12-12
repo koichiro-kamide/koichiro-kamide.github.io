@@ -158,9 +158,16 @@
   en: "Our paper on <strong>multi-view clustering</strong>, which groups data by combining multiple types of features, was accepted to QCAV 2025."
 
 - date: 2024-09-26
-  ja: "張研究室に<strong>5名の留学生</strong>が研究生として加わり、研究室がより国際的な環境になりました。"
-  zh: "张研究室新加入了<strong>5名外国留学生</strong>，研究室的环境变得更加国际化。"
-  en: "<strong>Five international research students</strong> joined the Zhang Lab, making our lab a more international environment."
+  ja: "張研究室に<strong>5名の留学生</strong>が研究生として加わりました。メンバーの増加に合わせて机も増え、研究室がより国際的でにぎやかな環境になりました。"
+  zh: "张研究室新加入了<strong>5名外国留学生</strong>。随着成员增加，研究室也添置了新的办公桌，变得更加国际化、更加热闹。"
+  en: "<strong>Five international research students</strong> joined the Zhang Lab. New desks arrived with them, and our lab became a livelier, more international place."
+  photos:
+    - src: /images/news/2024-09-new-members-1.jpg
+      alt: "新メンバーを迎える前の研究室 / The lab before the new members arrived"
+    - src: /images/news/2024-09-new-members-2.jpg
+      alt: "新しい机と椅子が届いた様子 / New desks and chairs arriving"
+    - src: /images/news/2024-09-new-members-3.jpg
+      alt: "机が増えた研究室 / The lab with the new desks set up"
 
 - date: 2024-07-16
   ja: "富山大学大学院 理工学研究科の<strong>修士課程入学試験に合格</strong>しました。引き続き張潮先生のご指導の下で研究に取り組みます。"

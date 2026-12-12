@@ -1,6 +1,7 @@
 {%- comment -%}
   One news item (_includes/news.html, data: _data/news.yml).
-  photos: (optional) are folded under the text and open in the site's image viewer (Magnific Popup, class "image-popup").
+  photos: (optional) are folded under the text and open in the site's image viewer (Magnific Popup, set up in _includes/news.html,
+  one gallery per news item).
 {%- endcomment -%}
 {%- assign news_item = include.item -%}
 {%- if news_item.url contains "://" -%}
@@ -31,7 +32,7 @@
 <div class="about-news__gallery">
 {%- for photo in news_item.photos -%}
 {%- assign photo_url = photo.src | relative_url -%}
-<a class="image-popup" href="{{ photo_url }}" title="{{ photo.alt | escape }}"><img src="{{ photo_url }}" alt="{{ photo.alt | escape }}" width="1400" height="1050" loading="lazy"></a>
+<a class="about-news__photo" href="{{ photo_url }}" title="{{ photo.alt | escape }}"><img src="{{ photo_url }}" alt="{{ photo.alt | escape }}" width="1400" height="1050" loading="lazy"></a>
 {%- endfor -%}
 </div>
 </details>

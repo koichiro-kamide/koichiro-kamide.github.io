@@ -152,7 +152,7 @@ redirect_from:
   }
   .about-news__gallery {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
     gap: 0.5rem;
     max-width: 34rem;
     margin-top: 0.5rem;

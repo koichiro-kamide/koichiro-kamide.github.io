@@ -22,3 +22,31 @@
 </ul>
 </details>
 {%- endif %}
+{%- comment -%}
+  News photos: each item's photos form their own gallery in the site's image viewer (Magnific Popup from main.min.js,
+  which loads at the end of the page). Without it, a photo link just opens the image.
+{%- endcomment %}
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var $ = window.jQuery;
+    if (!$ || !$.fn.magnificPopup) {
+      return;
+    }
+    $(".about-news__gallery").each(function () {
+      $(this).magnificPopup({
+        delegate: "a",
+        type: "image",
+        gallery: { enabled: true, preload: [0, 1] },
+        image: { titleSrc: "title" },
+        mainClass: "mfp-zoom-in",
+        removalDelay: 300,
+        closeOnContentClick: true,
+        callbacks: {
+          beforeOpen: function () {
+            this.st.image.markup = this.st.image.markup.replace("mfp-figure", "mfp-figure mfp-with-anim");
+          }
+        }
+      });
+    });
+  });
+</script>

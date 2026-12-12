@@ -13,9 +13,9 @@
   image_position: "50% 75%"
   image_alt: "A robot arm reaching for folded towels next to a laundry basket in front of a washing machine"
   image_credit: 'Images adapted from <a href="https://rail-berkeley.github.io/bridgedata/" target="_blank" rel="noopener">BridgeData V2</a> (<a href="https://proceedings.mlr.press/v229/walke23a.html" target="_blank" rel="noopener">Walke et al., CoRL 2023</a>), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.'
-  ja: "視覚言語モデルを活用したロボットの知覚・行動学習と、ロボットタスクに有効な視覚特徴の獲得。"
-  zh: "利用视觉语言模型的机器人感知与行为学习，以及获取对机器人任务有效的视觉特征。"
-  en: "Robot perception and action learning with vision-language models, and learning visual features that work well for robotic tasks."
+  ja: "ロボットの知覚・行動学習に有効な視覚特徴の獲得と、視覚言語モデルを活用したロボットタスクへの応用。"
+  zh: "获取对机器人感知与行为学习有效的视觉特征，以及利用视觉语言模型面向机器人任务的应用。"
+  en: "Learning visual features that work well for robot perception and action learning, and applying vision-language models to robotic tasks."
   keywords: ["Vision-Language Models", "Grasp Detection", "Policy Learning"]
 
 - title: "Human Motion Understanding"
@@ -30,7 +30,7 @@
 - title: "Anomaly Detection"
   image: /images/publications/3dkeyad2026.webp
   image_alt: "Anomaly maps on high-resolution 3D point clouds of a shell and a starfish"
-  ja: "画像・3D点群・人物動作など多様なデータにおいて、正常から逸脱した未知の異常を検出・位置特定する技術。"
-  zh: "面向图像、三维点云和人体动作等多种数据，捕捉偏离正常的模式，检测并定位未知异常的技术。"
-  en: "Detecting and localizing unseen anomalies as deviations from normality across diverse data, including images, 3D point clouds and human motion."
+  ja: "画像・3次元点群・人物動作などの多様なデータから正常性を学習し、未知の異常を検出・位置特定する技術。"
+  zh: "从图像、三维点云和人体动作等多种数据中学习正常性，检测并定位未知异常的技术。"
+  en: "Learning normality from diverse data, including images, 3D point clouds and human motion, to detect and localize unseen anomalies."
   keywords: ["Industrial Inspection", "3D Point Clouds", "Human Action Anomaly Detection"]

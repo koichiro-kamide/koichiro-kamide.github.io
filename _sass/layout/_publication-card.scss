@@ -38,10 +38,12 @@ html[data-theme="dark"] {
     border-top: 1px solid var(--global-border-color);
   }
 
+  /* Figure and text side by side; the BibTeX box and the summary wrap to full-width rows below them */
   @include breakpoint($small) {
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: flex-start;
-    gap: 1.25em;
+    gap: 0.9em 1.25em;
   }
 
   /* Japanese cards (lang: ja): no slanted text, which looks broken in Japanese */
@@ -127,7 +129,13 @@ html[data-theme="dark"] {
 
   /* Text */
   .pub-card__body {
-    flex: 1 1 auto;
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .pub-card__bibtex,
+  .pub-card__summary {
+    flex: 1 0 100%;
     min-width: 0;
   }
 
@@ -164,7 +172,7 @@ html[data-theme="dark"] {
   }
 
   .pub-card__summary {
-    margin-top: 0.55em;
+    margin: 0;
   }
 
   .pub-card__me {
@@ -204,7 +212,7 @@ html[data-theme="dark"] {
 
   /* BibTeX box: a bar with the "Copy" button, then the BibTeX */
   .pub-card__bibtex {
-    margin: 0.6em 0 0;
+    margin: 0;
     border: 1px solid var(--global-border-color);
     border-radius: 4px;
     background-color: var(--global-code-background-color);

@@ -66,14 +66,15 @@
 {%- for link in card.links -%}<a class="pub-btn" href="{{ link.url | escape }}"{% if link.url contains "://" %} target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>{%- endfor -%}
 {%- if card.bibtex -%}<button type="button" class="pub-btn" data-bibtex-toggle aria-expanded="false" aria-controls="bibtex-{{ card.id }}">BibTeX</button>{%- endif -%}
 </div>
-{%- endif -%}
+{%- endif %}
+</div>
+{%- comment -%} BibTeX box and summary: full width under the figure and the text (one column) {%- endcomment -%}
 {%- if card.bibtex -%}
 <div class="pub-card__bibtex" id="bibtex-{{ card.id }}" hidden><div class="pub-card__bibtex-bar"><button type="button" class="pub-btn pub-card__copy" data-bibtex-copy="bibtex-text-{{ card.id }}" aria-live="polite">Copy</button></div><pre id="bibtex-text-{{ card.id }}">{{ card.bibtex | strip | escape }}</pre></div>
 {%- endif -%}
 {%- if card.summary -%}
 <p class="pub-card__summary">{{ card.summary }}</p>
-{%- endif -%}
-</div>
+{%- endif %}
 </article>
 {%- unless publication_card_script -%}
 {%- assign publication_card_script = true -%}

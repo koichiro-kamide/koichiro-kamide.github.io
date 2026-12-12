@@ -33,4 +33,4 @@
   ja: "画像・3D点群・人物動作など多様なデータにおいて、正常から逸脱した未知の異常を検出・位置特定する技術。"
   zh: "面向图像、三维点云和人体动作等多种数据，捕捉偏离正常的模式，检测并定位未知异常的技术。"
   en: "Detecting and localizing unseen anomalies as deviations from normality across diverse data, including images, 3D point clouds and human motion."
-  keywords: ["Few-shot Learning", "Contrastive Learning", "3D Anomaly Detection"]
+  keywords: ["Industrial Inspection", "3D Point Clouds", "Human Action Anomaly Detection"]

@@ -168,6 +168,19 @@ redirect_from:
     overflow: hidden;
     border-radius: 6px;
   }
+  /* The theme's orange a:focus ring stays on a photo (or award link) after its viewer closes, so ring keyboard focus only */
+  .about-news__gallery a:focus,
+  a.about-award-certificate:focus {
+    outline: none;
+  }
+  .about-news__gallery a:focus-visible {
+    outline: 2px solid var(--about-accent);
+    outline-offset: 2px;
+  }
+  a.about-award-certificate:focus-visible {
+    outline: 2px solid var(--about-accent);
+    outline-offset: 2px;
+  }
   .about-news__gallery img {
     display: block;
     width: 100%;

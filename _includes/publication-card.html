@@ -46,15 +46,17 @@
 </div>
 {%- endif %}
 <div class="pub-card__body">
-<div class="pub-card__badges">
-{%- if card.badge -%}<span class="pub-badge pub-badge--{{ card.type | default: 'other' }}">{{ card.badge }}</span>{%- endif -%}
-{%- for award in card.awards -%}<span class="pub-badge pub-badge--award">🏆 {{ award }}</span>{%- endfor -%}
-</div>
 <h3 class="pub-card__title">
 {%- if card_main_link -%}<a href="{{ card_main_link.url | escape }}"{% if card_main_link.url contains "://" %} target="_blank" rel="noopener"{% endif %}>{{ card.title }}</a>{%- else -%}{{ card.title }}{%- endif -%}
 </h3>
 <p class="pub-card__authors">{{ card_authors }}</p>
 <p class="pub-card__venue">{%- if card.venue_url -%}<a href="{{ card.venue_url | escape }}"{% if card.venue_url contains "://" %} target="_blank" rel="noopener"{% endif %}><em>{{ card.venue }}</em></a>{%- else -%}<em>{{ card.venue }}</em>{%- endif -%}{% if card.details %}, {{ card.details }}{% endif %}, {{ card.year }}{% if card.status %} ({{ card.status }}){% endif %}</p>
+{%- comment -%} Awards: under the venue line (no venue badge above the title, so the title comes first) {%- endcomment -%}
+{%- if card.awards and card.awards.size > 0 -%}
+<div class="pub-card__awards">
+{%- for award in card.awards -%}<span class="pub-badge pub-badge--award">🏆 {{ award }}</span>{%- endfor -%}
+</div>
+{%- endif -%}
 {%- if card.links.size > 0 or card.bibtex -%}
 <div class="pub-card__links">
 {%- for link in card.links -%}<a class="pub-btn" href="{{ link.url | escape }}"{% if link.url contains "://" %} target="_blank" rel="noopener"{% endif %}>{{ link.label }}</a>{%- endfor -%}

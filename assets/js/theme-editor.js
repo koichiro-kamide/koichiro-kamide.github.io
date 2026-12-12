@@ -62,10 +62,6 @@
       rows: [
         { name: "--pub-accent", label: "アクセント", note: "ボタン・ホバー時の色", against: "bg" },
         { name: "--pub-frame", label: "図の枠" },
-        { name: "--pub-badge-journal", label: "バッジ：論文誌", against: "#ffffff", againstName: "バッジの白い文字" },
-        { name: "--pub-badge-international", label: "バッジ：国際会議", against: "#ffffff", againstName: "バッジの白い文字" },
-        { name: "--pub-badge-domestic", label: "バッジ：国内会議", against: "#ffffff", againstName: "バッジの白い文字" },
-        { name: "--pub-badge-preprint", label: "バッジ：プレプリント", against: "#3d4449", againstName: "バッジの文字" },
         { name: "--pub-badge-award", label: "バッジ：受賞", against: "#5c4300", againstName: "バッジの文字" }
       ]
     },

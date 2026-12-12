@@ -7,14 +7,10 @@
 $pub-image-width: 220px;
 
 /* Card colors: accent for buttons and highlights, frame for figures (readable on both themes),
-   and badge backgrounds (the same on both themes) */
+   and the award badge background (the same on both themes) */
 :root {
   --pub-accent: #2563a6;
   --pub-frame: #d5d9dc;
-  --pub-badge-journal: #1f3a68;
-  --pub-badge-international: #2563a6;
-  --pub-badge-domestic: #5f6b76;
-  --pub-badge-preprint: #e6e9ec;
   --pub-badge-award: #fbe7a1;
 }
 
@@ -126,11 +122,12 @@ html[data-theme="dark"] {
     min-width: 0;
   }
 
-  .pub-card__badges {
+  /* Award badges, under the venue line */
+  .pub-card__awards {
     display: flex;
     flex-wrap: wrap;
     gap: 0.35em;
-    margin-bottom: 0.45em;
+    margin-top: 0.45em;
   }
 
   .pub-card__title {
@@ -238,7 +235,7 @@ html[data-theme="dark"] {
   }
 }
 
-/* Badges (venue type / award) */
+/* Award badges (awards in _data/publications.yml) */
 .pub-badge {
   display: inline-block;
   padding: 0.15em 0.65em;
@@ -251,25 +248,6 @@ html[data-theme="dark"] {
   line-height: 1.5;
   letter-spacing: 0.02em;
   white-space: nowrap;
-
-  &--journal {
-    background-color: var(--pub-badge-journal);
-  }
-
-  &--international {
-    background-color: var(--pub-badge-international);
-  }
-
-  &--domestic,
-  &--meeting {
-    background-color: var(--pub-badge-domestic);
-  }
-
-  &--preprint {
-    border-color: #c9ced3;
-    background-color: var(--pub-badge-preprint);
-    color: #3d4449;
-  }
 
   &--award {
     border-color: #e0b43a;

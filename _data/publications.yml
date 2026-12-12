@@ -2,9 +2,8 @@
 #
 # id       : 英数字の識別子（ページ内で重複しないように）
 # selected : true にするとトップページの「代表論文」に表示（試作ページは種類ごとに全件表示）
-# type     : journal / international / domestic（国内会議）/ meeting（研究会）/ preprint（バッジの色が決まる）
+# type     : journal / international / domestic（国内会議）/ meeting（研究会）/ preprint（論文ページのどのセクションに載るかが決まる）
 # lang     : 日本語の論文は ja（斜体にしない、日本語向けの表示）。省略時は en（トップページを日本語表示にしても英語の論文として表示）
-# badge    : バッジに表示する略称（例: "KBS 2026"）
 # venue    : 掲載誌・会議名。venue_url を書くと名前がリンクになる（新しいタブで開く）
 # details  : 巻・号・ページなど（省略可）
 # status   : 書くと年のあとに括弧書きで表示（例: accepted → 2026 (accepted)）
@@ -17,14 +16,13 @@
 # image_position: 切り抜くときにどこを見せるか（left / right / top / bottom、"30% 50%" など）。
 #            省略時は中央。拡大表示ではいつも図全体を表示
 # image_alt: 図の説明（読み上げ用）
-# awards   : 受賞があれば列挙（金色のバッジになる）
+# awards   : 受賞があれば列挙（会議名の行の下に金色のバッジで表示）
 # links    : 先頭のリンクが論文タイトルのリンク先になる。他のサイトへのリンクは新しいタブで開く
 # bibtex   : 書くと BibTeX ボタンが表示される
 
 - id: dmp3dad2026
   selected: false
   type: journal
-  badge: "IEICE Trans. 2026"
   title: "DMP-3DAD: Cross-Category 3D Anomaly Detection via Realistic Depth Map Projection with Few Normal Samples"
   authors: "Zi Wang, Katsuya Hotta, Koichiro Kamide, Yawen Zou, Jianjian Qin, Chao Zhang, Jun Yu"
   venue: "IEICE Transactions on Information and Systems"
@@ -54,7 +52,6 @@
 - id: 3dkeyad2026
   selected: false
   type: journal
-  badge: "IEICE Trans. 2026"
   title: "3DKeyAD: High-Resolution 3D Point Cloud Anomaly Detection via Keypoint-Guided Point Clustering"
   authors: "Zi Wang, Katsuya Hotta, Koichiro Kamide, Yawen Zou, Chao Zhang, Jun Yu"
   venue: "IEICE Transactions on Information and Systems"
@@ -85,7 +82,6 @@
 - id: kbs2026
   selected: true
   type: journal
-  badge: "KBS 2026"
   title: "Few-shot human action anomaly detection via a unified contrastive learning framework"
   authors: "Koichiro Kamide, Shunsuke Sakai, Shun Maeda, Chunzhi Gu, Chao Zhang"
   venue: "Knowledge-Based Systems"
@@ -114,7 +110,6 @@
 - id: gcce2026
   selected: false
   type: international
-  badge: "GCCE 2026"
   title: "Improving Non-Pedestrian Human Detection in UAV Images via Synthetic Composition"
   authors: "Akari Inaba, Koji Shimizu, Junya Yamauchi, Yijin Wei, Koichiro Kamide, Chao Zhang"
   venue: "IEEE 15th Global Conference on Consumer Electronics (GCCE)"
@@ -130,7 +125,6 @@
 - id: aciiw2026
   selected: false
   type: international
-  badge: "ACIIW 2026"
   title: "Learning Emotion from Motion: Kinetic Multi-Stream Skeleton Modeling with Metadata-Conditioned Weak Label Distributions"
   authors: "Sosuke Suzuki, Yijin Wei, Koichiro Kamide, Ran Dong, Haoran Xie, Chao Zhang"
   venue: "14th International Conference on Affective Computing and Intelligent Interaction Workshops and Demos (ACIIW)"
@@ -147,7 +141,6 @@
 - id: vt3dad2026
   selected: false
   type: international
-  badge: "ICMV 2026"
   title: "VT-3DAD: Cross-Category 3D Anomaly Detection via Visual-Text Normal Space Alignment"
   authors: "Zi Wang, Katsuya Hotta, Yawen Zou, Koichiro Kamide, Yijin Wei, Chao Zhang, Jun Yu"
   venue: "International Conference on Machine Vision (ICMV)"
@@ -165,7 +158,6 @@
 - id: fgsynth2026
   selected: false
   type: international
-  badge: "NicoInt 2026"
   title: "Image Anomaly Detection with Foreground-Aware Anomaly Synthesis"
   authors: "Shohei Fuwa, Koichiro Kamide, Chunzhi Gu, Chao Zhang"
   venue: "NICOGRAPH International (NicoInt)"
@@ -183,7 +175,6 @@
 - id: condensation2026
   selected: false
   type: international
-  badge: "NicoInt 2026"
   title: "Human Action Recognition via Dataset Condensation"
   authors: "Yijin Wei, Yawen Zou, Koichiro Kamide, Chunzhi Gu, Hangli Ge, Chao Zhang"
   venue: "NICOGRAPH International (NicoInt)"
@@ -201,7 +192,6 @@
 - id: multiscale2026
   selected: false
   type: international
-  badge: "NicoInt 2026"
   title: "Topology-Aware Multi-Scale Learning for Skeleton-Based Human Action Anomaly Detection"
   authors: "Shun Maeda, Yijin Wei, Koichiro Kamide, Shogo Tokai, Chunzhi Gu, Chao Zhang"
   venue: "NICOGRAPH International (NicoInt)"
@@ -219,7 +209,6 @@
 - id: sttransformer2026
   selected: false
   type: international
-  badge: "NicoInt 2026"
   title: "Human Action Anomaly Detection via Spatial-Temporal Transformer Network"
   authors: "Kousuke Yamamoto, Koichiro Kamide, Yijin Wei, Chunzhi Gu, Chao Zhang"
   venue: "NICOGRAPH International (NicoInt)"
@@ -236,7 +225,6 @@
 - id: qcav2025
   selected: false
   type: international
-  badge: "QCAV 2025"
   title: "Dynamically Adaptive Negative Pairs for Contrastive Multi-View Clustering"
   authors: "Yu Ding, Koichiro Kamide, Jun Yu, Chao Zhang"
   venue: "Quality Control by Artificial Vision (QCAV)"
@@ -253,7 +241,6 @@
   selected: false
   type: domestic
   lang: ja
-  badge: "SI 2026"
   title: "異種骨格形式への転用を可能とする骨格ベース動作認識"
   authors: "大竹 陸友, 上出 耕一郎, 韋 一金, 堀田 克哉, 顧 淳祉, 張 潮"
   venue: "第27回計測自動制御学会システムインテグレーション部門講演会（SI2026）"
@@ -267,7 +254,6 @@
   selected: false
   type: domestic
   lang: ja
-  badge: "JIASC 2026"
   title: "Alpha-CLIP を用いた言語指示に基づく把持検出に関する検討"
   authors: "上出耕一郎, 鄒亜文, 韋一金, 張潮"
   venue: "電気学会産業応用部門大会"
@@ -281,7 +267,6 @@
   selected: false
   type: domestic
   lang: ja
-  badge: "IEEJ EIS 2025"
   title: "相互作用を意識した複数人物の動作異常検知"
   authors: "前田駿, 顧淳祉, 上出耕一郎, 東海彰吾, 張潮"
   venue: "電気学会 電子・情報・システム部門大会"
@@ -295,7 +280,6 @@
   selected: false
   type: domestic
   lang: ja
-  badge: "IEEJ EIS 2025"
   title: "データ拡張を用いた人物動作異常検知"
   authors: "上出耕一郎, 前田駿, 坂井俊介, 顧淳祉, 張潮"
   venue: "電気学会 電子・情報・システム部門大会"
@@ -309,7 +293,6 @@
   selected: false
   type: domestic
   lang: ja
-  badge: "DIA 2025"
   title: "One-Model-All-Category Human Action Anomaly Detection"
   authors: "Koichiro Kamide, Chunzhi Gu, Shun Maeda, Jun Yu, Chao Zhang"
   venue: "動的画像処理実利用化ワークショップ（DIA）"
@@ -323,7 +306,6 @@
   selected: false
   type: meeting
   lang: ja
-  badge: "ITE ME 2025"
   title: "Few-shot三次元人物動作異常検知"
   authors: "上出耕一郎, 顧淳祉, 前田駿, 余俊, 張潮"
   venue: "映像情報メディア学会 メディア工学研究会（ME）"
@@ -335,7 +317,6 @@
 - id: h2iad2025
   selected: false
   type: preprint
-  badge: "Preprint"
   title: "3D Human-Human Interaction Anomaly Detection"
   authors: "Shun Maeda, Chunzhi Gu, Koichiro Kamide, Katsuya Hotta, Shangce Gao, Chao Zhang"
   venue: "arXiv preprint"

@@ -35,20 +35,14 @@
 {%- endfor -%}
 {%- endcapture -%}
 {%- assign card_main_link = card.links | first -%}
-{%- comment -%} Domestic conferences and technical meetings have no figure column (unless an image is given) {%- endcomment -%}
-{%- assign card_media = true -%}
-{%- unless card.image -%}{%- if card.type == "domestic" or card.type == "meeting" -%}{%- assign card_media = false -%}{%- endif -%}{%- endunless -%}
-<article class="pub-card{% unless card_media %} pub-card--text{% endunless %}" id="pub-{{ card.id }}"{% if card_first_author %} data-pub-first{% endif %}{% if card.lang %} lang="{{ card.lang }}"{% endif %}>
-{%- if card_media %}
+{%- comment -%} Papers without an image have no figure column (text only) {%- endcomment -%}
+<article class="pub-card{% unless card.image %} pub-card--text{% endunless %}" id="pub-{{ card.id }}"{% if card_first_author %} data-pub-first{% endif %}{% if card.lang %} lang="{{ card.lang }}"{% endif %}>
+{%- if card.image %}
 <div class="pub-card__media">
-{%- if card.image -%}
 {%- assign card_image_url = card.image | relative_url -%}
 <a class="pub-card__image-link" href="{{ card_image_url }}" title="{{ card.title | escape }}">
 <img{% if card.image_fit == "contain" %} class="pub-card__img--contain"{% elsif card.image_position %} style="object-position: {{ card.image_position | escape }}"{% endif %} src="{{ card_image_url }}" alt="{{ card.image_alt | default: card.title | escape }}" width="480" height="270" loading="lazy">
 </a>
-{%- else -%}
-<div class="pub-card__placeholder" aria-hidden="true">Teaser image<br>(16:9)</div>
-{%- endif -%}
 </div>
 {%- endif %}
 <div class="pub-card__body">

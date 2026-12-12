@@ -3,7 +3,6 @@
 # id       : 英数字の識別子（ページ内で重複しないように）
 # selected : true にするとトップページ用の Selected Publications 候補（試作ページは種類ごとに全件表示）
 # type     : journal / international / domestic（国内会議）/ meeting（研究会）/ preprint（バッジの色が決まる）
-#            domestic と meeting は図の欄なし（image を書いたときだけ図を表示）
 # lang     : 日本語の論文は ja（斜体にしない、日本語向けの表示）
 # badge    : バッジに表示する略称（例: "KBS 2026"）
 # venue    : 掲載誌・会議名。venue_url を書くと名前がリンクになる（新しいタブで開く）
@@ -12,7 +11,7 @@
 # authors  : 著者を「, 」区切りで書く。自分の名前は太字になり、
 #            _data/coauthors.yml に載っている共著者は名前がリンクになる
 # image    : 図のパス（例: /images/publications/kbs2026.webp）。クリックで拡大表示
-#            空欄のあいだは点線の枠を表示
+#            書かない論文は図の欄なし（文字だけのカード。国内会議・研究会・QCAV など）
 # image_fit: 省略時は 16:9 の枠いっぱいに表示（はみ出た部分は中央を基準に切り抜き）。
 #            contain にすると切り抜かずに図全体を表示（枠との差は白い余白になる）
 # image_position: 切り抜くときにどこを見せるか（left / right / top / bottom、"30% 50%" など）。

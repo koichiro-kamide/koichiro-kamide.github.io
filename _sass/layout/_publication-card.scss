@@ -61,8 +61,7 @@ html[data-theme="dark"] {
       width: $pub-image-width;
     }
 
-    img,
-    .pub-card__placeholder {
+    img {
       display: block;
       box-sizing: border-box;
       width: 100%;
@@ -112,18 +111,6 @@ html[data-theme="dark"] {
           transition: none;
         }
       }
-    }
-
-    .pub-card__placeholder {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-style: dashed;
-      border-color: var(--global-dark-border-color);
-      color: var(--global-text-color-light);
-      font-size: $type-size-6;
-      line-height: 1.4;
-      text-align: center;
     }
   }
 

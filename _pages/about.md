@@ -167,27 +167,32 @@ redirect_from:
 
 <div class="about-language-content" markdown="1">
 <div data-language-block="ja" lang="ja" markdown="1">
-富山大学大学院 理工学研究科 修士2年の上出耕一郎です。<br>
-[張研究室](https://www.labzhang.com/)で、人物動作や3次元点群を対象とした異常検知の研究に取り組んでいます。特に、少ない正常データから異常を見つける Few-shot 異常検知に関心があります。筆頭著者論文が Knowledge-Based Systems（IF 7.6）に採択されています。
+富山大学大学院理工学研究科の修士2年、上出耕一郎です。[張研究室](https://www.labzhang.com/)に所属し、コンピュータビジョンおよび機械学習に関する研究に取り組んでいます。
 
-## 研究分野
-深層学習、コンピュータビジョン、異常検知、人物動作など
+特に、ロボットや人間の動作理解に有効な視覚特徴・時空間特徴をどのように獲得するかに関心があります。現在は、視覚言語モデルを活用したロボットの知覚・行動学習を中心に研究を進めています。
 </div>
 
 <div data-language-block="zh" lang="zh-CN" markdown="1">
-我是富山大学研究生院理工学研究科硕士二年级学生上出耕一郎。<br>
-目前在[张研究室](https://www.labzhang.com/)从事以人体动作和三维点云为对象的异常检测研究，尤其关注仅用少量正常数据发现异常的小样本（Few-shot）异常检测。第一作者论文已被 Knowledge-Based Systems（IF 7.6）录用。
+我是富山大学研究生院理工学研究科硕士二年级学生上出耕一郎，就读于[张研究室](https://www.labzhang.com/)，从事计算机视觉与机器学习相关研究。
 
-## 研究方向
-深度学习、计算机视觉、异常检测、人体动作等
+我尤其关注如何获取有助于理解机器人与人类动作的视觉特征和时空特征。目前主要研究利用视觉语言模型的机器人感知与行为学习。
 </div>
 
 <div data-language-block="en" lang="en" markdown="1">
-I am Koichiro Kamide, a second-year master's student at the Graduate School of Science and Engineering, University of Toyama.<br>
-In the [Zhang Laboratory](https://www.labzhang.com/), I work on anomaly detection for human motion and 3D point clouds, with a focus on few-shot anomaly detection, which finds anomalies from only a few normal samples. My first-author paper has been accepted to Knowledge-Based Systems (IF 7.6).
+I am Koichiro Kamide, a second-year master's student at the Graduate School of Science and Engineering, University of Toyama. As a member of the [Zhang Laboratory](https://www.labzhang.com/), I work on computer vision and machine learning.
 
-## Research Interests
-Deep learning, computer vision, anomaly detection, human motion, and related topics
+I am particularly interested in how to learn visual and spatio-temporal features that are effective for understanding robot and human behavior. My current research focuses on robot perception and action learning with vision-language models.
+</div>
+
+<h2>
+  <span data-language-text="ja">研究分野</span>
+  <span data-language-text="zh" lang="zh-CN">研究方向</span>
+  <span data-language-text="en" lang="en">Research Interests</span>
+</h2>
+
+{% comment %} Research interest cards: _data/research.yml, rendered by _includes/research-interests.html {% endcomment %}
+<div class="research-wrap" markdown="0">
+{% include research-interests.html %}
 </div>
 
 <h2>

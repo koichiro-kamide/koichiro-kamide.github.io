@@ -1,0 +1,31 @@
+# トップページの「研究分野」のカード（_includes/research-interests.html）。上から順に表示します。
+#
+# title    : 研究テーマ名（英語。3言語で共通）
+# image    : 図のパス（16:9 の枠に切り抜いて表示）。書かないと色付きの枠だけを表示
+# image_position : 切り抜くときにどこを見せるか（left / right / top / bottom、"30% 50%" など）
+# image_alt: 図の説明（読み上げ用）
+# ja / zh / en : 各言語の説明文
+# keywords : キーワード（英語。3言語で共通）
+
+- title: "Robotic Vision & Learning"
+  ja: "視覚言語モデルを活用したロボットの知覚・行動学習と、ロボットタスクに有効な視覚特徴の獲得。"
+  zh: "利用视觉语言模型的机器人感知与行为学习，以及获取对机器人任务有效的视觉特征。"
+  en: "Robot perception and action learning with vision-language models, and learning visual features that work well for robotic tasks."
+  keywords: ["Vision-Language Models", "Grasp Detection", "Policy Learning", "World Models"]
+
+- title: "Human Motion Understanding"
+  image: /images/publications/h2iad2025.webp
+  image_position: left
+  image_alt: "Two people's 3D motions (a high-five, chatting, sitting on the other's leg) fed to a network that judges whether the interaction is normal"
+  ja: "人間の動作や感情、人物間の相互作用を理解するための時空間特徴学習。"
+  zh: "面向理解人类动作、情感及人与人之间交互的时空特征学习。"
+  en: "Spatio-temporal feature learning for understanding human actions, emotions and interactions between people."
+  keywords: ["Skeleton-based Learning", "Action Recognition", "Emotion Recognition"]
+
+- title: "Anomaly Detection"
+  image: /images/publications/3dkeyad2026.webp
+  image_alt: "Anomaly maps on high-resolution 3D point clouds of a shell and a starfish"
+  ja: "限られた正常サンプルから正常性を学習し、未知の異常を検出するための汎化性の高い特徴表現。"
+  zh: "从有限的正常样本中学习正常性、检测未知异常的高泛化性特征表示。"
+  en: "Generalizable feature representations that learn normality from a few normal samples and detect unseen anomalies."
+  keywords: ["Few-shot Learning", "Contrastive Learning", "3D Anomaly Detection"]

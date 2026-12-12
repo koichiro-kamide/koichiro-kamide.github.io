@@ -1,0 +1,27 @@
+{%- comment -%}
+  Research interest cards on the top page (_pages/about.md): figure, title, description (ja / zh / en spans, shown by the
+  page's language switch) and keywords.
+  Data: _data/research.yml. Styles: _sass/layout/_research.scss.
+{%- endcomment -%}
+<div class="research-grid">
+{%- for topic in site.data.research %}
+<article class="research-card">
+{%- if topic.image -%}
+<img class="research-card__img" src="{{ topic.image | relative_url }}" alt="{{ topic.image_alt | default: topic.title | escape }}"{% if topic.image_position %} style="object-position: {{ topic.image_position | escape }}"{% endif %} width="480" height="270" loading="lazy">
+{%- else -%}
+<div class="research-card__img research-card__img--none" aria-hidden="true"></div>
+{%- endif %}
+<div class="research-card__body">
+<h3 class="research-card__title">{{ topic.title | escape }}</h3>
+<p class="research-card__text">
+<span data-language-text="ja">{{ topic.ja }}</span>
+<span data-language-text="zh" lang="zh-CN">{{ topic.zh }}</span>
+<span data-language-text="en" lang="en">{{ topic.en }}</span>
+</p>
+<ul class="research-card__tags" aria-label="Keywords">
+{%- for keyword in topic.keywords -%}<li>{{ keyword | escape }}</li>{%- endfor -%}
+</ul>
+</div>
+</article>
+{%- endfor %}
+</div>

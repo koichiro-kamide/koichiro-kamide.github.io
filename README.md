@@ -10,6 +10,7 @@
 |---|---|
 | `_pages/about.md` | トップページ（自己紹介・ニュース・代表論文・受賞・研究助成・学歴・資格、日本語／中文／English 切替） |
 | `_data/news.yml` | トップページのニュース（表示は `_includes/news.html`） |
+| `_data/research.yml` | トップページの研究分野のカード（表示は `_includes/research-interests.html`、スタイルは `_sass/layout/_research.scss`） |
 | `_archive/publication-list.md` | 以前トップページにあった研究業績リストの保存版（サイトには公開されない） |
 | `_pages/publications.html` | 論文ページ（`/publications/`、全論文のカードと絞り込み。旧 `/preview/publications/` からは自動で転送） |
 | `_data/publications.yml` | 論文カードに表示する業績データ |

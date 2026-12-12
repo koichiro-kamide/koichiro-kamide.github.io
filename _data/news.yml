@@ -40,6 +40,11 @@
   zh: "我入选了富山大学<strong>优秀学生学费减免</strong>（2026学年度后期，全额减免）。"
   en: "I was selected for the <strong>Tuition Exemption for Outstanding Students</strong> (full exemption, second semester of 2026) at the University of Toyama."
 
+- date: 2026-09-28
+  ja: "張研究室に、さらに<strong>1名の留学生</strong>が研究生として加わりました。"
+  zh: "张研究室又新加入了<strong>1名外国留学生</strong>。"
+  en: "<strong>Another international research student</strong> joined the Zhang Lab."
+
 - date: 2026-09-01
   url: /publications/#pub-jiasc2026
   ja: "Alpha-CLIP を用いた<strong>言語指示に基づくロボットの把持検出</strong>に関する筆頭著者論文を、JIASC 2026 で発表しました。"
@@ -51,6 +56,11 @@
   ja: "合成画像を活用して<strong>ドローン画像中の非歩行者の検出精度</strong>を高める共著論文が、IEEE GCCE 2026 に採択されました。"
   zh: "利用合成图像提升<strong>无人机图像中非行人的检测精度</strong>的合著论文，被 IEEE GCCE 2026 录用。"
   en: "Our paper on improving <strong>non-pedestrian human detection in UAV images</strong> with synthetic image composition was accepted to IEEE GCCE 2026."
+
+- date: 2026-07-30
+  ja: "張研究室に、新たに<strong>1名の留学生</strong>が研究生として加わりました。"
+  zh: "张研究室新加入了<strong>1名外国留学生</strong>。"
+  en: "<strong>A new international research student</strong> joined the Zhang Lab."
 
 - date: 2026-07-11
   url: /publications/#pub-aciiw2026
@@ -83,6 +93,11 @@
   zh: "在检测对象上生成伪缺陷进行学习的<strong>图像异常检测</strong>合著论文，被 NICOGRAPH International 2026 海报展示录用。"
   en: "Our poster paper on <strong>image anomaly detection</strong> that learns from synthetic defects placed on the inspected objects was accepted to NICOGRAPH International 2026."
 
+- date: 2026-04-10
+  ja: "張研究室に、新たに<strong>学部4年生5名</strong>が加わりました。"
+  zh: "张研究室新加入了<strong>5名本科四年级学生</strong>。"
+  en: "<strong>Five fourth-year undergraduates</strong> joined the Zhang Lab."
+
 - date: 2026-03-19
   url: /publications/#pub-condensation2026
   ja: "<strong>骨格ベースの動作認識・動作異常検知</strong>に関する共著論文3本が、NICOGRAPH International 2026 に採択されました。"
@@ -107,6 +122,11 @@
   zh: "仅凭少量正常动作灵活定义正常性、无需按类别重新训练的<strong>小样本人体动作异常检测</strong>第一作者论文，被 <strong>Knowledge-Based Systems</strong>（IF 7.6）录用。"
   en: "My first-author paper on <strong>unified few-shot human action anomaly detection</strong>, which adapts to new normal actions without retraining, was accepted to <strong>Knowledge-Based Systems</strong> (IF 7.6)."
 
+- date: 2025-10-14
+  ja: "張研究室に、新たに<strong>5名の留学生</strong>が研究生として加わりました。研究室の留学生がさらに増え、ますます国際的な環境になりました。"
+  zh: "张研究室又新加入了<strong>5名外国留学生</strong>，研究室变得更加国际化。"
+  en: "<strong>Five more international research students</strong> joined the Zhang Lab, making it an even more international place."
+
 - date: 2025-08-28
   url: /publications/#pub-eiss2025-kamide
   ja: "<strong>データ拡張を用いた人物動作異常検知</strong>に関する筆頭著者論文を、IEEJ EIS 2025 で発表しました。同大会では、複数人物の相互作用を考慮した動作異常検知に関する共著論文も発表されました。"
@@ -125,6 +145,11 @@
   ja: "複数種類の特徴を統合してデータを分類する<strong>マルチビュークラスタリング</strong>の共著論文が、QCAV 2025 で <strong>Best Paper Award</strong> を受賞しました。"
   zh: "融合多种特征对数据进行分类的<strong>多视图聚类</strong>合著论文，在 QCAV 2025 获得 <strong>Best Paper Award</strong>。"
   en: "Our paper on <strong>multi-view clustering</strong>, which groups data by combining multiple types of features, received the <strong>Best Paper Award</strong> at QCAV 2025."
+
+- date: 2025-04-10
+  ja: "張研究室に、新たに<strong>学部4年生5名</strong>と、研究生として<strong>留学生2名</strong>が加わりました。"
+  zh: "张研究室新加入了<strong>5名本科四年级学生</strong>和<strong>2名外国留学生</strong>。"
+  en: "<strong>Five fourth-year undergraduates</strong> and <strong>two international research students</strong> joined the Zhang Lab."
 
 - date: 2025-04-01
   ja: "富山大学大学院 理工学研究科の<strong>修士課程に進学</strong>しました。引き続き張研究室で、コンピュータビジョンと機械学習の研究に取り組みます。"

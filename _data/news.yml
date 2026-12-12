@@ -104,6 +104,15 @@
   zh: "关于<strong>骨架动作识别与动作异常检测</strong>的3篇合著论文，被 NICOGRAPH International 2026 录用。"
   en: "Three of our papers on <strong>skeleton-based action recognition and action anomaly detection</strong> were accepted to NICOGRAPH International 2026."
 
+- date: 2026-02-26
+  ja: "インドの学生の皆さんが、<strong>張研究室の見学</strong>に来てくれました。"
+  zh: "来自印度的学生们来<strong>参观了张研究室</strong>。"
+  en: "Students from India <strong>visited the Zhang Lab</strong>."
+  photos:
+    - src: /images/news/2026-02-lab-visit-1.jpg
+      position: center bottom
+      alt: "研究室を見学するインドの学生の皆さん。中央の白い服が自分です（見学の方の顔はぼかしています） / Students from India visiting the lab; I am in the middle in white (visitors' faces blurred)"
+
 - date: 2026-02-12
   url: /publications/#pub-3dkeyad2026
   ja: "高解像度の3次元点群から微細な形状の欠陥を見つける<strong>3次元異常検知</strong>の共著論文（3DKeyAD）が、<strong>IEICE Transactions on Information and Systems</strong> に採択されました。"

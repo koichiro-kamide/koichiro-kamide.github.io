@@ -16,7 +16,7 @@
   ja: "視覚言語モデルを活用したロボットの知覚・行動学習と、ロボットタスクに有効な視覚特徴の獲得。"
   zh: "利用视觉语言模型的机器人感知与行为学习，以及获取对机器人任务有效的视觉特征。"
   en: "Robot perception and action learning with vision-language models, and learning visual features that work well for robotic tasks."
-  keywords: ["Vision-Language Models", "Grasp Detection", "Policy Learning", "World Models"]
+  keywords: ["Vision-Language Models", "Grasp Detection", "Policy Learning"]
 
 - title: "Human Motion Understanding"
   image: /images/publications/h2iad2025.webp

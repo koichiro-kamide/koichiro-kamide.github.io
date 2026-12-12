@@ -6,8 +6,10 @@
   Links to other sites (title, buttons, co-authors) open in a new tab.
   Figures open in the zoomable view of assets/js/pub-lightbox.js (not the site's Magnific Popup gallery).
   BibTeX show / copy and the type filter: assets/js/publications.js.
+  data-pub-first marks papers whose first author is one of site.publication_my_names ("First Author" filter).
 {%- endcomment -%}
 {%- assign card = include.pub -%}
+{%- assign card_first_author = false -%}
 {%- capture card_authors -%}
 {%- assign author_count = 0 -%}
 {%- assign author_items = card.authors | replace: "、", "," | split: "," -%}
@@ -21,6 +23,7 @@
 {%- unless author_url -%}{%- assign author_url = site.data.coauthors[author_compact] -%}{%- endunless -%}
 {%- if author_count > 0 -%}, {% endif -%}
 {%- if site.publication_my_names contains author_name or site.publication_my_names contains author_compact -%}
+{%- if author_count == 0 -%}{%- assign card_first_author = true -%}{%- endif -%}
 <strong class="pub-card__me">{{ author_name | escape }}</strong>
 {%- elsif author_url -%}
 <a href="{{ author_url | escape }}"{% if author_url contains "://" %} target="_blank" rel="noopener"{% endif %}>{{ author_name | escape }}</a>
@@ -35,7 +38,7 @@
 {%- comment -%} Domestic conferences and technical meetings have no figure column (unless an image is given) {%- endcomment -%}
 {%- assign card_media = true -%}
 {%- unless card.image -%}{%- if card.type == "domestic" or card.type == "meeting" -%}{%- assign card_media = false -%}{%- endif -%}{%- endunless -%}
-<article class="pub-card{% unless card_media %} pub-card--text{% endunless %}" id="pub-{{ card.id }}"{% if card.lang %} lang="{{ card.lang }}"{% endif %}>
+<article class="pub-card{% unless card_media %} pub-card--text{% endunless %}" id="pub-{{ card.id }}"{% if card_first_author %} data-pub-first{% endif %}{% if card.lang %} lang="{{ card.lang }}"{% endif %}>
 {%- if card_media %}
 <div class="pub-card__media">
 {%- if card.image -%}

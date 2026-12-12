@@ -32,10 +32,10 @@ html[data-theme="dark"] {
   flex-direction: column;
   gap: 0.9em;
   padding: 1.25em 0;
-  border-bottom: 1px solid var(--global-border-color);
 
-  &:last-of-type {
-    border-bottom: 0;
+  /* Line between cards: on every shown card after the first shown one, so it stays right when the filter hides cards */
+  &:not([hidden]) ~ &:not([hidden]) {
+    border-top: 1px solid var(--global-border-color);
   }
 
   @include breakpoint($small) {
@@ -400,8 +400,9 @@ html.pub-lightbox-open {
 }
 
 
-/* Sections hidden by the type filter (the theme shows <section> even with the hidden attribute) */
-.pub-section[hidden] {
+/* Sections and cards hidden by the filter (display rules would otherwise show them even with the hidden attribute) */
+.pub-section[hidden],
+.pub-card[hidden] {
   display: none;
 }
 

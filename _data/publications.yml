@@ -95,7 +95,7 @@
   year: 2026
   image: /images/publications/kbs2026.webp
   image_alt: "Overview of the framework: action encoder, contrastive learning, generative data augmentation, and few-shot human action anomaly detection"
-  summary: "Detecting anomalous human actions with only a few normal training samples through a unified contrastive learning framework."
+  summary: "Learning a shared action representation through diffusion-augmented contrastive learning, enabling a single model to detect anomalies by flexibly defining normality from a few reference motions without category-specific retraining."
   awards: []
   links:
     - label: Paper
@@ -193,7 +193,7 @@
   image: /images/publications/condensation2026.webp
   image_fit: contain
   image_alt: "Overview: skeleton features of the training set are clustered into prototypes per class, and CTR-GCN is trained from scratch on them"
-  summary: "Accelerating skeleton-based action recognition training through class-wise selection of representative motion sequences, substantially reducing training time while preserving temporal dynamics and achieving competitive performance under limited data budgets."
+  summary: "Condensing skeleton-based action datasets through class-wise selection of representative motion sequences, preserving temporal structure while reducing model training time by over 89% and retaining competitive recognition performance."
   awards: ["Short Paper Award"]
   links:
     - label: Paper
@@ -336,7 +336,7 @@
 - id: h2iad2025
   selected: false
   type: preprint
-  badge: "Under Review"
+  badge: "Preprint"
   title: "3D Human-Human Interaction Anomaly Detection"
   authors: "Shun Maeda, Chunzhi Gu, Koichiro Kamide, Katsuya Hotta, Shangce Gao, Chao Zhang"
   venue: "arXiv preprint"

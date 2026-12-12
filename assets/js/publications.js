@@ -3,7 +3,8 @@
    - "BibTeX" button: shows / hides the BibTeX of a card
    - "Copy" button: copies the BibTeX to the clipboard
    - Filter buttons (data-pub-filter, e.g. on _pages/preview-publications.html):
-     show all sections or only one type (data-pub-type)
+     show all sections, only one type (data-pub-type), or "first": only the
+     cards marked data-pub-first (first-author papers), in every section
    Styles: _sass/layout/_publication-card.scss
    ========================================================================== */
 (function () {
@@ -78,16 +79,25 @@
     }
   }
 
-  /* ---- Filter by type ---- */
+  /* ---- Filter by type or first authorship ---- */
 
   function applyFilter(button) {
     var bar = button.closest(".pub-filter");
     var type = button.getAttribute("data-pub-filter");
+    var firstOnly = type === "first";
     bar.querySelectorAll("[data-pub-filter]").forEach(function (other) {
       other.setAttribute("aria-pressed", other === button ? "true" : "false");
     });
     document.querySelectorAll("[data-pub-type]").forEach(function (section) {
-      section.hidden = type !== "all" && section.getAttribute("data-pub-type") !== type;
+      var shown = 0;
+      section.querySelectorAll(".pub-card").forEach(function (card) {
+        card.hidden = firstOnly && !card.hasAttribute("data-pub-first");
+        if (!card.hidden) {
+          shown += 1;
+        }
+      });
+      var otherType = type !== "all" && !firstOnly && section.getAttribute("data-pub-type") !== type;
+      section.hidden = shown === 0 || otherType;
     });
   }
 

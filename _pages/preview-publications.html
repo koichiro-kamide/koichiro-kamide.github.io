@@ -9,16 +9,26 @@ noindex: true
 <p class="notice--info">論文カードの試作ページです。トップページからはリンクしていません。図をクリックすると拡大表示されます（ホイールで拡大・縮小、ドラッグで移動、もう一度クリックで閉じる）。</p>
 
 {%- comment -%} Sections: type|heading|filter button label {%- endcomment -%}
-{%- assign pub_sections = "journal|Journal Papers|Journal;international|International Conferences|International Conference;domestic|Domestic Conferences in Japan|Domestic Conference;meeting|Technical Meetings in Japan|Technical Meeting;preprint|Under Review|Under Review" | split: ";" -%}
+{%- assign pub_sections = "journal|Journal Papers|Journal;international|International Conferences|International Conference;domestic|Domestic Conferences in Japan|Domestic Conference;meeting|Technical Meetings in Japan|Technical Meeting;preprint|Preprints|Preprints" | split: ";" -%}
 {%- assign pub_total = 0 -%}
+{%- assign pub_first_total = 0 -%}
 {%- for pub_section in pub_sections -%}
 {%- assign pub_section_type = pub_section | split: "|" | first -%}
 {%- assign section_pubs = site.data.publications | where: "type", pub_section_type -%}
 {%- assign pub_total = pub_total | plus: section_pubs.size -%}
+{%- for pub in section_pubs -%}
+{%- comment -%} First author = the first name in authors is one of site.publication_my_names (same rule as the card's data-pub-first) {%- endcomment -%}
+{%- assign pub_first_name = pub.authors | replace: "、", "," | split: "," | first | remove: "*" | remove: "†" | remove: "‡" | strip -%}
+{%- assign pub_first_compact = pub_first_name | remove: " " | remove: "　" -%}
+{%- if site.publication_my_names contains pub_first_name or site.publication_my_names contains pub_first_compact -%}{%- assign pub_first_total = pub_first_total | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
 {%- endfor %}
 
 <div class="pub-filter" role="group" aria-label="Filter publications" hidden>
 <button type="button" class="pub-filter__btn" data-pub-filter="all" aria-pressed="true">All <span class="pub-filter__count">{{ pub_total }}</span></button>
+{%- if pub_first_total > 0 %}
+<button type="button" class="pub-filter__btn" data-pub-filter="first" aria-pressed="false">First Author <span class="pub-filter__count">{{ pub_first_total }}</span></button>
+{%- endif %}
 {%- for pub_section in pub_sections -%}
 {%- assign pub_section_parts = pub_section | split: "|" -%}
 {%- assign section_pubs = site.data.publications | where: "type", pub_section_parts[0] -%}

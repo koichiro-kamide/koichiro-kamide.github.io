@@ -9,13 +9,6 @@ redirect_from:
 
 <style>
   /* Colors (--about-*): _sass/theme/_default.scss (light) and _sass/theme/_dark.scss (dark) */
-  .language-switcher {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    margin: 0 0 1.5rem;
-  }
-
   /* Hero at the top (photo, name, introduction, links); it replaces the left sidebar and the "自己紹介" page title */
   .page__inner-wrap > header {
     display: none;
@@ -90,41 +83,6 @@ redirect_from:
     overflow: hidden;
     clip: rect(0, 0, 0, 0);
     scroll-margin-top: 6rem;
-  }
-
-  .language-switcher a {
-    padding: 0.35rem 0.8rem;
-    border: 1px solid var(--about-button-border);
-    border-radius: 999px;
-    background: transparent;
-    color: inherit;
-    cursor: pointer;
-    font: inherit;
-    font-size: 0.85rem;
-    line-height: 1.4;
-    text-decoration: none;
-  }
-
-  .language-switcher a:hover,
-  .language-switcher a:focus-visible {
-    border-color: var(--about-accent);
-    text-decoration: none;
-  }
-
-  .language-switcher a[data-language-link="ja"],
-  #about-lang-ja:target ~ .language-switcher a[data-language-link="ja"],
-  #about-lang-zh:target ~ .language-switcher a[data-language-link="zh"],
-  #about-lang-en:target ~ .language-switcher a[data-language-link="en"] {
-    border-color: var(--about-accent);
-    background: var(--about-accent);
-    color: #fff;
-  }
-
-  #about-lang-zh:target ~ .language-switcher a[data-language-link="ja"],
-  #about-lang-en:target ~ .language-switcher a[data-language-link="ja"] {
-    border-color: var(--about-button-border);
-    background: transparent;
-    color: inherit;
   }
 
   .about-language-content [data-language-block],
@@ -357,12 +315,6 @@ redirect_from:
 <div class="about-language-target" id="about-lang-zh" aria-hidden="true"></div>
 <div class="about-language-target" id="about-lang-en" aria-hidden="true"></div>
 
-<nav class="language-switcher" aria-label="Language selection">
-  <a href="#about-lang-ja" data-language-link="ja" lang="ja">日本語</a>
-  <a href="#about-lang-zh" data-language-link="zh" lang="zh-CN">中文</a>
-  <a href="#about-lang-en" data-language-link="en" lang="en">English</a>
-</nav>
-
 <div class="about-language-content" markdown="1">
 {% comment %} Hero: name, introduction and links on the left, round photo on the right (photo on top on phones). Photo, email and Google Scholar: author in _config.yml {% endcomment %}
 <div class="about-hero" markdown="0">
@@ -567,6 +519,10 @@ redirect_from:
       }
       document.title = titles[language] + " - {{ site.title | escape }}";
 
+      document.querySelectorAll("[data-language-link]").forEach(function (link) {
+        link.setAttribute("aria-current", link.getAttribute("data-language-link") === language ? "true" : "false");
+      });
+
       try {
         window.localStorage.setItem("about-language", language);
       } catch (error) {
@@ -574,11 +530,30 @@ redirect_from:
       }
     }
 
+    var languageMenu = document.querySelector(".masthead__lang-menu");
+
     document.querySelectorAll("[data-language-link]").forEach(function (link) {
       link.addEventListener("click", function () {
         updatePageLanguage(link.getAttribute("data-language-link"));
+        if (languageMenu) {
+          languageMenu.open = false;
+        }
       });
     });
+
+    if (languageMenu) {
+      document.addEventListener("click", function (event) {
+        if (languageMenu.open && !languageMenu.contains(event.target)) {
+          languageMenu.open = false;
+        }
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && languageMenu.open) {
+          languageMenu.open = false;
+          languageMenu.querySelector("summary").focus();
+        }
+      });
+    }
 
     window.addEventListener("hashchange", function () {
       updatePageLanguage(languageFromHash() || "ja");

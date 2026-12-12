@@ -4,6 +4,7 @@
   Data:   _data/publications.yml (papers), _data/coauthors.yml (co-author links)
   Styles: _sass/layout/_publication-card.scss
   Links to other sites (title, buttons, co-authors) open in a new tab.
+  Figures open in the zoomable view of assets/js/pub-lightbox.js (not the site's Magnific Popup gallery).
   Note:   _layouts/compress.html joins all lines in production,
           so the script below must not use // comments.
 {%- endcomment -%}
@@ -36,8 +37,8 @@
 <div class="pub-card__media">
 {%- if card.image -%}
 {%- assign card_image_url = card.image | relative_url -%}
-<a class="pub-card__image-link image-popup" href="{{ card_image_url }}" title="{{ card.title | escape }}">
-<img{% if card.image_fit == "contain" %} class="pub-card__img--contain"{% endif %} src="{{ card_image_url }}" alt="{{ card.image_alt | default: card.title | escape }}" width="480" height="270" loading="lazy">
+<a class="pub-card__image-link" href="{{ card_image_url }}" title="{{ card.title | escape }}">
+<img{% if card.image_fit == "contain" %} class="pub-card__img--contain"{% elsif card.image_position %} style="object-position: {{ card.image_position | escape }}"{% endif %} src="{{ card_image_url }}" alt="{{ card.image_alt | default: card.title | escape }}" width="480" height="270" loading="lazy">
 </a>
 {%- else -%}
 <div class="pub-card__placeholder" aria-hidden="true">Teaser image<br>(16:9)</div>
@@ -80,4 +81,5 @@ document.addEventListener("click", function (event) {
   box.hidden = expanded;
 });
 </script>
+<script src="{{ '/assets/js/pub-lightbox.js' | relative_url }}" defer></script>
 {%- endunless -%}

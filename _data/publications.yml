@@ -10,10 +10,71 @@
 #            空欄のあいだは点線の枠を表示
 # image_fit: 省略時は 16:9 の枠いっぱいに表示（はみ出た部分は中央を基準に切り抜き）。
 #            contain にすると切り抜かずに図全体を表示（枠との差は白い余白になる）
+# image_position: 切り抜くときにどこを見せるか（left / right / top / bottom、"30% 50%" など）。
+#            省略時は中央。拡大表示ではいつも図全体を表示
 # image_alt: 図の説明（読み上げ用）
 # awards   : 受賞があれば列挙（金色のバッジになる）
 # links    : 先頭のリンクが論文タイトルのリンク先になる。他のサイトへのリンクは新しいタブで開く
 # bibtex   : 書くと BibTeX ボタンが表示される
+
+- id: dmp3dad2026
+  selected: true
+  type: journal
+  badge: "IEICE Trans. 2026"
+  title: "DMP-3DAD: Cross-Category 3D Anomaly Detection via Realistic Depth Map Projection with Few Normal Samples"
+  authors: "Zi Wang, Katsuya Hotta, Koichiro Kamide, Yawen Zou, Jianjian Qin, Chao Zhang, Jun Yu"
+  venue: "IEICE Transactions on Information and Systems"
+  details: "Vol. E109-D, No. 11, pp. 1786-1794"
+  year: 2026
+  image: /images/publications/dmp3dad2026.webp
+  image_position: left
+  image_alt: "Overview of DMP-3DAD: reference and test point clouds are projected into realistic depth maps from a fixed grid of 10 views, encoded by the frozen CLIP visual encoder only, and compared by view-wise weighted similarity"
+  summary: "A training-free method for cross-category 3D anomaly detection: point clouds are rendered into multi-view realistic depth maps, encoded by a frozen CLIP visual encoder, and compared with a few normal references by view-weighted feature similarity. Without any training, it outperforms training-based methods on ShapeNetPart (mean AUC-ROC 92.49% with a single reference sample)."
+  awards: []
+  links:
+    - label: Paper
+      url: https://www.jstage.jst.go.jp/article/transinf/E109.D/11/E109.D_2026EDP7008/_article
+  bibtex: |
+    @article{wang2026dmp3dad,
+      title   = {{DMP-3DAD}: Cross-Category {3D} Anomaly Detection via Realistic Depth Map Projection with Few Normal Samples},
+      author  = {Wang, Zi and Hotta, Katsuya and Kamide, Koichiro and Zou, Yawen and Qin, Jianjian and Zhang, Chao and Yu, Jun},
+      journal = {IEICE Transactions on Information and Systems},
+      volume  = {E109-D},
+      number  = {11},
+      pages   = {1786--1794},
+      year    = {2026},
+      doi     = {10.1587/transinf.2026EDP7008}
+    }
+
+- id: 3dkeyad2026
+  selected: true
+  type: journal
+  badge: "IEICE Trans. 2026"
+  title: "3DKeyAD: High-Resolution 3D Point Cloud Anomaly Detection via Keypoint-Guided Point Clustering"
+  authors: "Zi Wang, Katsuya Hotta, Koichiro Kamide, Yawen Zou, Chao Zhang, Jun Yu"
+  venue: "IEICE Transactions on Information and Systems"
+  details: "Vol. E109-D, No. 8, pp. 1261-1269"
+  year: 2026
+  image: /images/publications/3dkeyad2026.webp
+  image_alt: "Anomaly detection on high-resolution point clouds of a shell and a starfish: rendered input, ground truth (anomalous regions in blue), and anomaly maps without and with 3DKeyAD"
+  summary: "A registration-based method for high-resolution 3D point cloud anomaly detection: each test sample is aligned to multiple normal prototypes and compared within local clusters centered on geometrically salient keypoints. It achieves state-of-the-art object- and point-level results on Real3D-AD (O-AUROC 0.801, P-AUROC 0.861) using only geometric features."
+  awards: []
+  links:
+    - label: Paper
+      url: https://www.jstage.jst.go.jp/article/transinf/E109.D/8/E109.D_2025EDP7152/_article/-char/en
+    - label: Code
+      url: https://github.com/bigbearbear520/3DKeyAD
+  bibtex: |
+    @article{wang2026keyad,
+      title   = {{3DKeyAD}: High-Resolution {3D} Point Cloud Anomaly Detection via Keypoint-Guided Point Clustering},
+      author  = {Wang, Zi and Hotta, Katsuya and Kamide, Koichiro and Zou, Yawen and Zhang, Chao and Yu, Jun},
+      journal = {IEICE Transactions on Information and Systems},
+      volume  = {E109-D},
+      number  = {8},
+      pages   = {1261--1269},
+      year    = {2026},
+      doi     = {10.1587/transinf.2025EDP7152}
+    }
 
 - id: kbs2026
   selected: true

@@ -66,6 +66,19 @@
   }
 }
 
+/* Phones: site name on the left, the other links (Publications / Top, Language) on the right.
+   .masthead__menu makes this beat the theme's ".greedy-nav .visible-links { display: table }" (_navigation.scss, compiled later) */
+@media (max-width: 37.5em) {
+  .masthead__menu .greedy-nav .visible-links {
+    display: flex;
+    align-items: center;
+
+    > li:first-child {
+      margin-right: auto;
+    }
+  }
+}
+
 /* Language menu (top page only, _includes/masthead.html): "Language" right of the links; a click opens the choices */
 .greedy-nav .visible-links .masthead__lang {
   position: relative;

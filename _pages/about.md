@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: 自己紹介
-author_profile: true
+author_profile: false
 redirect_from:
   - /about/
   - /about.html
@@ -14,6 +14,73 @@ redirect_from:
     flex-wrap: wrap;
     gap: 0.4rem;
     margin: 0 0 1.5rem;
+  }
+
+  /* Hero at the top (photo, name, introduction, links); it replaces the left sidebar and the "自己紹介" page title */
+  .page__inner-wrap > header {
+    display: none;
+  }
+  .about-hero {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    margin: 0 0 2.5rem;
+  }
+  .about-hero__text {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .about-hero__name {
+    margin: 0;
+    font-size: 2rem;
+    line-height: 1.25;
+  }
+  .about-hero__alt-name {
+    margin: 0.15rem 0 1rem;
+    color: var(--global-text-color-light);
+    font-size: 1rem;
+  }
+  .about-hero__text p {
+    margin: 0 0 0.9rem;
+  }
+  .about-hero__links {
+    font-size: 1rem;
+  }
+  .about-hero__links a {
+    color: var(--about-accent);
+    text-decoration: none;
+  }
+  .about-hero__links a:hover,
+  .about-hero__links a:focus-visible {
+    text-decoration: underline;
+  }
+  .about-hero__sep {
+    margin: 0 0.4rem;
+    color: var(--global-text-color-light);
+  }
+  .about-hero__photo {
+    flex: 0 0 auto;
+    width: 13rem;
+    height: 13rem;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 30%;
+  }
+  @media (max-width: 37.5em) {
+    .about-hero {
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .about-hero__photo {
+      order: -1;
+      width: 9rem;
+      height: 9rem;
+    }
+    .about-hero__name,
+    .about-hero__alt-name,
+    .about-hero__links {
+      text-align: center;
+    }
   }
 
   .about-language-target {
@@ -263,22 +330,26 @@ redirect_from:
 </nav>
 
 <div class="about-language-content" markdown="1">
-<div data-language-block="ja" lang="ja" markdown="1">
-富山大学大学院理工学研究科の修士2年、上出耕一郎です。[張研究室](https://www.labzhang.com/)に所属し、コンピュータビジョンおよび機械学習に関する研究に取り組んでいます。
-
-特に、ロボットや人間の動作理解に有効な視覚特徴・時空間特徴をどのように獲得するかに関心があります。現在は、視覚言語モデルを活用したロボットの知覚・行動学習を中心に研究を進めています。
+{% comment %} Hero: name, introduction and links on the left, round photo on the right (photo on top on phones). Photo, email and Google Scholar: author in _config.yml {% endcomment %}
+<div class="about-hero" markdown="0">
+<div class="about-hero__text">
+<h1 class="about-hero__name"><span data-language-text="ja">上出 耕一郎</span><span data-language-text="zh" lang="zh-CN">上出耕一郎</span><span data-language-text="en" lang="en">Koichiro Kamide</span></h1>
+<p class="about-hero__alt-name"><span data-language-text="ja" lang="en">Koichiro Kamide</span><span data-language-text="zh" lang="en">Koichiro Kamide</span><span data-language-text="en" lang="ja">上出 耕一郎</span></p>
+<div data-language-block="ja" lang="ja">
+<p>富山大学大学院理工学研究科の修士2年、上出耕一郎です。<a href="https://www.labzhang.com/">張研究室</a>に所属し、コンピュータビジョンおよび機械学習に関する研究に取り組んでいます。</p>
+<p>特に、ロボットや人間の動作理解に有効な視覚特徴・時空間特徴をどのように獲得するかに関心があります。現在は、視覚言語モデルを活用したロボットの知覚・行動学習を中心に研究を進めています。</p>
 </div>
-
-<div data-language-block="zh" lang="zh-CN" markdown="1">
-我是富山大学研究生院理工学研究科硕士二年级学生上出耕一郎，就读于[张研究室](https://www.labzhang.com/)，从事计算机视觉与机器学习相关研究。
-
-我尤其关注如何获取有助于理解机器人与人类动作的视觉特征和时空特征。目前主要研究利用视觉语言模型的机器人感知与行为学习。
+<div data-language-block="zh" lang="zh-CN">
+<p>我是富山大学研究生院理工学研究科硕士二年级学生上出耕一郎，就读于<a href="https://www.labzhang.com/">张研究室</a>，从事计算机视觉与机器学习相关研究。</p>
+<p>我尤其关注如何获取有助于理解机器人与人类动作的视觉特征和时空特征。目前主要研究利用视觉语言模型的机器人感知与行为学习。</p>
 </div>
-
-<div data-language-block="en" lang="en" markdown="1">
-I am Koichiro Kamide, a second-year master's student at the Graduate School of Science and Engineering, University of Toyama. As a member of the [Zhang Laboratory](https://www.labzhang.com/), I work on computer vision and machine learning.
-
-I am particularly interested in how to learn visual and spatio-temporal features that are effective for understanding robot and human behavior. My current research focuses on robot perception and action learning with vision-language models.
+<div data-language-block="en" lang="en">
+<p>I am Koichiro Kamide, a second-year master's student at the Graduate School of Science and Engineering, University of Toyama. As a member of the <a href="https://www.labzhang.com/">Zhang Laboratory</a>, I work on computer vision and machine learning.</p>
+<p>I am particularly interested in how to learn visual and spatio-temporal features that are effective for understanding robot and human behavior. My current research focuses on robot perception and action learning with vision-language models.</p>
+</div>
+<p class="about-hero__links"><a href="mailto:{{ site.author.email }}">Email</a><span class="about-hero__sep" aria-hidden="true">/</span><a href="{{ site.author.googlescholar }}">Google Scholar</a></p>
+</div>
+<img class="about-hero__photo" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="上出 耕一郎 (Koichiro Kamide)" width="208" height="208">
 </div>
 
 <h2>

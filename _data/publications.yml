@@ -122,7 +122,7 @@
   venue_url: https://www.ieee-gcce.org/2026/index.html
   year: 2026
   image: /images/publications/gcce2026.webp
-  image_position: right
+  image_fit: contain
   image_alt: "Detection results on a UAV street image: ground truth, original, augmentation only, and synthetic composition with augmentation"
   summary: "Improves the detection of non-pedestrian humans in UAV images by training with synthetically composed images."
   awards: []

@@ -141,6 +141,19 @@
   ja: "<strong>データ拡張を用いた人物動作異常検知</strong>に関する筆頭著者論文を、IEEJ EIS 2025 で発表しました。同大会では、複数人物の相互作用を考慮した動作異常検知に関する共著論文も発表されました。"
   zh: "我在 IEEJ EIS 2025 上汇报了关于<strong>基于数据增强的人体动作异常检测</strong>的第一作者论文。同一大会上还汇报了考虑多人交互的动作异常检测合著论文。"
   en: "I presented my first-author paper on <strong>human action anomaly detection with data augmentation</strong> at IEEJ EIS 2025, where our paper on interaction-aware anomaly detection was also presented."
+  photos:
+    - src: /images/news/2025-08-eis-1.jpg
+      alt: "大会の看板（会場は金沢工業大学 扇が丘キャンパス） / The conference sign at Kanazawa Institute of Technology, Ogigaoka Campus"
+    - src: /images/news/2025-08-eis-2.jpg
+      alt: "会場の食堂の外観 / The campus cafeteria from outside"
+    - src: /images/news/2025-08-eis-3.jpg
+      alt: "とてもおしゃれできれいな食堂の中 / Inside the cafeteria, stylish and bright"
+    - src: /images/news/2025-08-eis-4.jpg
+      alt: "食堂で食べたカツ定食 / A cutlet set meal at the cafeteria"
+    - src: /images/news/2025-08-eis-5.jpg
+      alt: "金沢工業大学の石の銘板 / The stone name sign of Kanazawa Institute of Technology"
+    - src: /images/news/2025-08-eis-6.jpg
+      alt: "神々しく輝きながら眠る猫 / A cat napping in a heavenly glow"
 
 - date: 2025-08-26
   url: https://arxiv.org/abs/2508.17726

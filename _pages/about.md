@@ -314,8 +314,8 @@ I am particularly interested in how to learn visual and spatio-temporal features
 
 <div data-language-block="ja" lang="ja" markdown="1">
 ## 受賞
-* 2026年6月　[Short Paper Award](https://www.art-science.org/nicograph/nicoint2026/#nicoint2026-awards)，NICOGRAPH International 2026（共著）
-* 2025年6月　[Best Paper Award](https://www.tc-iaip.org/qcav/2025/)，QCAV 2025（共著）
+* 2026年6月　[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，NICOGRAPH International 2026（共著）
+* 2025年6月　[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，QCAV 2025（共著）
 * 2025年2月　[研究奨励賞](https://www.ite.or.jp/study/me/files/award.html)，映像情報メディア学会 メディア工学研究会（ME）
 
 ## 研究助成・フェローシップ
@@ -334,8 +334,8 @@ I am particularly interested in how to learn visual and spatio-temporal features
 
 <div data-language-block="zh" lang="zh-CN" markdown="1">
 ## 获奖
-* 2026年6月　[Short Paper Award](https://www.art-science.org/nicograph/nicoint2026/#nicoint2026-awards)，NICOGRAPH International 2026（合著）
-* 2025年6月　[Best Paper Award](https://www.tc-iaip.org/qcav/2025/)，QCAV 2025（合著）
+* 2026年6月　[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，NICOGRAPH International 2026（合著）
+* 2025年6月　[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，QCAV 2025（合著）
 * 2025年2月　[研究奖励奖](https://www.ite.or.jp/study/me/files/award.html)，日本映像信息媒体学会媒体工学研究会（ME）
 
 ## 研究资助与奖学金
@@ -354,8 +354,8 @@ I am particularly interested in how to learn visual and spatio-temporal features
 
 <div data-language-block="en" lang="en" markdown="1">
 ## Awards & Honors
-* June 2026: [Short Paper Award](https://www.art-science.org/nicograph/nicoint2026/#nicoint2026-awards), NICOGRAPH International 2026 (co-author)
-* June 2025: [Best Paper Award](https://www.tc-iaip.org/qcav/2025/), QCAV 2025 (co-author)
+* June 2026: [Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}, NICOGRAPH International 2026 (co-author)
+* June 2025: [Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}, QCAV 2025 (co-author)
 * February 2025: [Research Encouragement Award](https://www.ite.or.jp/study/me/files/award.html), ITE Technical Group on Media Engineering (ME)
 
 ## Fellowships & Grants
@@ -374,6 +374,27 @@ I am particularly interested in how to learn visual and spatio-temporal features
 
 </div>
 </div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var $ = window.jQuery;
+    if (!$ || !$.fn.magnificPopup) {
+      return;
+    }
+    $("a.about-award-certificate").removeClass("image-popup").magnificPopup({
+      type: "image",
+      image: { titleSrc: "title" },
+      mainClass: "mfp-zoom-in",
+      removalDelay: 300,
+      closeOnContentClick: true,
+      callbacks: {
+        beforeOpen: function () {
+          this.st.image.markup = this.st.image.markup.replace("mfp-figure", "mfp-figure mfp-with-anim");
+        }
+      }
+    });
+  });
+</script>
 
 <script>
   (function () {

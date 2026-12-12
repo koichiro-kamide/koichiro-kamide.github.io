@@ -13,6 +13,8 @@
 #   何があったか（採択・発表・受賞など）＋ どんな研究か（専門外の人にも分かる言葉で）＋ 必要なら特筆点
 #   1〜2文（日本語 40〜100字、英語 15〜30語）。技術的な詳細は論文ページの概要に任せる
 #   太字は1件に1〜2か所: 研究テーマ / 掲載誌（ジャーナル）/ 賞の名称 / 助成制度の名称
+#   研究室の日常（設備・新メンバー・交流・行事など）も、研究室や研究生活に関係するものなら載せてよい。
+#   論文などのニュースの合間に時々入る程度に。少し親しみやすい文でよい
 #
 #   表現の使い分け（筆頭著者かどうかと、実際に発表したのが誰かは別に考える）
 #     自分が発表した      : 〜論文を〇〇で発表しました       / I presented my (first-author) paper ... at XX
@@ -144,6 +146,22 @@
   ja: "人物動作異常検知に関する<strong>卒業研究</strong>の発表を終え、卒業論文を完成させました。ご指導いただいた張潮先生と、支えてくださった研究室の皆さんに感謝します。"
   zh: "我完成了关于人体动作异常检测的<strong>本科毕业研究</strong>答辩与毕业论文。衷心感谢张潮教授的悉心指导和研究室伙伴们的支持。"
   en: "I presented and completed my <strong>undergraduate thesis</strong> on human action anomaly detection. Many thanks to Prof. Chao Zhang and my lab members for their guidance and support."
+
+- date: 2025-01-25
+  ja: "研究室の水道工事が終わり、ついに<strong>水道水が飲めるように</strong>なりました。小さな変化ですが嬉しくて、さっそくカップ焼きそばを作って試しました。"
+  zh: "研究室的水管改造完成了，终于<strong>可以直接饮用自来水</strong>了。虽然只是一个小小的变化，但我太高兴了，马上就用它泡了一碗杯装炒面。"
+  en: "Our lab finally has <strong>drinkable tap water</strong>. A small improvement, but I was so happy that I tried it right away with a cup of instant yakisoba."
+  photos:
+    - src: /images/news/2025-01-water-1.jpg
+      alt: "工事前の様子 / Before the work"
+    - src: /images/news/2025-01-water-2.jpg
+      alt: "工事中: 新しい壁パネルを設置 / During the work: new wall panels"
+    - src: /images/news/2025-01-water-3.jpg
+      alt: "新しい流し台 / The new sink"
+    - src: /images/news/2025-01-water-4.jpg
+      alt: "飲める水が出るようになった蛇口 / The new tap, now with drinkable water"
+    - src: /images/news/2025-01-water-5.jpg
+      alt: "嬉しくてさっそく作ったカップ焼きそば / Instant yakisoba, made right away to celebrate"
 
 - date: 2025-01-07
   url: /publications/#pub-dia2025

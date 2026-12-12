@@ -176,6 +176,14 @@ Deep learning, computer vision, anomaly detection, human motion, and related top
 {%- endfor -%}
 </div>
 
+<p class="about-all-publications">
+  <a href="{{ '/preview/publications/' | relative_url }}">
+    <span data-language-text="ja">すべての論文を見る（図・概要付き）→</span>
+    <span data-language-text="zh" lang="zh-CN">查看全部论文（含图片和摘要）→</span>
+    <span data-language-text="en" lang="en">View all publications (with figures and summaries) →</span>
+  </a>
+</p>
+
 <h2>
   <span data-language-text="ja">研究業績</span>
   <span data-language-text="zh" lang="zh-CN">研究成果</span>

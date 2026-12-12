@@ -23,6 +23,17 @@
     @include suffix(2 of 12);
   }
 
+  /* Pages without the left sidebar (author_profile: false, e.g. the publications page): centered, a little wider than with the sidebar */
+  #main > &:first-child {
+    @include breakpoint($large) {
+      float: none;
+      margin-left: auto;
+      margin-right: auto;
+      @include prefix(0.75 of 12);
+      @include suffix(0.75 of 12);
+    }
+  }
+
   .page__inner-wrap {
     @include full();
 

@@ -36,7 +36,7 @@ $sidebar-screen-min-width   : 1024px;
 /* Dark theme for the site */
 html[data-theme="dark"] {
     --global-base-color                 : #{$background};
-    --global-bg-color                   : #{$background};
+    --global-bg-color                   : #2b2b2b;
     --global-footer-bg-color            : #{$background};
     --global-border-color               : #{$light-gray};
     --global-dark-border-color          : #{$background-light};
@@ -48,7 +48,9 @@ html[data-theme="dark"] {
     --global-link-color-visited         : #{$link-light};
     --global-masthead-link-color        : #{$text};
     --global-masthead-link-color-hover  : #{$background-light};
-    --global-text-color                 : #{$text};
+    --global-text-color                 : #ededed;
     --global-text-color-light           : #{$light-gray};
     --global-thead-color                : #{$background-lighter};
+    /* Top page (_pages/about.md); the other --about-* colors are the same as the light theme */
+    --about-box-border                  : #e5e5e5;
 }

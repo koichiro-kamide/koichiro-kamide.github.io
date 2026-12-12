@@ -30,19 +30,23 @@ $sidebar-screen-min-width   : 1024px;
 // Sass functions such as mix() must be wrapped in interpolation here: CSS variable values are not computed otherwise
 :root {
     --global-base-color                 : #{$gray};
-    --global-bg-color                   : #fff;
-    --global-footer-bg-color            : #f2f3f3;
-    --global-border-color               : #{$lighter-gray};
+    --global-bg-color                   : #ededed;
+    --global-footer-bg-color            : #fff;
+    --global-border-color               : #a1a5a5;
     --global-dark-border-color          : #bdc1c4;
     --global-code-background-color      : #fafafa;
     --global-code-text-color            : #{$darker-gray};
     --global-fig-caption-color          : #{mix(#fff, $dark-gray, 25%)};
-    --global-link-color                 : #52adc8;
+    --global-link-color                 : #087495;
     --global-link-color-hover           : #{mix(#000, #2f7f93, 25%)};
     --global-link-color-visited         : #{mix(#fff, #2f7f93, 25%)};
     --global-masthead-link-color        : #{$dark-gray};
     --global-masthead-link-color-hover  : #{mix(#000, $gray, 25%)};
-    --global-text-color                 : #{$dark-gray};
-    --global-text-color-light           : #{$light-gray};
+    --global-text-color                 : #000;
+    --global-text-color-light           : #656c72;
     --global-thead-color                : #{$lighter-gray};
+    /* Top page (_pages/about.md): language buttons and publication list boxes */
+    --about-accent                      : #2a7ae2;
+    --about-button-border               : #7a8288;
+    --about-box-border                  : #756c6c;
 }

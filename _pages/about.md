@@ -8,13 +8,7 @@ redirect_from:
 ---
 
 <style>
-  /* Colors of this page (can be tried out with the theme editor: open the page with ?theme-editor) */
-  :root {
-    --about-accent: #2a7ae2;
-    --about-button-border: #7a8288;
-    --about-box-border: #e5e5e5;
-  }
-
+  /* Colors (--about-*): _sass/theme/_default.scss (light) and _sass/theme/_dark.scss (dark) */
   .language-switcher {
     display: flex;
     flex-wrap: wrap;

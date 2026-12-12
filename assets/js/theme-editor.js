@@ -7,7 +7,7 @@
      apply on every page until "終了" is pressed. The site's files do not change.
    - "変更をコピー" copies the changed colors as CSS, to be written into the
      theme files (_sass/theme/_default.scss, _sass/theme/_dark.scss,
-     _sass/layout/_publication-card.scss, _pages/about.md).
+     _sass/layout/_publication-card.scss).
    ========================================================================== */
 (function () {
   "use strict";
@@ -27,7 +27,8 @@
 
   /* The colors in the panel. "against" is what the contrast ratio is measured against:
      "bg" (the page background), another color of the panel, or a fixed color (e.g. badge text).
-     A color that the current page does not define is not shown. */
+     A color that the current page does not define is not shown, nor a group whose "onlyIf"
+     elements are not on the page. */
   var GROUPS = [
     {
       title: "基本",
@@ -49,6 +50,7 @@
     },
     {
       title: "トップページ",
+      onlyIf: ".language-switcher, .publication-category",
       rows: [
         { name: "--about-accent", label: "言語ボタン", note: "選択中・業績見出しのホバー", against: "#ffffff", againstName: "ボタンの白い文字" },
         { name: "--about-button-border", label: "言語ボタンの枠" },
@@ -668,7 +670,7 @@
           element.ratio.removeAttribute("title");
         }
       });
-      group.element.hidden = shown === 0;
+      group.element.hidden = shown === 0 || (!!group.onlyIf && !document.querySelector(group.onlyIf));
     });
 
     var count = changeCount();

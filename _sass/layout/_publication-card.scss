@@ -373,6 +373,11 @@ html.pub-lightbox-open {
 }
 
 
+/* Section headings on the publications page (Journal Papers ...): a little larger than other h2 (1.25em), below the page title (1.563em) */
+.pub-section > h2 {
+  font-size: 1.4em;
+}
+
 /* Sections and cards hidden by the filter (display rules would otherwise show them even with the hidden attribute) */
 .pub-section[hidden],
 .pub-card[hidden] {

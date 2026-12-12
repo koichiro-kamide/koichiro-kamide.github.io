@@ -135,9 +135,9 @@
 
 - date: 2026-02-26
   tag: lab
-  ja: "インドの学生の皆さんが<strong>張研究室の見学</strong>に来てくれ、自分の研究をかみ砕いて紹介しました。海外の学生と交流できる貴重な機会になりました。"
-  zh: "来自印度的学生们来<strong>参观张研究室</strong>，我用通俗易懂的方式介绍了自己的研究。这是一次与海外学生交流的宝贵机会。"
-  en: "Students from India <strong>visited the Zhang Lab</strong>, and I introduced my research to them in simple terms. It was a valuable chance to connect with students from abroad."
+  ja: "インドの学生の皆さんが<strong>張研究室の見学</strong>に来てくれ、自分の研究を紹介しました。海外の学生と交流できる貴重な機会になりました。"
+  zh: "来自印度的学生们来<strong>参观张研究室</strong>，我向他们介绍了自己的研究。这是一次与海外学生交流的宝贵机会。"
+  en: "Students from India <strong>visited the Zhang Lab</strong>, and I introduced my research to them. It was a valuable chance to connect with students from abroad."
   photos:
     - src: /images/news/2026-02-lab-visit-1.jpg
       position: center bottom

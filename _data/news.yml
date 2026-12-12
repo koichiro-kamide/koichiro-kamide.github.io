@@ -197,6 +197,19 @@
   zh: "关于<strong>小样本人体动作异常检测</strong>的第一作者论文，已在 arXiv 公开。"
   en: "My first-author paper on <strong>few-shot human action anomaly detection</strong> is now available on arXiv."
 
+- date: 2025-06-18
+  tag: lab
+  ja: "次に来る留学生の席を確保するため、<strong>留学生4名</strong>が新しい部屋に移りました。研究室が大きくなっていく誇らしさや新しい仲間への期待がある一方で、毎日一緒に過ごしてきた仲間が移るのは、やはり少し寂しく感じました。"
+  zh: "为了给即将到来的留学生腾出座位，<strong>4名留学生</strong>搬到了新的房间。看到研究室不断壮大，我感到自豪，也期待结识新的伙伴；但每天一起度过的伙伴搬走，还是让我有些寂寞。"
+  en: "To make room for the next international students, <strong>four of my international labmates</strong> moved to a new room. I was proud to see our lab growing and looked forward to meeting new members, yet I felt a little lonely as friends I saw every day moved out."
+  photos:
+    - src: /images/news/2025-06-new-room-1.jpg
+      alt: "これまで一緒に過ごしてきた研究室 / The lab room we had shared until then"
+    - src: /images/news/2025-06-new-room-2.jpg
+      alt: "移動前の新しい部屋（まだ空っぽ） / The new room before the move, still empty"
+    - src: /images/news/2025-06-new-room-3.jpg
+      alt: "留学生が移ったあとの新しい部屋 / The new room after my labmates moved in"
+
 - date: 2025-06-06
   tag: award
   url: /publications/#pub-qcav2025

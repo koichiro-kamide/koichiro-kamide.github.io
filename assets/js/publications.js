@@ -5,6 +5,7 @@
    - Filter buttons (data-pub-filter, e.g. on _pages/publications.html):
      show all sections, only one type (data-pub-type), or "first": only the
      cards marked data-pub-first (first-author papers), in every section
+   - "Top" button (data-pub-to-top): shown after scrolling down, scrolls back to the top
    Styles: _sass/layout/_publication-card.scss
    ========================================================================== */
 (function () {
@@ -114,8 +115,31 @@
     showFilterBars();
   }
 
+  /* ---- "Top" button ---- */
+
+  function updateTopButtons() {
+    var show = window.pageYOffset > 600;
+    document.querySelectorAll("[data-pub-to-top]").forEach(function (link) {
+      link.hidden = !show;
+    });
+  }
+
+  function scrollToTop(event) {
+    event.preventDefault();
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  }
+
+  window.addEventListener("scroll", updateTopButtons, { passive: true });
+  updateTopButtons();
+
   document.addEventListener("click", function (event) {
     if (!event.target.closest) {
+      return;
+    }
+    var toTop = event.target.closest("[data-pub-to-top]");
+    if (toTop) {
+      scrollToTop(event);
       return;
     }
     var button = event.target.closest("[data-bibtex-toggle], [data-bibtex-copy], [data-pub-filter]");

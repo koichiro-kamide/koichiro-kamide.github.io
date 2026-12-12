@@ -438,3 +438,31 @@ html.pub-lightbox-open {
   font-size: 0.85em;
   text-align: center;
 }
+
+/* "Top" button on the publications page (_pages/publications.html): bottom right, shown after scrolling down */
+.pub-to-top,
+.page__content .pub-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 20;
+  padding: 0.45em 1em;
+  border-radius: 999px;
+  background-color: var(--pub-accent);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  font-size: $type-size-6;
+  font-weight: 700;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    background-color: mix(#000, #2563a6, 20%);
+    color: #fff;
+    text-decoration: none;
+  }
+
+  &[hidden] {
+    display: none;
+  }
+}

@@ -136,6 +136,20 @@
   ja: "1つのモデルですべての動作カテゴリに対応する<strong>人物動作異常検知</strong>の筆頭著者論文を、DIA 2025 で発表しました。"
   zh: "我在 DIA 2025 上汇报了用一个模型应对所有动作类别的<strong>人体动作异常检测</strong>第一作者论文。"
   en: "I presented my first-author paper on <strong>human action anomaly detection</strong> that handles all action categories with a single model at DIA 2025."
+  photos:
+    - src: /images/news/2025-03-dia-1.jpg
+      alt: "初めて持ち歩いたポスター筒（新幹線にて） / Carrying a poster tube for the first time (on the shinkansen)"
+    - src: /images/news/2025-03-dia-2.jpg
+      alt: "駅から出ていた無料シャトルバスの案内 / Sign for the free shuttle bus from the station"
+    - src: /images/news/2025-03-dia-3.jpg
+      alt: "DIA 2025 の会場（敦賀市・きらめきみなと館） / The DIA 2025 venue (Kirameki Minato-kan, Tsuruga)"
+    - src: /images/news/2025-03-dia-4.jpg
+      alt: "ポスター発表（IS2-30） / My poster presentation (IS2-30)"
+    - src: /images/news/2025-03-dia-5.jpg
+      position: center bottom
+      alt: "大きなジオラマのある会場での懇親会 / The reception, held beside a large diorama"
+    - src: /images/news/2025-03-dia-6.jpg
+      alt: "敦賀赤レンガ倉庫のキャラクターのパネル / A character standee at the Tsuruga Red Brick Warehouse"
 
 - date: 2025-02-22
   award: true

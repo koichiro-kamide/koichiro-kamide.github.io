@@ -8,11 +8,31 @@ noindex: true
 
 <p class="notice--info">論文カードの試作ページです。トップページからはリンクしていません。図をクリックすると拡大表示されます（ホイールで拡大・縮小、ドラッグで移動、もう一度クリックで閉じる）。</p>
 
-{%- assign pub_sections = "journal|Journal Papers;international|International Conferences" | split: ";" -%}
+{%- comment -%} Sections: type|heading|filter button label {%- endcomment -%}
+{%- assign pub_sections = "journal|Journal Papers|Journal;international|International Conferences|International Conference" | split: ";" -%}
+{%- assign pub_total = 0 -%}
+{%- for pub_section in pub_sections -%}
+{%- assign pub_section_type = pub_section | split: "|" | first -%}
+{%- assign section_pubs = site.data.publications | where: "type", pub_section_type -%}
+{%- assign pub_total = pub_total | plus: section_pubs.size -%}
+{%- endfor %}
+
+<div class="pub-filter" role="group" aria-label="Filter publications" hidden>
+<button type="button" class="pub-filter__btn" data-pub-filter="all" aria-pressed="true">All <span class="pub-filter__count">{{ pub_total }}</span></button>
 {%- for pub_section in pub_sections -%}
 {%- assign pub_section_parts = pub_section | split: "|" -%}
 {%- assign section_pubs = site.data.publications | where: "type", pub_section_parts[0] -%}
 {%- if section_pubs.size > 0 %}
+<button type="button" class="pub-filter__btn" data-pub-filter="{{ pub_section_parts[0] }}" aria-pressed="false">{{ pub_section_parts[2] }} <span class="pub-filter__count">{{ section_pubs.size }}</span></button>
+{%- endif -%}
+{%- endfor %}
+</div>
+
+{%- for pub_section in pub_sections -%}
+{%- assign pub_section_parts = pub_section | split: "|" -%}
+{%- assign section_pubs = site.data.publications | where: "type", pub_section_parts[0] -%}
+{%- if section_pubs.size > 0 %}
+<section class="pub-section" data-pub-type="{{ pub_section_parts[0] }}">
 <h2>{{ pub_section_parts[1] }}</h2>
 
 <div class="pub-list">
@@ -20,5 +40,6 @@ noindex: true
 {% include publication-card.html pub=pub %}
 {%- endfor -%}
 </div>
+</section>
 {% endif -%}
 {%- endfor %}

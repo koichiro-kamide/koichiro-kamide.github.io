@@ -14,6 +14,8 @@
 | `_data/coauthors.yml` | 共著者のリンク先（論文カードの著者名をクリックすると開くページ） |
 | `_includes/publication-card.html` | 論文カードの HTML |
 | `_sass/layout/_publication-card.scss` | 論文カードのスタイル（カードとバッジの色を含む） |
+| `assets/js/publications.js` | 論文カードの BibTeX の表示・コピーと、種類での絞り込み |
+| `assets/js/pub-lightbox.js` | 論文カードの図の拡大表示（ホイールで拡大・縮小、ドラッグで移動） |
 | `_sass/theme/_default.scss`, `_sass/theme/_dark.scss` | サイトの色（ライト／ダーク。トップページの言語ボタンと業績リストの枠も含む） |
 | `_sass/layout/_base.scss` | フォント（`--font-sans`: 英語 Inter、日本語 Noto Sans JP、中国語 Noto Sans SC。読み込みは `_includes/head/custom.html`） |
 | `assets/js/theme-editor.js` | 色を試すツール（下の「色の調整」） |

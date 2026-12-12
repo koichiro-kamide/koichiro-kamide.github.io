@@ -5,8 +5,7 @@
   Styles: _sass/layout/_publication-card.scss
   Links to other sites (title, buttons, co-authors) open in a new tab.
   Figures open in the zoomable view of assets/js/pub-lightbox.js (not the site's Magnific Popup gallery).
-  Note:   _layouts/compress.html joins all lines in production,
-          so the script below must not use // comments.
+  BibTeX show / copy and the type filter: assets/js/publications.js.
 {%- endcomment -%}
 {%- assign card = include.pub -%}
 {%- capture card_authors -%}
@@ -61,7 +60,7 @@
 </div>
 {%- endif -%}
 {%- if card.bibtex -%}
-<pre class="pub-card__bibtex" id="bibtex-{{ card.id }}" hidden>{{ card.bibtex | strip | escape }}</pre>
+<div class="pub-card__bibtex" id="bibtex-{{ card.id }}" hidden><div class="pub-card__bibtex-bar"><button type="button" class="pub-btn pub-card__copy" data-bibtex-copy="bibtex-text-{{ card.id }}" aria-live="polite">Copy</button></div><pre id="bibtex-text-{{ card.id }}">{{ card.bibtex | strip | escape }}</pre></div>
 {%- endif -%}
 {%- if card.summary -%}
 <p class="pub-card__summary">{{ card.summary }}</p>
@@ -70,16 +69,6 @@
 </article>
 {%- unless publication_card_script -%}
 {%- assign publication_card_script = true -%}
-<script>
-document.addEventListener("click", function (event) {
-  var button = event.target.closest("[data-bibtex-toggle]");
-  if (!button) { return; }
-  var box = document.getElementById(button.getAttribute("aria-controls"));
-  if (!box) { return; }
-  var expanded = button.getAttribute("aria-expanded") === "true";
-  button.setAttribute("aria-expanded", expanded ? "false" : "true");
-  box.hidden = expanded;
-});
-</script>
+<script src="{{ '/assets/js/publications.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/pub-lightbox.js' | relative_url }}" defer></script>
 {%- endunless -%}

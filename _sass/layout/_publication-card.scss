@@ -166,18 +166,15 @@ html[data-theme="dark"] {
     font-weight: 700;
   }
 
-  /* Co-author links (_data/coauthors.yml): dotted underline, accent color on hover */
+  /* Co-author links (_data/coauthors.yml): same as the text, accent color and underline on hover */
   .pub-card__authors a {
     color: inherit;
-    text-decoration: underline dotted;
-    text-decoration-color: var(--global-text-color-light);
-    text-underline-offset: 0.2em;
+    text-decoration: none;
 
     &:hover,
     &:focus-visible {
       color: var(--pub-accent);
-      text-decoration: underline solid;
-      text-decoration-color: currentColor;
+      text-decoration: underline;
     }
   }
 
@@ -200,20 +197,44 @@ html[data-theme="dark"] {
     margin-top: 0.55em;
   }
 
+  /* BibTeX box: a bar with the "Copy" button, then the BibTeX */
   .pub-card__bibtex {
     margin: 0.6em 0 0;
-    padding: 0.75em 1em;
     border: 1px solid var(--global-border-color);
     border-radius: 4px;
     background-color: var(--global-code-background-color);
-    color: var(--global-code-text-color);
-    font-size: $type-size-7;
-    line-height: 1.5;
-    white-space: pre;
 
     &[hidden] {
       display: none;
     }
+
+    pre {
+      margin: 0;
+      padding: 0.6em 1em 0.75em;
+      overflow-x: auto;
+      border: 0;
+      background: transparent;
+      color: var(--global-code-text-color);
+      font-size: $type-size-7;
+      line-height: 1.5;
+      white-space: pre;
+    }
+  }
+
+  .pub-card__bibtex-bar {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0.4em 0.5em;
+    border-bottom: 1px solid var(--global-border-color);
+  }
+
+  /* After copying: green with "Copied!" for 2 seconds (also while the mouse is on it) */
+  .pub-card__copy.is-copied,
+  .pub-card__copy.is-copied:hover,
+  .pub-card__copy.is-copied:focus-visible {
+    border-color: #2e7d32;
+    background-color: #2e7d32;
+    color: #fff;
   }
 }
 
@@ -370,4 +391,61 @@ html.pub-lightbox-open {
   &.is-hidden {
     opacity: 0;
   }
+}
+
+
+/* Sections hidden by the type filter (the theme shows <section> even with the hidden attribute) */
+.pub-section[hidden] {
+  display: none;
+}
+
+/* Type filter above the publication list (_pages/preview-publications.html, assets/js/publications.js) */
+.pub-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 1.5em 0 0.5em;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.pub-filter__btn,
+.page__content .pub-filter__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 0.35em 1em;
+  border: 1px solid var(--pub-frame);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--global-text-color);
+  font-family: inherit;
+  font-size: $type-size-6;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: $global-transition;
+
+  &:hover,
+  &:focus-visible {
+    border-color: var(--pub-accent);
+    color: var(--pub-accent);
+  }
+
+  &[aria-pressed="true"] {
+    border-color: var(--pub-accent);
+    background-color: var(--pub-accent);
+    color: var(--global-bg-color);
+  }
+}
+
+.pub-filter__count {
+  min-width: 1.6em;
+  padding: 0 0.45em;
+  border-radius: 999px;
+  background-color: rgba(127, 127, 127, 0.2);
+  font-size: 0.85em;
+  text-align: center;
 }

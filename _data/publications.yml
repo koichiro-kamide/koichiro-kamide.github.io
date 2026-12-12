@@ -119,7 +119,6 @@
   venue: "IEEE 15th Global Conference on Consumer Electronics (GCCE)"
   venue_url: https://www.ieee-gcce.org/2026/index.html
   year: 2026
-  status: accepted
   image: /images/publications/gcce2026.webp
   image_position: right
   image_alt: "Detection results on a UAV street image: ground truth, original, augmentation only, and synthetic composition with augmentation"
@@ -136,7 +135,6 @@
   venue: "14th International Conference on Affective Computing and Intelligent Interaction Workshops and Demos (ACIIW)"
   venue_url: https://sites.google.com/view/mmac-acii-2026/overview
   year: 2026
-  status: accepted
   image: /images/publications/aciiw2026.webp
   image_alt: "Overview of the framework: a 6D rotation-based model, a kinetic multi-stream model and a metadata-conditioned weak label distribution model, combined by a weighted probability ensemble"
   summary: "A multi-branch framework that recognizes emotions from body motion by combining kinetic skeleton streams with metadata-conditioned soft labels."
@@ -154,7 +152,6 @@
   venue: "International Conference on Machine Vision (ICMV)"
   venue_url: https://icmv.org/
   year: 2026
-  status: accepted
   image: /images/publications/vt3dad2026.webp
   image_fit: contain
   image_alt: "Overview of VT-3DAD: a visual branch compares multi-view depth-map features of the test and reference point clouds, and a text branch builds normal anchors from depth-aware prompts; both are fused into a dual-space anomaly score"

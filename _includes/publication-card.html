@@ -36,7 +36,7 @@
 {%- endcapture -%}
 {%- assign card_main_link = card.links | first -%}
 {%- comment -%} Papers without an image have no figure column (text only) {%- endcomment -%}
-<article class="pub-card{% unless card.image %} pub-card--text{% endunless %}" id="pub-{{ card.id }}"{% if card_first_author %} data-pub-first{% endif %}{% if card.lang %} lang="{{ card.lang }}"{% endif %}>
+<article class="pub-card{% unless card.image %} pub-card--text{% endunless %}" id="pub-{{ card.id }}"{% if card_first_author %} data-pub-first{% endif %} lang="{{ card.lang | default: 'en' }}">
 {%- if card.image %}
 <div class="pub-card__media">
 {%- assign card_image_url = card.image | relative_url -%}

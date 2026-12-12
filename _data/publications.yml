@@ -1,9 +1,12 @@
 # 論文カード（_includes/publication-card.html）に表示する業績データ
 #
 # id       : 英数字の識別子（ページ内で重複しないように）
-# selected : true にすると Selected Publications に表示
+# selected : true にするとトップページ用の Selected Publications 候補（試作ページは種類ごとに全件表示）
 # type     : journal / international / domestic / preprint（バッジの色が決まる）
 # badge    : バッジに表示する略称（例: "KBS 2026"）
+# venue    : 掲載誌・会議名。venue_url を書くと名前がリンクになる（新しいタブで開く）
+# details  : 巻・号・ページなど（省略可）
+# status   : 書くと年のあとに括弧書きで表示（例: accepted → 2026 (accepted)）
 # authors  : 著者を「, 」区切りで書く。自分の名前は太字になり、
 #            _data/coauthors.yml に載っている共著者は名前がリンクになる
 # image    : 図のパス（例: /images/publications/kbs2026.webp）。クリックで拡大表示
@@ -24,12 +27,13 @@
   title: "DMP-3DAD: Cross-Category 3D Anomaly Detection via Realistic Depth Map Projection with Few Normal Samples"
   authors: "Zi Wang, Katsuya Hotta, Koichiro Kamide, Yawen Zou, Jianjian Qin, Chao Zhang, Jun Yu"
   venue: "IEICE Transactions on Information and Systems"
+  venue_url: https://globals.ieice.org/en_transactions/information
   details: "Vol. E109-D, No. 11, pp. 1786-1794"
   year: 2026
   image: /images/publications/dmp3dad2026.webp
   image_position: left
   image_alt: "Overview of DMP-3DAD: reference and test point clouds are projected into realistic depth maps from a fixed grid of 10 views, encoded by the frozen CLIP visual encoder only, and compared by view-wise weighted similarity"
-  summary: "A training-free method for cross-category 3D anomaly detection: point clouds are rendered into multi-view realistic depth maps, encoded by a frozen CLIP visual encoder, and compared with a few normal references by view-weighted feature similarity. Without any training, it outperforms training-based methods on ShapeNetPart (mean AUC-ROC 92.49% with a single reference sample)."
+  summary: "A training-free method that detects cross-category 3D anomalies from a few normal samples using CLIP features of realistic depth-map projections."
   awards: []
   links:
     - label: Paper
@@ -53,11 +57,12 @@
   title: "3DKeyAD: High-Resolution 3D Point Cloud Anomaly Detection via Keypoint-Guided Point Clustering"
   authors: "Zi Wang, Katsuya Hotta, Koichiro Kamide, Yawen Zou, Chao Zhang, Jun Yu"
   venue: "IEICE Transactions on Information and Systems"
+  venue_url: https://globals.ieice.org/en_transactions/information
   details: "Vol. E109-D, No. 8, pp. 1261-1269"
   year: 2026
   image: /images/publications/3dkeyad2026.webp
   image_alt: "Anomaly detection on high-resolution point clouds of a shell and a starfish: rendered input, ground truth (anomalous regions in blue), and anomaly maps without and with 3DKeyAD"
-  summary: "A registration-based method for high-resolution 3D point cloud anomaly detection: each test sample is aligned to multiple normal prototypes and compared within local clusters centered on geometrically salient keypoints. It achieves state-of-the-art object- and point-level results on Real3D-AD (O-AUROC 0.801, P-AUROC 0.861) using only geometric features."
+  summary: "A registration-based method that localizes anomalies on high-resolution 3D point clouds by comparing keypoint-guided clusters with normal prototypes."
   awards: []
   links:
     - label: Paper
@@ -83,6 +88,7 @@
   title: "Few-shot human action anomaly detection via a unified contrastive learning framework"
   authors: "Koichiro Kamide, Shunsuke Sakai, Shun Maeda, Chunzhi Gu, Chao Zhang"
   venue: "Knowledge-Based Systems"
+  venue_url: https://www.sciencedirect.com/journal/knowledge-based-systems
   details: "Vol. 334, 115133"
   year: 2026
   image: /images/publications/kbs2026.webp
@@ -103,3 +109,139 @@
       pages   = {115133},
       year    = {2026}
     }
+
+- id: gcce2026
+  selected: false
+  type: international
+  badge: "GCCE 2026"
+  title: "Improving Non-Pedestrian Human Detection in UAV Images via Synthetic Composition"
+  authors: "Akari Inaba, Koji Shimizu, Junya Yamauchi, Yijin Wei, Koichiro Kamide, Chao Zhang"
+  venue: "IEEE 15th Global Conference on Consumer Electronics (GCCE)"
+  venue_url: https://www.ieee-gcce.org/2026/index.html
+  year: 2026
+  status: accepted
+  image: /images/publications/gcce2026.webp
+  image_position: right
+  image_alt: "Detection results on a UAV street image: ground truth, original, augmentation only, and synthetic composition with augmentation"
+  summary: "Improves the detection of non-pedestrian humans in UAV images by training with synthetically composed images."
+  awards: []
+  links: []
+
+- id: aciiw2026
+  selected: false
+  type: international
+  badge: "ACIIW 2026"
+  title: "Learning Emotion from Motion: Kinetic Multi-Stream Skeleton Modeling with Metadata-Conditioned Weak Label Distributions"
+  authors: "Sosuke Suzuki, Yijin Wei, Koichiro Kamide, Ran Dong, Haoran Xie, Chao Zhang"
+  venue: "14th International Conference on Affective Computing and Intelligent Interaction Workshops and Demos (ACIIW)"
+  venue_url: https://sites.google.com/view/mmac-acii-2026/overview
+  year: 2026
+  status: accepted
+  image: /images/publications/aciiw2026.webp
+  image_alt: "Overview of the framework: a 6D rotation-based model, a kinetic multi-stream model and a metadata-conditioned weak label distribution model, combined by a weighted probability ensemble"
+  summary: "A multi-branch framework that recognizes emotions from body motion by combining kinetic skeleton streams with metadata-conditioned soft labels."
+  awards: []
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2607.17121
+
+- id: vt3dad2026
+  selected: false
+  type: international
+  badge: "ICMV 2026"
+  title: "VT-3DAD: Cross-Category 3D Anomaly Detection via Visual-Text Normal Space Alignment"
+  authors: "Zi Wang, Katsuya Hotta, Yawen Zou, Koichiro Kamide, Yijin Wei, Chao Zhang, Jun Yu"
+  venue: "International Conference on Machine Vision (ICMV)"
+  venue_url: https://icmv.org/
+  year: 2026
+  status: accepted
+  image: /images/publications/vt3dad2026.webp
+  image_fit: contain
+  image_alt: "Overview of VT-3DAD: a visual branch compares multi-view depth-map features of the test and reference point clouds, and a text branch builds normal anchors from depth-aware prompts; both are fused into a dual-space anomaly score"
+  summary: "A training-free method that adds CLIP text-based normal anchors to visual similarity for few-shot cross-category 3D anomaly detection."
+  awards: []
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2606.04369
+
+- id: fgsynth2026
+  selected: false
+  type: international
+  badge: "NicoInt 2026"
+  title: "Image Anomaly Detection with Foreground-Aware Anomaly Synthesis"
+  authors: "Shohei Fuwa, Koichiro Kamide, Chunzhi Gu, Chao Zhang"
+  venue: "NICOGRAPH International (NicoInt)"
+  venue_url: https://www.art-science.org/nicograph/nicoint2026/
+  year: 2026
+  status: accepted
+  image: /images/publications/fgsynth2026.webp
+  image_fit: contain
+  image_alt: "Anomaly maps on two images: original image, ground truth, and results without and with the foreground mask"
+  summary: "Image anomaly detection that synthesizes pseudo-anomalies with awareness of the foreground object, reducing false responses on the background."
+  awards: []
+  links: []
+
+- id: condensation2026
+  selected: false
+  type: international
+  badge: "NicoInt 2026"
+  title: "Human Action Recognition via Dataset Condensation"
+  authors: "Yijin Wei, Yawen Zou, Koichiro Kamide, Chunzhi Gu, Hangli Ge, Chao Zhang"
+  venue: "NICOGRAPH International (NicoInt)"
+  venue_url: https://www.art-science.org/nicograph/nicoint2026/
+  year: 2026
+  status: accepted
+  image: /images/publications/condensation2026.webp
+  image_fit: contain
+  image_alt: "Overview: skeleton features of the training set are clustered into prototypes per class, and CTR-GCN is trained from scratch on them"
+  summary: "Condenses a skeleton action dataset into a small set of clustered prototypes, on which an action recognition model is trained from scratch."
+  awards: []
+  links: []
+
+- id: multiscale2026
+  selected: false
+  type: international
+  badge: "NicoInt 2026"
+  title: "Topology-Aware Multi-Scale Learning for Skeleton-Based Human Action Anomaly Detection"
+  authors: "Shun Maeda, Yijin Wei, Koichiro Kamide, Shogo Tokai, Chunzhi Gu, Chao Zhang"
+  venue: "NICOGRAPH International (NicoInt)"
+  venue_url: https://www.art-science.org/nicograph/nicoint2026/
+  year: 2026
+  status: accepted
+  image: /images/publications/multiscale2026.webp
+  image_fit: contain
+  image_alt: "Skeleton graphs at four scales, from the full joint graph to a coarse body graph"
+  summary: "Skeleton-based action anomaly detection that learns body topology at multiple scales, from the full joint graph to coarse body graphs."
+  awards: []
+  links: []
+
+- id: sttransformer2026
+  selected: false
+  type: international
+  badge: "NicoInt 2026"
+  title: "Human Action Anomaly Detection via Spatial-Temporal Transformer Network"
+  authors: "Kousuke Yamamoto, Koichiro Kamide, Yijin Wei, Chunzhi Gu, Chao Zhang"
+  venue: "NICOGRAPH International (NicoInt)"
+  venue_url: https://www.art-science.org/nicograph/nicoint2026/
+  year: 2026
+  status: accepted
+  image: /images/publications/sttransformer2026.webp
+  image_alt: "Overview: spatial and temporal transformers over whole-body, upper-body and lower-body skeleton streams, followed by a normalizing flow"
+  summary: "Detects anomalous human actions with spatial and temporal transformers over whole-, upper- and lower-body skeleton streams and a normalizing flow."
+  awards: []
+  links: []
+
+- id: qcav2025
+  selected: false
+  type: international
+  badge: "QCAV 2025"
+  title: "Dynamically Adaptive Negative Pairs for Contrastive Multi-View Clustering"
+  authors: "Yu Ding, Koichiro Kamide, Jun Yu, Chao Zhang"
+  venue: "Quality Control by Artificial Vision (QCAV)"
+  venue_url: https://www.tc-iaip.org/qcav/2025/
+  details: "S5-4"
+  year: 2025
+  status: accepted
+  summary: "A contrastive multi-view clustering method that adapts its negative pairs dynamically during training."
+  awards: []
+  links: []

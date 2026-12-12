@@ -7,7 +7,7 @@
 #         research  📄 論文の採択・発表・公開
 #         award     🏆 受賞・表彰・授業料免除など
 #         milestone 🎓 研究室配属・卒業論文・進学・入試の合格など
-#         lab       ☕ 研究室の日常（新メンバー・見学・設備など）
+#         lab       ☕ 研究室で自分が経験したこと・交流・思い出・感情（研究室の出来事の記録ではなく、自分が主役のもの）
 # url   : 書くと文がリンクになる（論文ページのカードは /publications/#pub-<publications.yml の id>）
 # ja / zh / en : 各言語の文（トップページの言語切り替えに合わせて表示）。<strong>…</strong> で太字
 # photos: （任意）写真。文の下の「写真を見る」で開き、クリックで拡大。src は images/news/ に置いた画像、alt は写真の説明
@@ -19,8 +19,10 @@
 #   何があったか（採択・発表・受賞など）＋ どんな研究か（専門外の人にも分かる言葉で）＋ 必要なら特筆点
 #   1〜2文（日本語 40〜100字、英語 15〜30語）。技術的な詳細は論文ページの概要に任せる
 #   太字は1件に1〜2か所: 研究テーマ / 掲載誌（ジャーナル）/ 賞の名称 / 助成制度の名称
-#   研究室の日常（設備・新メンバー・交流・行事など）も、研究室や研究生活に関係するものなら載せてよい。
-#   論文などのニュースの合間に時々入る程度に。少し親しみやすい文でよい
+#   このページは研究室の公式ページではなく個人の研究者ページ。「研究室で何が起きたか」ではなく
+#   「研究室で自分が何を経験したか」を載せる（自分の経験・成長・仲間との交流・思い出・嬉しかったこと）。
+#   毎年度の新メンバー（B4・留学生）の加入など、自分との関係や感想が特にない研究室の出来事は原則載せない。
+#   個人的なエピソードは歓迎。少し親しみやすい文でよい
 #
 #   表現の使い分け（筆頭著者かどうかと、実際に発表したのが誰かは別に考える）
 #     自分が発表した      : 〜論文を〇〇で発表しました       / I presented my (first-author) paper ... at XX
@@ -49,12 +51,6 @@
     - src: /images/news/2026-11-tuition-exemption-1.jpg
       position: center top
       alt: "授業料免除決定通知書（免除額は非表示） / Notice of the tuition exemption (amount hidden)"
-
-- date: 2026-09-28
-  tag: lab
-  ja: "張研究室に、さらに<strong>1名の留学生</strong>が研究生として加わりました。"
-  zh: "张研究室又新加入了<strong>1名外国留学生</strong>。"
-  en: "<strong>Another international research student</strong> joined the Zhang Lab."
 
 - date: 2026-09-01
   tag: milestone
@@ -90,12 +86,6 @@
   ja: "合成画像を活用して<strong>ドローン画像中の非歩行者の検出精度</strong>を高める共著論文が、IEEE GCCE 2026 に採択されました。"
   zh: "利用合成图像提升<strong>无人机图像中非行人的检测精度</strong>的合著论文，被 IEEE GCCE 2026 录用。"
   en: "Our paper on improving <strong>non-pedestrian human detection in UAV images</strong> with synthetic image composition was accepted to IEEE GCCE 2026."
-
-- date: 2026-07-30
-  tag: lab
-  ja: "張研究室に、新たに<strong>1名の留学生</strong>が研究生として加わりました。"
-  zh: "张研究室新加入了<strong>1名外国留学生</strong>。"
-  en: "<strong>A new international research student</strong> joined the Zhang Lab."
 
 - date: 2026-07-11
   tag: research
@@ -135,12 +125,6 @@
   ja: "疑似的な欠陥を検査対象の物体上に生成して学習する<strong>画像異常検知</strong>の共著論文が、NICOGRAPH International 2026 のポスター発表に採択されました。"
   zh: "在检测对象上生成伪缺陷进行学习的<strong>图像异常检测</strong>合著论文，被 NICOGRAPH International 2026 海报展示录用。"
   en: "Our poster paper on <strong>image anomaly detection</strong> that learns from synthetic defects placed on the inspected objects was accepted to NICOGRAPH International 2026."
-
-- date: 2026-04-10
-  tag: lab
-  ja: "張研究室に、新たに<strong>学部4年生5名</strong>が加わりました。"
-  zh: "张研究室新加入了<strong>5名本科四年级学生</strong>。"
-  en: "<strong>Five fourth-year undergraduates</strong> joined the Zhang Lab."
 
 - date: 2026-03-19
   tag: research
@@ -182,9 +166,9 @@
 
 - date: 2025-10-14
   tag: lab
-  ja: "張研究室に、新たに<strong>5名の留学生</strong>が研究生として加わりました。研究室の留学生がさらに増え、ますます国際的な環境になりました。"
-  zh: "张研究室又新加入了<strong>5名外国留学生</strong>，研究室变得更加国际化。"
-  en: "<strong>Five more international research students</strong> joined the Zhang Lab, making it an even more international place."
+  ja: "張研究室に、さらに<strong>5名の留学生</strong>が加わりました。留学生の仲間が一段と増え、日々の研究や交流を通して多くの刺激を受けています。"
+  zh: "张研究室又新加入了<strong>5名外国留学生</strong>。留学生伙伴进一步增多，我在日常的研究与交流中收获了许多启发。"
+  en: "<strong>Five more international students</strong> joined the Zhang Lab. With even more international labmates, I find a lot of inspiration in our daily research and conversations."
 
 - date: 2025-08-28
   tag: research
@@ -223,12 +207,6 @@
     - src: /images/news/2025-06-qcav-award-1.jpg
       position: center 20%
       alt: "Best Paper Award の賞状（署名はぼかしています） / The Best Paper Award certificate (signatures blurred)"
-
-- date: 2025-04-10
-  tag: lab
-  ja: "張研究室に、新たに<strong>学部4年生5名</strong>と、研究生として<strong>留学生2名</strong>が加わりました。"
-  zh: "张研究室新加入了<strong>5名本科四年级学生</strong>和<strong>2名外国留学生</strong>。"
-  en: "<strong>Five fourth-year undergraduates</strong> and <strong>two international research students</strong> joined the Zhang Lab."
 
 - date: 2025-04-01
   tag: milestone
@@ -323,9 +301,9 @@
 
 - date: 2024-09-26
   tag: lab
-  ja: "張研究室に<strong>5名の留学生</strong>が研究生として加わりました。メンバーの増加に合わせて机も増え、研究室がより国際的でにぎやかな環境になりました。"
-  zh: "张研究室新加入了<strong>5名外国留学生</strong>。随着成员增加，研究室也添置了新的办公桌，变得更加国际化、更加热闹。"
-  en: "<strong>Five international research students</strong> joined the Zhang Lab. New desks arrived with them, and our lab became a livelier, more international place."
+  ja: "張研究室に<strong>5名の留学生</strong>が加わり、机が増えるとともに研究室が一気ににぎやかになりました。新しい仲間とともに、国際的な環境で学び、交流できることを楽しみにしています。"
+  zh: "张研究室新加入了<strong>5名外国留学生</strong>，随着办公桌的增加，研究室一下子热闹了起来。我期待与新伙伴们一起，在国际化的环境中学习和交流。"
+  en: "<strong>Five international students</strong> joined the Zhang Lab, and our room quickly filled with new desks. I look forward to learning and exchanging ideas with my new labmates in an international environment."
   photos:
     - src: /images/news/2024-09-new-members-1.jpg
       alt: "新メンバーを迎える前の研究室 / The lab before the new members arrived"

@@ -25,12 +25,19 @@
 {%- comment -%}
   News photos: each item's photos form their own gallery in the site's image viewer (Magnific Popup from main.min.js,
   which loads at the end of the page). Without it, a photo link just opens the image.
+  Videos (class mfp-inline) play in the viewer and are paused when it moves on or closes.
 {%- endcomment %}
 <script>
   document.addEventListener("DOMContentLoaded", function () {
     var $ = window.jQuery;
     if (!$ || !$.fn.magnificPopup) {
       return;
+    }
+    var newsVideos = $(".about-news__video-box video");
+    function pauseNewsVideos() {
+      newsVideos.each(function () {
+        this.pause();
+      });
     }
     $(".about-news__gallery").each(function () {
       $(this).magnificPopup({
@@ -44,7 +51,18 @@
         callbacks: {
           beforeOpen: function () {
             this.st.image.markup = this.st.image.markup.replace("mfp-figure", "mfp-figure mfp-with-anim");
-          }
+          },
+          afterChange: function () {
+            pauseNewsVideos();
+            var video = this.content && this.content.find ? this.content.find("video")[0] : null;
+            if (video) {
+              var playing = video.play();
+              if (playing && playing.catch) {
+                playing.catch(function () {});
+              }
+            }
+          },
+          close: pauseNewsVideos
         }
       });
     });

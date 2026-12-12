@@ -1,7 +1,8 @@
 {%- comment -%}
   One news item (_includes/news.html, data: _data/news.yml).
   photos: (optional) are folded under the text and open in the site's image viewer (Magnific Popup, set up in _includes/news.html,
-  one gallery per news item).
+  one gallery per news item). A photo with video: shows src as a still with a play mark and plays the mp4 in the viewer;
+  without the viewer script, the link opens the mp4 itself.
 {%- endcomment -%}
 {%- assign news_item = include.item -%}
 {%- if news_item.url contains "://" -%}
@@ -23,18 +24,40 @@
 {%- if news_url %}</a>{% endif -%}
 </span>
 {%- if news_item.photos and news_item.photos.size > 0 %}
+{%- assign news_has_video = false -%}
+{%- for photo in news_item.photos -%}{%- if photo.video -%}{%- assign news_has_video = true -%}{%- endif -%}{%- endfor %}
 <details class="about-news__photos">
 <summary>
+{%- if news_has_video %}
+<span data-language-text="ja">写真・動画を見る（{{ news_item.photos.size }}件）</span>
+<span data-language-text="zh" lang="zh-CN">查看照片和视频（{{ news_item.photos.size }}项）</span>
+<span data-language-text="en" lang="en">View photos &amp; video ({{ news_item.photos.size }})</span>
+{%- else %}
 <span data-language-text="ja">写真を見る（{{ news_item.photos.size }}枚）</span>
 <span data-language-text="zh" lang="zh-CN">查看照片（{{ news_item.photos.size }}张）</span>
 <span data-language-text="en" lang="en">View photos ({{ news_item.photos.size }})</span>
+{%- endif %}
 </summary>
-<div class="about-news__gallery">
+<div class="about-news__gallery{% if news_item.photos.size > 5 %} about-news__gallery--rows{% endif %}">
 {%- for photo in news_item.photos -%}
 {%- assign photo_url = photo.src | relative_url -%}
-<a class="about-news__photo" href="{{ photo_url }}" title="{{ photo.alt | escape }}"><img src="{{ photo_url }}" alt="{{ photo.alt | escape }}" width="1400" height="1050" loading="lazy"></a>
+{%- if photo.video -%}
+{%- assign video_url = photo.video | relative_url -%}
+{%- capture video_id %}news-video-{{ news_item.date | date: '%Y%m%d' }}-{{ forloop.index }}{% endcapture -%}
+<a class="about-news__photo about-news__photo--video mfp-inline" href="{{ video_url }}" data-mfp-src="#{{ video_id }}" title="{{ photo.alt | escape }}"><img src="{{ photo_url }}" alt="{{ photo.alt | escape }}" width="1400" height="1050" loading="lazy"></a>
+{%- else -%}
+<a class="about-news__photo" href="{{ photo_url }}" title="{{ photo.alt | escape }}"><img src="{{ photo_url }}" alt="{{ photo.alt | escape }}" width="1400" height="1050" loading="lazy"{% if photo.position %} style="object-position: {{ photo.position | escape }}"{% endif %}></a>
+{%- endif -%}
 {%- endfor -%}
 </div>
+{%- for photo in news_item.photos -%}
+{%- if photo.video %}
+<div id="news-video-{{ news_item.date | date: '%Y%m%d' }}-{{ forloop.index }}" class="about-news__video-box mfp-hide">
+<video src="{{ photo.video | relative_url }}" poster="{{ photo.src | relative_url }}" controls playsinline muted preload="none"></video>
+<p class="about-news__video-caption">{{ photo.alt | escape }}</p>
+</div>
+{%- endif -%}
+{%- endfor %}
 </details>
 {%- endif %}
 </div>

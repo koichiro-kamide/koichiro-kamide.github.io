@@ -8,6 +8,8 @@
 # ja / zh / en : 各言語の文（トップページの言語切り替えに合わせて表示）。<strong>…</strong> で太字
 # photos: （任意）写真。文の下の「写真を見る」で開き、クリックで拡大。src は images/news/ に置いた画像、alt は写真の説明
 #         写真は長辺1400px程度に縮小し、位置情報などのメタデータを消してから置く。人が写っている場合は本人の了承を取る
+#         動画は video: に mp4（H.264、720p程度に縮小、メタデータなし）、src: に静止画（再生前の表示）を書く
+#         一覧での切り抜き位置を変えたいときは position:（例: left top）
 #
 # 書き方の方針
 #   何があったか（採択・発表・受賞など）＋ どんな研究か（専門外の人にも分かる言葉で）＋ 必要なら特筆点
@@ -146,6 +148,21 @@
   ja: "人物動作異常検知に関する<strong>卒業研究</strong>の発表を終え、卒業論文を完成させました。ご指導いただいた張潮先生と、支えてくださった研究室の皆さんに感謝します。"
   zh: "我完成了关于人体动作异常检测的<strong>本科毕业研究</strong>答辩与毕业论文。衷心感谢张潮教授的悉心指导和研究室伙伴们的支持。"
   en: "I presented and completed my <strong>undergraduate thesis</strong> on human action anomaly detection. Many thanks to Prof. Chao Zhang and my lab members for their guidance and support."
+  photos:
+    - src: /images/news/2025-02-thesis-1.jpg
+      alt: "深夜までいつもお世話になったすき家の牛丼（時計は明け方4時台） / Late-night gyudon from Sukiya, my regular spot (the clock says past 4 a.m.)"
+    - src: /images/news/2025-02-thesis-2-poster.jpg
+      video: /images/news/2025-02-thesis-2.mp4
+      alt: "卒論発表の前日に来た猛吹雪（動画） / A heavy snowstorm the day before my thesis presentation (video)"
+    - src: /images/news/2025-02-thesis-3.jpg
+      alt: "腰の高さまで積もった雪で、玄関までの道が閉ざされた様子 / Waist-deep snow blocking the path to the building entrance"
+    - src: /images/news/2025-02-thesis-4.jpg
+      alt: "卒論執筆中、不吉な時刻（4:44）に突然ついた同期のPC / While I was writing my thesis, a labmate's PC suddenly woke up at the ominous time of 4:44 (4 is an unlucky number in Japan)"
+    - src: /images/news/2025-02-thesis-5.jpg
+      alt: "卒論を書き終えて、気づいたら朝に。清々しくて開放感のある空気が好きでした / Finishing my thesis and finding it was already morning; I loved that fresh, liberating air"
+    - src: /images/news/2025-02-thesis-6.png
+      position: left top
+      alt: "卒論の提出（研究室の共有フォルダ） / Submitting my thesis to the lab's shared folder"
 
 - date: 2025-01-25
   ja: "研究室の水道工事が終わり、ついに<strong>水道水が飲めるように</strong>なりました。小さな変化ですが嬉しくて、さっそくカップ焼きそばを作って試しました。"

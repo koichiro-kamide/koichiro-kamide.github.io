@@ -192,7 +192,7 @@
   image_fit: contain
   image_alt: "Overview: skeleton features of the training set are clustered into prototypes per class, and CTR-GCN is trained from scratch on them"
   summary: "Condenses a skeleton action dataset into a small set of clustered prototypes, on which an action recognition model is trained from scratch."
-  awards: []
+  awards: ["Short Paper Award"]
   links:
     - label: Paper
       url: https://ieeexplore.ieee.org/document/11741025
@@ -243,7 +243,7 @@
   details: "Proc. SPIE 13737, 137370K"
   year: 2025
   summary: "A contrastive multi-view clustering method that adapts its negative pairs dynamically during training."
-  awards: []
+  awards: ["Best Paper Award"]
   links:
     - label: Paper
       url: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13737/137370K/Dynamically-adaptive-negative-pairs-for-contrastive-multiview-clustering/10.1117/12.3076527.short

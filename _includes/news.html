@@ -27,6 +27,7 @@
   which loads at the end of the page). Without it, a photo link just opens the image.
   Videos (class mfp-inline) play in the viewer with sound and are paused when it moves on or closes;
   if the browser blocks playing with sound, they start muted (the player's sound button turns it on).
+  The <video> has class mfp-prevent-close so tapping it (e.g. its controls on a phone) does not close the viewer.
 {%- endcomment %}
 <script>
   document.addEventListener("DOMContentLoaded", function () {

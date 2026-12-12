@@ -2,7 +2,8 @@
   Research interest cards on the top page (_pages/about.md): figure, title, description (ja / zh / en spans, shown by the
   page's language switch) and keywords.
   Data: _data/research.yml. Styles: _sass/layout/_research.scss.
-  image_credit: (optional) source of a figure taken from someone else's data, at the bottom of the card.
+  image_credit: (optional) source of a figure taken from someone else's data. Shown as a small note under the cards
+  (not inside a card, which would make that card and the whole row taller).
 {%- endcomment -%}
 <div class="research-grid">
 {%- for topic in site.data.research %}
@@ -22,10 +23,15 @@
 <ul class="research-card__tags" aria-label="Keywords">
 {%- for keyword in topic.keywords -%}<li>{{ keyword | escape }}</li>{%- endfor -%}
 </ul>
-{%- if topic.image_credit %}
-<p class="research-card__credit" lang="en">{{ topic.image_credit }}</p>
-{%- endif %}
 </div>
 </article>
 {%- endfor %}
 </div>
+{%- capture research_credit_lines -%}
+{%- for topic in site.data.research -%}
+{%- if topic.image_credit -%}<span class="research-credits__item">{{ topic.title | escape }}: {{ topic.image_credit }}</span>{%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+{%- if research_credit_lines != "" %}
+<p class="research-credits" lang="en">{{ research_credit_lines }}</p>
+{%- endif %}

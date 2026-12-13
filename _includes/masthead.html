@@ -13,9 +13,10 @@
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            {% comment %} On the linked page itself (e.g. Publications on /publications/), the item becomes "Top", back to the top page {% endcomment %}
+            {% comment %} On the linked page itself (e.g. Publications on /publications/), the item becomes "← Home", back to the top page
+              ("Top" could be read as "to the top of this page", which the page's own ↑ Top button already does) {% endcomment %}
             {% if page.url == link.url %}
-            <li class="masthead__menu-item"><a href="{{ base_path }}/">Top</a></li>
+            <li class="masthead__menu-item"><a href="{{ base_path }}/"><span aria-hidden="true">← </span>Home</a></li>
             {% else %}
             <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
             {% endif %}

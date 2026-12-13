@@ -259,6 +259,10 @@
   ja: "少数の正常サンプルによる<strong>3次元人物動作異常検知</strong>の研究を映像情報メディア学会 メディア工学研究会（ME）で発表し、<strong>研究奨励賞</strong>を受賞しました。"
   zh: "我在日本映像信息媒体学会媒体工学研究会（ME）上汇报了基于少量正常样本的<strong>三维人体动作异常检测</strong>研究，并获得<strong>研究奖励奖</strong>。"
   en: "I received the <strong>Research Encouragement Award</strong> at the ITE Media Engineering (ME) meeting for my work on <strong>few-shot 3D human action anomaly detection</strong>."
+  photos:
+    - src: /images/news/2025-02-ite-me-award-1.jpg
+      position: center 20%
+      alt: "研究奨励賞の賞状（印影は消しています） / The Research Encouragement Award certificate (seal removed)"
 
 - date: 2025-02-12
   tag: milestone

@@ -398,7 +398,7 @@ redirect_from:
 {: .about-cv}
 
 ## 研究助成・フェローシップ
-* <span class="about-cv__date">2026年度後期</span><span class="about-cv__text">卓越した学生に対する授業料免除（富山大学）</span>
+* <span class="about-cv__date">2026年度後期</span><span class="about-cv__text">[卓越した学生に対する授業料免除](/images/news/2026-11-tuition-exemption-1.jpg#certificate "Tuition Exemption for Outstanding Students, University of Toyama"){: .about-award-certificate}（富山大学）</span>
 {: .about-cv}
 
 ## 学歴
@@ -422,7 +422,7 @@ redirect_from:
 {: .about-cv}
 
 ## 研究资助与奖学金
-* <span class="about-cv__date">2026学年度后期</span><span class="about-cv__text">优秀学生学费减免（富山大学）</span>
+* <span class="about-cv__date">2026学年度后期</span><span class="about-cv__text">[优秀学生学费减免](/images/news/2026-11-tuition-exemption-1.jpg#certificate "Tuition Exemption for Outstanding Students, University of Toyama"){: .about-award-certificate}（富山大学）</span>
 {: .about-cv}
 
 ## 教育经历
@@ -446,7 +446,7 @@ redirect_from:
 {: .about-cv}
 
 ## Fellowships & Grants
-* <span class="about-cv__date">October 2026–March 2027</span><span class="about-cv__text">Tuition Exemption for Outstanding Students, University of Toyama</span>
+* <span class="about-cv__date">October 2026–March 2027</span><span class="about-cv__text">[Tuition Exemption for Outstanding Students](/images/news/2026-11-tuition-exemption-1.jpg#certificate "Tuition Exemption for Outstanding Students, University of Toyama"){: .about-award-certificate}, University of Toyama</span>
 {: .about-cv}
 
 ## Education
@@ -471,6 +471,7 @@ redirect_from:
     if (!$ || !$.fn.magnificPopup) {
       return;
     }
+    /* Award certificates and the tuition exemption notice in the profile lists (class about-award-certificate) */
     $("a.about-award-certificate").removeClass("image-popup").magnificPopup({
       type: "image",
       image: { titleSrc: "title" },

@@ -394,7 +394,7 @@ redirect_from:
 ## 受賞
 * <span class="about-cv__date">2026年6月</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，[NicoInt 2026](/publications/#pub-condensation2026)（共著）</span>
 * <span class="about-cv__date">2025年6月</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，[QCAV 2025](/publications/#pub-qcav2025)（共著）</span>
-* <span class="about-cv__date">2025年2月</span><span class="about-cv__text">[研究奨励賞](https://www.ite.or.jp/study/me/files/award.html)，[ITE-ME](/publications/#pub-ite-me2025)</span>
+* <span class="about-cv__date">2025年2月</span><span class="about-cv__text">[研究奨励賞](/images/news/2025-02-ite-me-award-1.jpg#certificate "Research Encouragement Award, ITE Media Engineering"){: .about-award-certificate}，[ITE-ME](/publications/#pub-ite-me2025)</span>
 {: .about-cv}
 
 ## 研究助成・フェローシップ
@@ -418,7 +418,7 @@ redirect_from:
 ## 获奖
 * <span class="about-cv__date">2026年6月</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}，[NicoInt 2026](/publications/#pub-condensation2026)（合著）</span>
 * <span class="about-cv__date">2025年6月</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}，[QCAV 2025](/publications/#pub-qcav2025)（合著）</span>
-* <span class="about-cv__date">2025年2月</span><span class="about-cv__text">[研究奖励奖](https://www.ite.or.jp/study/me/files/award.html)，[ITE-ME](/publications/#pub-ite-me2025)</span>
+* <span class="about-cv__date">2025年2月</span><span class="about-cv__text">[研究奖励奖](/images/news/2025-02-ite-me-award-1.jpg#certificate "Research Encouragement Award, ITE Media Engineering"){: .about-award-certificate}，[ITE-ME](/publications/#pub-ite-me2025)</span>
 {: .about-cv}
 
 ## 研究资助与奖学金
@@ -442,7 +442,7 @@ redirect_from:
 ## Awards & Honors
 * <span class="about-cv__date">June 2026</span><span class="about-cv__text">[Short Paper Award](/images/news/2026-06-nicograph-award-1.jpg#certificate "Short Paper Award, NICOGRAPH International 2026"){: .about-award-certificate}, [NicoInt 2026](/publications/#pub-condensation2026) (co-author)</span>
 * <span class="about-cv__date">June 2025</span><span class="about-cv__text">[Best Paper Award](/images/news/2025-06-qcav-award-1.jpg#certificate "Best Paper Award, QCAV 2025"){: .about-award-certificate}, [QCAV 2025](/publications/#pub-qcav2025) (co-author)</span>
-* <span class="about-cv__date">February 2025</span><span class="about-cv__text">[Research Encouragement Award](https://www.ite.or.jp/study/me/files/award.html), [ITE-ME](/publications/#pub-ite-me2025)</span>
+* <span class="about-cv__date">February 2025</span><span class="about-cv__text">[Research Encouragement Award](/images/news/2025-02-ite-me-award-1.jpg#certificate "Research Encouragement Award, ITE Media Engineering"){: .about-award-certificate}, [ITE-ME](/publications/#pub-ite-me2025)</span>
 {: .about-cv}
 
 ## Fellowships & Grants

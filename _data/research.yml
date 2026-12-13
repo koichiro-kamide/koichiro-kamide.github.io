@@ -19,9 +19,8 @@
   keywords: ["Vision-Language Models", "Grasp Detection", "Policy Learning"]
 
 - title: "Human Motion Understanding"
-  image: /images/publications/h2iad2025.webp
-  image_position: left
-  image_alt: "Two people's 3D motions (a high-five, chatting, sitting on the other's leg) fed to a network that judges whether the interaction is normal"
+  image: /images/research/human-motion.webp
+  image_alt: "A text encoder and a motion encoder map action names (Walk, Jump, Dance) and a skeleton motion into a shared text-motion space; the motion is closest to Dance, which becomes the prediction"
   ja: "人間の動作や感情、人物間の相互作用を理解するための時空間特徴学習。"
   zh: "面向理解人类动作、情感及人与人之间交互的时空特征学习。"
   en: "Spatio-temporal feature learning for understanding human actions, emotions and interactions between people."
